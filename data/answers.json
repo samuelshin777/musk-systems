@@ -1,105 +1,105 @@
 {
-  "updated": "2026-11-28T04:17:34.290Z",
+  "updated": "2026-11-29T03:19:05.240Z",
   "answers": [
     {
       "q": "What is the latest Elon Musk news today?",
-      "a": "As of 28 Nov 2026: 150 stories (last 24h). Most active frontier: Space. Top story: Elon Musk’s SpaceX orbital data centers approved by FCC.",
+      "a": "As of 29 Nov 2026: 139 stories (last 24h). Most active frontier: Tesla. Top story: Iran reportedly used Starlink in military operations against U.S..",
       "links": [
         {
-          "title": "Elon Musk’s SpaceX orbital data centers approved by FCC",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmI1dS1ONHZ4bzlEVHpLSHdLYWpXdHRDamVHMGNkOG94NFl1VjZueTJyWXd4d1Z4bjIxRTZHbTRKYW1VN2lDVGJfZWN1U0g3TUtjdm0wcTAyVDJVUzExOXF1c3RybWtqZ0R3QmpWN2Npa2tMX2tKZlhCRjV4MHdWRXBISmt0TGl0X082UzdhMNIBlAFBVV95cUxOMm1vUThjX2N6Y1ExbHM5ZDk5QWpsNEtIU1kwakVUTDN2T0pBUnRfcUhCZlNScTZ5MjE4MWpHdmd3QXZuQlBFQ1JmZ2s4d0JUamRoQ3dQNFNwYWRfWDdtbml2Vmw2R2RESXR5T0UxdDdmX2UyVk5yMXctVVd0a2QwMWNuaFRxZzBsX2w5bjRZdUwxVWhZ?oc=5",
-          "source": "NewsNation",
-          "date": "2026-11-27T17:30:36.000Z"
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source": "TechCrunch",
+          "date": "2026-11-28T22:28:01.000Z"
         },
         {
-          "title": "SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUxsUlFqNGZUWlRrN0FIX2tPcXRkWWNDckFUcEpWTFg0TjFLZmNCbXR3dktoU0wxTFNONWxoRG4tUi1EYlk5Tnk0aDRSTlJveTEyU0dBamVtX0lfNWlfZzdMV0tWMl90NldKUGlZMGtKU1NqZi1nekVkOVNuNVJxcXFqMFBack5r?oc=5",
-          "source": "Barron's",
-          "date": "2026-11-28T03:13:32.000Z"
+          "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
+          "source": "Reuters",
+          "date": "2026-11-28T12:41:48.000Z"
         },
         {
-          "title": "SpaceX Stock Is Trading Below Its $135 IPO Price. History Says What Other Giant IPOs Did From There.",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUUktQ0tmczZDRlVlVVBPWW10ZnJFbWhpdDBiUzJGbl91T3FGakt4U1VHVmd3UFRtZ01yX0tuc0pNQzAzRkJpRW5fUXpDREdLb3ZRU3l3YWVxSWNfcFc0N3lBSWlHcDh6MVJlYk9qd2Z1WVR2MnpNSzA1Y28xSXBoSk95bVUtTDVNTTdmQmZJbVpsblpocFBDYUhCaU1VWGpERkNUdzRpTnI4ZjNzMVVnQm01WFVDakpncHFiUDBoZlRxc1JwdlV1X2Y4eWlfTzdhck9pQWRBajh1T0E?oc=5",
-          "source": "The Motley Fool",
-          "date": "2026-11-28T04:07:00.000Z"
+          "title": "Iran Used Elon Musk’s Starlink to Attack US Forces: Report",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXdZckoteFNRWXY5Q1lFY0FVQnc3Q0s0R0twdDgxMG5uYzlQNHZPWUstVVQ2Z0ZyTnB6Qk02OGdLbTl0VnZ6RDVUS3lJTTFsdG5xNlpxd2puMzVaV1J1U0d2dnM3OEhhcnhvX3JxbWt2SDdTeTdTaWZYMXhlOWktRk0zTnVPMlRoUzBkQ0lIZG5ZM0x6?oc=5",
+          "source": "Newsweek",
+          "date": "2026-11-28T22:40:56.000Z"
         }
       ]
     },
     {
       "q": "What is SpaceX working on right now?",
-      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: SpaceX Stock Is Trading Below Its $135 IPO Price. History Says What Other Giant IPOs Did From There (The Motley Fool, 28 Nov 2026); SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger (Barron's, 28 Nov 2026).",
+      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: SpaceX Chief Elon Musk ‘fumes’ over Iranian and US military use of Starlink in conflict (The Avenue Mail, 29 Nov 2026); SpaceX Stock Falls Nearly 37% From Highs Post-Listing: Can SPCX Return to $200 in 2027? (TradingKey, 29 Nov 2026).",
       "links": [
         {
-          "title": "SpaceX Stock Is Trading Below Its $135 IPO Price. History Says What Other Giant IPOs Did From There.",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUUktQ0tmczZDRlVlVVBPWW10ZnJFbWhpdDBiUzJGbl91T3FGakt4U1VHVmd3UFRtZ01yX0tuc0pNQzAzRkJpRW5fUXpDREdLb3ZRU3l3YWVxSWNfcFc0N3lBSWlHcDh6MVJlYk9qd2Z1WVR2MnpNSzA1Y28xSXBoSk95bVUtTDVNTTdmQmZJbVpsblpocFBDYUhCaU1VWGpERkNUdzRpTnI4ZjNzMVVnQm01WFVDakpncHFiUDBoZlRxc1JwdlV1X2Y4eWlfTzdhck9pQWRBajh1T0E?oc=5",
-          "source": "The Motley Fool",
-          "date": "2026-11-28T04:07:00.000Z"
+          "title": "SpaceX Chief Elon Musk ‘fumes’ over Iranian and US military use of Starlink in conflict",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbHllSGZwZTA2a0xWMDVvTmxhNGloY2JDNHFQWkxrTVQ5TnROQjctM2pOQWJpX3A4VGczbTY0TEwySktpUi0wS19yZWZPeDg0elluNHl3NEJvc3kxRFBrVWNUcFVneDBPQkZCdjVGSEZYWEUweUJGYVRidTBTVEpjZm1pWDRvbkpKUlRmc0pYQnBOX29Odm5NNjZISEJPN284UjRpT0twblU1ZHVTZFQteloycks0ZG40NDBLaW5FanVzRGtWNExvQ1VSN2VXUHVQUmVzcjdwZUpKM1FhY0JKcko4OA?oc=5",
+          "source": "The Avenue Mail",
+          "date": "2026-11-29T03:14:43.000Z"
         },
         {
-          "title": "SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUxsUlFqNGZUWlRrN0FIX2tPcXRkWWNDckFUcEpWTFg0TjFLZmNCbXR3dktoU0wxTFNONWxoRG4tUi1EYlk5Tnk0aDRSTlJveTEyU0dBamVtX0lfNWlfZzdMV0tWMl90NldKUGlZMGtKU1NqZi1nekVkOVNuNVJxcXFqMFBack5r?oc=5",
-          "source": "Barron's",
-          "date": "2026-11-28T03:13:32.000Z"
+          "title": "SpaceX Stock Falls Nearly 37% From Highs Post-Listing: Can SPCX Return to $200 in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2doNWVuZ09ueDNCRFdyQzJNUGR2b1FJLWFyVEMtU0JhbFpPVzVHUjJrdzFiazJwX3pYLU5sQ0FkN0NRR3RnT1pLVHJHcWVHbnNjYlZwSkluTGdPVmNwNkV2bG5vX2J4emhWWHVhRFZyb29vbGZCS2UwWXlTakhhYnlkTERhTHpCdDJ3cFB2RG5yNFVmbTZSYTRaTXhscWt0dC1SZHd2NXJ4M3h4Qzk2WUpCQllxVTdfSDdnX0NaWExxUmgyQmdqczU1TWplZzFiSEE?oc=5",
+          "source": "TradingKey",
+          "date": "2026-11-29T03:04:29.000Z"
         },
         {
-          "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3ozNExRZWVIMXV6bkRTZFhxSDBOX2hfLTJDbHlzOGpUQXVtRVB5ZVZzXzBpRzVGbDd3UzhHbUROZlQ0UVNrV2VLNGFuRjVGdGVBWUNsNFZBRXFWOU1BZ2czTlJ2bWFWNVNJa3RPM29JTXREQ3pyeWhYWUlaa004RFlFeThpdWUtSERROHFUVW5yTktIUjRsY0JuRHM?oc=5",
-          "source": "WSJ",
-          "date": "2026-11-28T03:00:00.000Z"
+          "title": "Iran Accused of Diverting Starlink to Support Operations Against U.S. Military, Sparking Internal Fury at Musk",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZ3VqUU5ON2lCODNJQzd6NzJtQW1UYlZnR1ltUWNZUkJfMlA0NHhLQWpjWG9yR3RLbGRqaHptQnotZHJudEF4SWlsTFRCWEJScXVEWUI5Y1p1UXMya0pZT3doTFlKS0V0LXBDNHVMM2RERlBfb3c?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-11-29T02:25:00.000Z"
         }
       ]
     },
     {
       "q": "What is Tesla working on right now?",
-      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla FSD v15 Reality View: Tap-to-Go Update (TeslaNorth.com, 28 Nov 2026); Tesla FSD V15: Vegas Night Clip Unverified, $99 Plan (shattered.io, 28 Nov 2026).",
+      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla's FSD Update Looks Like Something Out Of A Video Game (CarScoops, 28 Nov 2026); Elon Musk Faces a Setback as $2.2 Trillion Fund Opposes His Pay Package Ahead of Tesla's AGM (Benzinga, 28 Nov 2026).",
       "links": [
         {
-          "title": "Tesla FSD v15 Reality View: Tap-to-Go Update",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HU2NUdFhsWnZRX1NtX1dyQk5kaEFEZDU5cmFudzVBY2stWllraGUtZDVLdTFZdGltNk1sYzlGYlQwaTRBU3QzTjloOElIaVB6TmtGQXU1WmdvTG5CM190aWxGaWNwVnB0Zks1bVliYmlfRXVUN3haSXVyVQ?oc=5",
-          "source": "TeslaNorth.com",
-          "date": "2026-11-28T04:08:45.000Z"
+          "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iY3VmNFVVbUNWLUVhTlUxSjJyWFZVUlVvSnNoT3c1aEduOUVMVUhMaXdnMWFIeklLZUpVSktjbTBBLThsT1RENHJQeTFwTVdzRHVwdDNSZE5fMDVhcWVxV2Rub09RZw?oc=5",
+          "source": "CarScoops",
+          "date": "2026-11-28T23:00:00.000Z"
         },
         {
-          "title": "Tesla FSD V15: Vegas Night Clip Unverified, $99 Plan",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnZReG45cUhmMmNtVlVxQnk0MlRjZ1hBcXNuTHJtZUVlTDNWSG9Tdk5uMWFtUzJYM2NVSVFTZGFianRzUVQ3TXFXRlRTdU5DVUZwNmpzYm9YelZQYU9IazhZWFdHR2pFd1piVmttTGRBYkJyWUxzdDZOZEFkVEtTQTlPT1FoRmctYnMzMk5WYUxwbk4zakFV?oc=5",
-          "source": "shattered.io",
-          "date": "2026-11-28T03:03:55.000Z"
+          "title": "Elon Musk Faces a Setback as $2.2 Trillion Fund Opposes His Pay Package Ahead of Tesla's AGM",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZhSUZrTXVjTlVPbFlCY3ljeWlFSURLdGVqcTBITWVJaGpWc1M0YVJNV1RObWhRQWRyamxnTmpSUjhGR2I1REZSZ09XYUY5V0VTNDdxRi1NdmxLWFh6RzEtbFFaek9iR1V6SU53bm9WM3dacVNIOV9ua3Y3MlJLOU50TXVCS21zUi11eXRmQUVSak9SalU3MGRLeTdoQWZ1dFNIcV8zXzNzR3I4Z2N3b1ZzM3NMdUJnRmxjR3VQV2I5RDVITXpsQ25peGo3NERs?oc=5",
+          "source": "Benzinga",
+          "date": "2026-11-28T22:31:08.000Z"
         },
         {
-          "title": "🇺🇲 \"You see EVERYTHING\" as Tesla FSD V15 hits Las Vegas Strip at NIGHT The touchscreen tracks surrounding cars in real time and even MATCHES the action outside. Vegas looks like a video game, but Tesla's playing it for REAL 🔥 Writer: Marie",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xWkhNS3VfcW1zMWhGai1qNFB1S2Jpc3FHcnZ5Y1hFQ2xFR25TWjZVSUQ4czZmOWJsMWxiTWVzRllCaFhlVjAyNXNKTmFUSjVHSHVxXzFlLTdURGJBWmRnY2pUenk5RGtEOUhFcg?oc=5",
-          "source": "X",
-          "date": "2026-11-28T02:30:01.000Z"
+          "title": "Tesla's 2026 Holiday Update Is Coming — FSD v15 and More",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzRhb09MdTRkcnBSTEFpYjdNbHN6c2hIeWRRN3YydThuakI2QXlmM0hzSS11SE1zV1RaSEFPbWpUbUZNWDU5Nmp1cnI0dllTb1hLc1k5MExEem1KYzdzbHFRUjd0UllsWU0zTWpmaXZjWjNYZmZqbElxRjVxMEhEYjVLa29SVVhlYk5KN2dxX0J3UQ?oc=5",
+          "source": "BASENOR - Tesla Accessories",
+          "date": "2026-11-28T22:06:46.000Z"
         }
       ]
     },
     {
       "q": "What are xAI and Neuralink doing now?",
-      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Musk Admits X Search Still Sucks, Says AI Will Fix It (BASENOR - Tesla Accessories, 28 Nov 2026); Grok Spicy Mode in 2026: Still Live? How to Enable It (Fello AI, 27 Nov 2026).",
+      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: 🧠 Watch Neuralink patient #22, Zach, control a robotic vacuum using nothing but his thoughts. 🤯 He makes it turn left and move forward without lifting a finger. Imagine what this technology could mean for millions of people living with physical disabilities. Elon's (X, 29 Nov 2026); Muslim Girl founder sues X and xAI over Grok AI deepfakes (Modern Ghana, 28 Nov 2026).",
       "links": [
         {
-          "title": "Musk Admits X Search Still Sucks, Says AI Will Fix It",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHJCNkwyUUpGTVdabGFLQ1VKU1RuNVVxUGM1OXdyb3Z3SENGT2c1U0pxcXJ3ZWxxUGc5cnBOc2l1SWVBTGMzVmRRRjlzXzBNcTRkUERPVkQ0VWo3d09rUHotSXgtYXU3LUp4amtjemZ6dmZWQXB5ZlZnQXVoOGF6UmtZamllZVA1SVBQaXZqUE8?oc=5",
-          "source": "BASENOR - Tesla Accessories",
-          "date": "2026-11-28T01:03:23.000Z"
+          "title": "🧠 Watch Neuralink patient #22, Zach, control a robotic vacuum using nothing but his thoughts. 🤯 He makes it turn left and move forward without lifting a finger. Imagine what this technology could mean for millions of people living with physical disabilities. Elon's",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zVllZdWVodjFvR3hhUHkyZy1TR2hhbkZkQllfZlVKdExVQ0NKbU9yWS13WFlWdTc0SnZmVFZXYkIzcThzVkgxeXpBT1BvYnlpVWlnNllMVzFkYjZyM3BtUjJ3?oc=5",
+          "source": "X",
+          "date": "2026-11-29T01:37:18.000Z"
         },
         {
-          "title": "Grok Spicy Mode in 2026: Still Live? How to Enable It",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhamhyd3FhYnJiREJ4OHlXSnBoVjFKeGNfNTlnaGZCQ1N1dEtoTWtFM1V0N1ZlMVJlOFVUbXE3NUpEc0FJRkNVX3lYbk5kZmU4cU0tTW94VQ?oc=5",
-          "source": "Fello AI",
-          "date": "2026-11-27T23:29:24.000Z"
+          "title": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43OWh4V3FxRnZiRUNJUkE3U0JxdXJjdVdsTmpISkFvVGVrMjcwOHpGbHFuY0RwOEVWeWd4NmhjN05IYlhGN2habVBzNGszTjJ5TjRCWUUxY2dkcjRtSXlmZHBGSTJ5R1XSAVxBVV95cUxPTU1kOTdWX295OFNLVkpXNFNwdWdoVEE3VUstSzZJNHE1NGVXM3ZESXVLdlI4emxUck51M3dhUDhtQmdhODA4bGl3X09SLWNENnlIazVRR09hS2diWA?oc=5",
+          "source": "Modern Ghana",
+          "date": "2026-11-28T21:30:00.000Z"
         },
         {
-          "title": "Data centers in space? FCC approves Elon Musk’s bold AI satellite plan | NewsNation Live",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalh6VzVCaFJIcW9YeUJvem9rT2pzcVhZc0dmdmVyTjRTSlhSOU05T3ZiRHVHWWg5X0xsSWktY21USjlKaUppUW1UOUQ3aXdsSktmbnJXWDg2cUxiMC02Zl9kbFJBTVYzMnV6V1VTZ25XWU1fNzhoQXFFQVNLUGhVY0U5VkFkemNCb1FhdlJBNXMzVG9LY3BSRlRqSlFGVEtrR2hiSlhCdWhVRXJjaS1jVzZFTTRPSkdRbk5XblJvWndLRWVwRlFiV0czRW45VTVoV19vRF84b9IB3AFBVV95cUxPTjRKeEF1d0NXdXNvVENPRThfMVRXWW1RazgyQl9UYlNyV0QxOXNPMkk4MzVIV0VlWTBwdU1rXzczZ1BKRGlvM1duUU5FalVWbWFIQXhobjc2cXZMblhaMEJtVWtZQ2NGT2RRaTlFeGJ3akNQb3pKQmkxZ01CczZCWHRsWGV0QkJEdUtFZ0dNTW5NcFk3aUtVeEQ1bzdwX2M5VG9lSFlnMHZ3bjJhdWcyR19zd21XN1lSbjZtZU41UGlJNkdQcXBnUEVVWDl2U3pxVFpyYTZpdGRodHlJ?oc=5",
-          "source": "NewsNation",
-          "date": "2026-11-27T22:44:46.000Z"
+          "title": "YouTube apologizes and restores monetization to Neuralink ALS patient who speaks with AI voice",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHRGeWNiZ3gzR1Q3V0VVRTMtMUZ3dENzc3J5Q183OW5qZ25vTE5ibDZoRWtOaVJMRDFTSFQ5cHZramtzUUFsRUtPeHhDTHBpUng4a25rMFBJRnh0TG5MN1htY28tUFZheWxhMTB5dzNMdFdvUWFPOEpKdDYxdGUzSlp6Q3B6SUoyVkRBQXdZSFJscGQ0eGI3b1lhYU5ZUzZON2ZLT1FodGxhb1hwV3FiSXl2LUFsWW9FSV95T1BhYjlrNDA0cFVDcW1rbzIxSDZL?oc=5",
+          "source": "Dexerto",
+          "date": "2026-11-28T21:25:36.000Z"
         }
       ]
     },
     {
       "q": "How often is Musk Systems updated?",
-      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 28 Nov 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
+      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 29 Nov 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
       "links": []
     },
     {
