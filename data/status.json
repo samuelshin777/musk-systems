@@ -1,15 +1,15 @@
 {
   "engine": "v2",
-  "lastRun": "2026-11-29T03:19:05.240Z",
+  "lastRun": "2026-11-30T03:44:46.038Z",
   "mode": "live",
   "ok": true,
   "editionKept": false,
   "sourcesOk": 17,
   "sourcesTotal": 17,
   "failed": [],
-  "newItems": 139,
+  "newItems": 150,
   "totalItems": 150,
-  "nextRun": "2026-11-29T22:47:00.000Z",
+  "nextRun": "2026-11-30T22:47:00.000Z",
   "scheduleLabel": "DAILY 07:47 KST",
   "staleAfterHours": 26
 }

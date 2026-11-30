@@ -358,10 +358,23 @@
       "neuro": 2
     },
     "2026-11-29": {
-      "total": 15,
-      "connectivity": 11,
-      "space": 3,
-      "neuro": 1
+      "total": 112,
+      "mobility": 19,
+      "connectivity": 31,
+      "space": 30,
+      "ai": 13,
+      "business": 15,
+      "robotics": 1,
+      "neuro": 3
+    },
+    "2026-11-30": {
+      "total": 38,
+      "business": 3,
+      "ai": 7,
+      "mobility": 5,
+      "connectivity": 14,
+      "space": 7,
+      "robotics": 2
     }
   }
 }

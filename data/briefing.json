@@ -1,167 +1,150 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "windowLabel": "LAST 24H",
-  "total": 139,
+  "total": 150,
   "counts": {
-    "connectivity": 37,
-    "space": 33,
-    "neuro": 3,
-    "mobility": 38,
-    "business": 16,
-    "ai": 12
+    "business": 18,
+    "ai": 20,
+    "mobility": 24,
+    "connectivity": 45,
+    "space": 37,
+    "robotics": 3,
+    "neuro": 3
   },
   "topStory": {
-    "id": "1dos8f0",
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "source": "TechCrunch",
+    "id": "d5qe3i",
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85d9IBiwFBVV95cUxPa1pVLWstN1RkWG5Md0Q1UGlnblhHc2NLZmlpXzd4cWYtakVjV2gwSWVSTEMtQ1hSaXdHaW40WmZIN2RSMEdxR2FrQWl6QnJ5UFdmRC1RYTFsMTlkVDhWb0dzZWpFTDNQYUxmU2dVLXktS3VlaEtYbFFrTjJjcjVPdUI5Uno5REE5OFdr?oc=5",
+    "source": "CNBC",
     "sources": [
-      "TechCrunch",
-      "UA.NEWS",
-      "cwibc.co.id",
-      "www.suaralandak.co.id",
-      "Demokratis.co.id",
-      "Pluang"
+      "CNBC",
+      "Sky News",
+      "Tech Times",
+      "voz.us",
+      "Yahoo",
+      "BigGo Finance",
+      "CNBC Technology"
     ],
-    "date": "2026-11-28T22:28:01.000Z",
-    "firstSeen": "2026-11-29T03:19:05.240Z",
+    "date": "2026-11-29T18:43:29.000Z",
+    "firstSeen": "2026-11-30T03:44:46.038Z",
     "image": "",
-    "snippet": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "snippet": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
     "category": "connectivity",
-    "score": 23.74
+    "score": 23.78
   },
   "topList": [
     {
-      "id": "pvscb8",
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
-      "source": "Reuters",
+      "id": "1blu9mw",
+      "title": "SpaceX launches Northrop Grumman resupply mission to International Space Station",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3lmQ0hHVkZ5YkhuMlBEVnVkaEpJdTZ6U2x0QjFNX3F4c1hJWF9od3ZsNVY4Z1dHZ2FWN1pEa25aU1dWVFQzRkUydFVVVXlYWmFVYm5lbHVNNGNIWU9xaF9BanRTMEVremVRdDVwMFNqUUd5MUd4RWU0ZVNDQXp6WEFXakZla1pSVlVueDI1U283bmFRdmNHYUw0eHc0bjNwQkRTemVyNGpqcDZGT2xlMEhpUjdkaG5mNFE5YW1OWlMzM2pyclRpOXA4Yw?oc=5",
+      "source": "Orlando Sentinel",
       "sources": [
-        "Daily Bonik Barta",
-        "The Hill",
-        "Anadolu Ajansı",
-        "Reuters",
-        "Bloomberg.com",
-        "AzerNews"
+        "Orlando Sentinel",
+        "CBS News",
+        "WESH",
+        "재경일보"
       ],
-      "date": "2026-11-28T12:41:48.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
+      "date": "2026-11-29T16:01:00.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 22.66
+      "score": 17.22
     },
     {
-      "id": "13s5hie",
-      "title": "Iran Used Elon Musk’s Starlink to Attack US Forces: Report",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXdZckoteFNRWXY5Q1lFY0FVQnc3Q0s0R0twdDgxMG5uYzlQNHZPWUstVVQ2Z0ZyTnB6Qk02OGdLbTl0VnZ6RDVUS3lJTTFsdG5xNlpxd2puMzVaV1J1U0d2dnM3OEhhcnhvX3JxbWt2SDdTeTdTaWZYMXhlOWktRk0zTnVPMlRoUzBkQ0lIZG5ZM0x6?oc=5",
-      "source": "Newsweek",
+      "id": "1tzl028",
+      "title": "Elon Musk’s Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFFb2NxaFFqZ2J2WkJ3ZGluNV9zOExzbW4tTHJrbENEVUNMX1dCUi1kQjJuNjJMLXl4TldFUFpyVUVJOGVZdGk0S0VON1NaZFBNSG9MN3dLYzd3a010WElZMXVrUEw2amxUV1FkMkNSM2FmYWhLUDhKVWszT2piWFFmdnlNMjZHazJjeUtnaHhXY2NScEU5YmwxeVp0Z3JaeGliR3BqcFh4d2lLNHFXQlB6ei14TDJrUE81S3J3?oc=5",
+      "source": "WSJ",
       "sources": [
-        "Newsweek",
-        "New York Post",
-        "The Times of Israel",
-        "Open Magazine",
-        "The Week",
-        "India Today",
-        "Iran International",
-        "The Straits Times",
-        "Moneycontrol.com"
+        "WSJ",
+        "KuCoin"
       ],
-      "date": "2026-11-28T22:40:56.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
+      "date": "2026-11-30T02:37:10.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
       "image": "",
       "snippet": "",
-      "category": "connectivity",
-      "score": 21.79
+      "category": "space",
+      "score": 16.69
     },
     {
-      "id": "n3rwfr",
-      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
-      "source": "CNBC",
-      "sources": [
-        "The Washington Post",
-        "CNBC",
-        "The Times of Israel",
-        "TRT World"
-      ],
-      "date": "2026-11-28T23:25:57.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 20.98
-    },
-    {
-      "id": "1sdva2v",
-      "title": "Iran Used Starlink In Attacks On U.S. Forces, Washington Post Reports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlBSM1dkM0FiQ1lFNWloczhzbjk5MTJFS0c3TFQ2ZE5VblVZNFZjMURSMEladThMWUZxVmxMMDRDQTRTQ3Q3cXhKcnRGeTJxLWdZRGwxRnJCVWQ4YkV5QmRHdW9nTEtLVnpBU21zNzhLY3phbG45M1RCd193MDNaVnlsZThocG45M1E4SXExSk9VSFHSAZgBQVVfeXFMT19GMG1IRlhhM0xtQXZDcFpLTGVMaEx5S2dyY2ttQjdMZ1g3d04tUUdscDVYZmlFem02V3pab2FsWS0zN2pnUFA0TGxnZHNaTExSNHNLLWZkYldQbHZrdjgyemZ1LWtrYXlPb082NlZtVF9fTUpIYjh0N1BwSUM3ZTliY29sODJNOHBocUVpSkhTTGhkQmtxNTU?oc=5",
-      "source": "HuffPost",
-      "sources": [
-        "HuffPost",
-        "Breakingthenews.net",
-        "Internazionale",
-        "https://aapnews.aap.com.au/",
-        "NST Online",
-        "Illawarra Mercury",
-        "Goulburn Post",
-        "The Examiner"
-      ],
-      "date": "2026-11-28T21:08:00.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 20.42
-    },
-    {
-      "id": "jtm710",
-      "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenhycS1NS0RaQUgyVGRscDdHY0ticm00dWRXWUFuSGlDUktpbVB4SXE1MHJFTG84Y3k4OFRETWgydUl4bEM5VFB1TDZtb29uZFVrZ3RSbG9TOC1SYzhkdDZXUGVxcmp6ZDA2OUhzaGlSV050SDlCelJwUF9rXy1nZ3hLTDRROGhKZ2taVTc3cG5oRjZ0OXc?oc=5",
-      "source": "Fortune",
-      "sources": [
-        "Fortune",
-        "Investing.com",
-        "BigGo Finance",
-        "MLQ.ai"
-      ],
-      "date": "2026-11-28T22:43:45.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 18.3
-    },
-    {
-      "id": "8oo0rt",
-      "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamdvY3VveEZ5NkswYVdlcW9zWGJ1M1dqOEx1RVZRN05OSEVGazBjSlgyckI3ejNzZXJrRnhBd0djbDhiVl9TUXpKR0pfWUlJY0JCN0U2d1ZDREVvaDlMUGdMMzZoNG1FUTdCTkQ2Nm92cDdaSEFfSlJfczZfdzE1TWpMUzhZd2RTR183cFpDNHZjZE1HbnVJ?oc=5",
+      "id": "pvq7nt",
+      "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHVQaE5fVGoxSTNGcnQyZGdCV3NrNkZ2RVVkZ2JwWnpheFlUNWlpN1pCMzRReDMyVXE2N2dNRm1KbHhoTTNUTzlHQ2FEMUc5UVlJU2VXb3ZGUUJwNk9aRHBOSjJSa1pNVWh0cFc3TkF4bnlrUmxmVTBzLVo2SDFUYkg0cXZZa21ielA1NzU2MThSeC03ZVE?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "24/7 Wall St.",
-        "Yahoo Finance"
+        "The Motley Fool",
+        "The Globe and Mail",
+        "Yahoo Finance",
+        "AOL.co.uk"
       ],
-      "date": "2026-11-28T16:01:00.000Z",
-      "firstSeen": "2026-11-29T03:19:05.240Z",
+      "date": "2026-11-29T13:15:02.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 16.19
+    },
+    {
+      "id": "1c1id73",
+      "title": "SpaceX Falcon 9 Launches Cygnus NG-25 Cargo Mission",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1BUV0FVZC1UR1hOZjkyWTc3cGRfWktLT09wWjVqUko2aGt2NlJodjM2cUFfVElWYkNYajE4dE9PU2FXS3FGSlo2S3ZlMHVreW9LSTY0UjdpZW5WN1BCT3Z1UnZYOGhITm42bmsybzNWaHM2T3VoT0tHRTY1Mmx2Mm1R?oc=5",
+      "source": "TeslaNorth.com",
+      "sources": [
+        "TeslaNorth.com",
+        "Yahoo",
+        "Limapagi"
+      ],
+      "date": "2026-11-29T15:52:58.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.81
+      "score": 15.19
+    },
+    {
+      "id": "1529dq9",
+      "title": "SpaceX Targets November 29 Launch for Cygnus XL ISS Mission",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81NFJiZFN0QXM4dTA4MnN3cFMwSXNWQ2hvdGRtU1ZYVm81VTY1RDFXb3h2bVBkY2sxZm10UTVYQXQ4c0ZZYkJXNjl6Tm1sQXdvRlVEV1JtRkpSODI2Si03UEwxTnFSUQ?oc=5",
+      "source": "Demokratis.co.id",
+      "sources": [
+        "Demokratis.co.id",
+        "Peradaban.id",
+        "SuaraGarut.ID"
+      ],
+      "date": "2026-11-29T15:46:30.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 15.17
+    },
+    {
+      "id": "1hpoiql",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch",
+        "Kurdistan24"
+      ],
+      "date": "2026-11-29T19:10:00.000Z",
+      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "image": "",
+      "snippet": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "category": "connectivity",
+      "score": 14.88
     }
   ],
   "trending": [
-    "Tesla",
     "SpaceX",
     "Starlink",
-    "FSD",
-    "SatelliteInternet",
-    "Cybercab"
+    "Tesla",
+    "Robotics",
+    "Grok",
+    "FSD"
   ],
   "spark": [
-    {
-      "date": "2026-11-16",
-      "total": 120
-    },
     {
       "date": "2026-11-17",
       "total": 123
@@ -212,9 +195,13 @@
     },
     {
       "date": "2026-11-29",
-      "total": 15
+      "total": 112
+    },
+    {
+      "date": "2026-11-30",
+      "total": 38
     }
   ],
-  "summary": "139 stories (last 24h). Most active frontier: Tesla. Top story: Iran reportedly used Starlink in military operations against U.S..",
+  "summary": "150 stories (last 24h). Most active frontier: Starlink. Top story: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction.",
   "editor": null
 }
