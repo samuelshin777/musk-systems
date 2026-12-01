@@ -1,154 +1,136 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "business": 18,
-    "ai": 20,
-    "mobility": 24,
-    "connectivity": 45,
-    "space": 37,
-    "robotics": 3,
-    "neuro": 3
+    "mobility": 31,
+    "space": 34,
+    "ai": 29,
+    "business": 25,
+    "connectivity": 28,
+    "robotics": 1,
+    "neuro": 2
   },
   "topStory": {
-    "id": "d5qe3i",
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85d9IBiwFBVV95cUxPa1pVLWstN1RkWG5Md0Q1UGlnblhHc2NLZmlpXzd4cWYtakVjV2gwSWVSTEMtQ1hSaXdHaW40WmZIN2RSMEdxR2FrQWl6QnJ5UFdmRC1RYTFsMTlkVDhWb0dzZWpFTDNQYUxmU2dVLXktS3VlaEtYbFFrTjJjcjVPdUI5Uno5REE5OFdr?oc=5",
-    "source": "CNBC",
+    "id": "1m1l7il",
+    "title": "SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUxsUlFqNGZUWlRrN0FIX2tPcXRkWWNDckFUcEpWTFg0TjFLZmNCbXR3dktoU0wxTFNONWxoRG4tUi1EYlk5Tnk0aDRSTlJveTEyU0dBamVtX0lfNWlfZzdMV0tWMl90NldKUGlZMGtKU1NqZi1nekVkOVNuNVJxcXFqMFBack5r?oc=5",
+    "source": "Barron's",
     "sources": [
-      "CNBC",
-      "Sky News",
-      "Tech Times",
-      "voz.us",
-      "Yahoo",
-      "BigGo Finance",
-      "CNBC Technology"
+      "Barron's"
     ],
-    "date": "2026-11-29T18:43:29.000Z",
-    "firstSeen": "2026-11-30T03:44:46.038Z",
+    "date": "2026-12-01T08:37:55.000Z",
+    "firstSeen": "2026-12-01T11:15:01.490Z",
     "image": "",
-    "snippet": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+    "snippet": "",
     "category": "connectivity",
-    "score": 23.78
+    "score": 15.8
   },
   "topList": [
     {
-      "id": "1blu9mw",
-      "title": "SpaceX launches Northrop Grumman resupply mission to International Space Station",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3lmQ0hHVkZ5YkhuMlBEVnVkaEpJdTZ6U2x0QjFNX3F4c1hJWF9od3ZsNVY4Z1dHZ2FWN1pEa25aU1dWVFQzRkUydFVVVXlYWmFVYm5lbHVNNGNIWU9xaF9BanRTMEVremVRdDVwMFNqUUd5MUd4RWU0ZVNDQXp6WEFXakZla1pSVlVueDI1U283bmFRdmNHYUw0eHc0bjNwQkRTemVyNGpqcDZGT2xlMEhpUjdkaG5mNFE5YW1OWlMzM2pyclRpOXA4Yw?oc=5",
-      "source": "Orlando Sentinel",
+      "id": "1arhidk",
+      "title": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LTzQtU2NMUkEydUg3cWh0SjRKV1otTnRFdzE4Zld4bXROV2hUdmo3aUtZVWtvb1drNl9yYTlCVElucWdvQW9Kem5EQ1RtZHNDM1dWc0lDQVZoQkV6VXhDUlJEUjFDNF9ZTU12M2w4eXZxbm51RDFXcQ?oc=5",
+      "source": "Fortune",
       "sources": [
-        "Orlando Sentinel",
-        "CBS News",
-        "WESH",
-        "재경일보"
+        "Fortune"
       ],
-      "date": "2026-11-29T16:01:00.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "date": "2026-12-01T08:00:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 17.22
+      "score": 15.64
     },
     {
-      "id": "1tzl028",
-      "title": "Elon Musk’s Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFFb2NxaFFqZ2J2WkJ3ZGluNV9zOExzbW4tTHJrbENEVUNMX1dCUi1kQjJuNjJMLXl4TldFUFpyVUVJOGVZdGk0S0VON1NaZFBNSG9MN3dLYzd3a010WElZMXVrUEw2amxUV1FkMkNSM2FmYWhLUDhKVWszT2piWFFmdnlNMjZHazJjeUtnaHhXY2NScEU5YmwxeVp0Z3JaeGliR3BqcFh4d2lLNHFXQlB6ei14TDJrUE81S3J3?oc=5",
-      "source": "WSJ",
+      "id": "1n1y7a0",
+      "title": "Elon Musk visits Mar-a-Lago, pledges SpaceX shares after midterm losses",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOF9GMDBqdTdoTURYeUwwY1cyVmtTVDI4QzhvejdvZ19JdkY1NXBkYnVBSjMzNGNHVGRlb2NNa294c0pveVVEandIZ3VORm83M0pwR2lGZUkyT3VVSUlwWjFNbE1FRHViQkFzalFRVEZWSnVXOUJZN01FUmROOTFDdjNBWmVMOXZNdjJnNFlaQmQwNFVRbnZDSUYtVXdwYW1id0dtamVhYw?oc=5",
+      "source": "USA Today",
       "sources": [
-        "WSJ",
-        "KuCoin"
+        "USA Today",
+        "Daytona Beach News-Journal",
+        "Sarasota Herald-Tribune",
+        "The Florida Times-Union"
       ],
-      "date": "2026-11-30T02:37:10.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "date": "2026-11-30T18:24:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 16.69
+      "score": 15.26
     },
     {
-      "id": "pvq7nt",
-      "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHVQaE5fVGoxSTNGcnQyZGdCV3NrNkZ2RVVkZ2JwWnpheFlUNWlpN1pCMzRReDMyVXE2N2dNRm1KbHhoTTNUTzlHQ2FEMUc5UVlJU2VXb3ZGUUJwNk9aRHBOSjJSa1pNVWh0cFc3TkF4bnlrUmxmVTBzLVo2SDFUYkg0cXZZa21ielA1NzU2MThSeC03ZVE?oc=5",
+      "id": "bw9s7w",
+      "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzVBVmktc1RoSkJybVJ0b1puUllsOVd3T1R4dnk5VVFnT3lFMjFQTTdpX3BZaGRTQjRYNWkwQkNLVTFtUGgxaktIbGpvVGFFY2hLSGVpamJFUTRBa19iMTZucDlIdENSVzN1ZUJNNnpzalpwRHFleC1DUGtSaUVrdzM3dng5bmlWMmF0Z2NGbzU4dw?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "The Motley Fool",
-        "The Globe and Mail",
-        "Yahoo Finance",
-        "AOL.co.uk"
+        "Yahoo Finance"
       ],
-      "date": "2026-11-29T13:15:02.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "date": "2026-12-01T03:30:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.56
+    },
+    {
+      "id": "1bpkcqg",
+      "title": "Elon Musk’s SpaceX to use Bloom Energy fuel cells to power Texas data centre: report",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPak5kc3ZNLUxBN3YybXlIV0tYZXV1TFJFTkxWc25Nek9lajVDSnU5NDNOU2RublNhQk4zZ1htNFkzU0xMS2FhV0NzQ05HTHE0NkhjdTcxRGpZZmdSZi02MWVvNjRuZU9yY1AzUHhxZWtkZzJxY2twd09BOFZNX1U4NVV6dmw1QQ?oc=5",
+      "source": "The Independent",
+      "sources": [
+        "The Independent",
+        "Newswav"
+      ],
+      "date": "2026-12-01T09:23:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 14.49
+    },
+    {
+      "id": "qwij1v",
+      "title": "One roof for Elon Musk’s empire, and a bailout for Tesla shareholders",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0laZUFpSFE2ZGhaMDQycUU4V1BmS3ZQWHBITVQyaHVmS1NHNF82UXB5UWZTYzNVdzkwTlM1NFRNdGg2OEVTUS1xbG5yeE9WVVRNcC1PS2ZBM2JsMVV4YlM1UzJ5RkxaVGtjY1BVbExZSU9pdkl1RndhR1JGZWJqckRTbnZ0Ty1DRWNLNw?oc=5",
+      "source": "Fortune",
+      "sources": [
+        "Fortune"
+      ],
+      "date": "2026-12-01T11:09:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 16.19
+      "score": 14.47
     },
     {
-      "id": "1c1id73",
-      "title": "SpaceX Falcon 9 Launches Cygnus NG-25 Cargo Mission",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1BUV0FVZC1UR1hOZjkyWTc3cGRfWktLT09wWjVqUko2aGt2NlJodjM2cUFfVElWYkNYajE4dE9PU2FXS3FGSlo2S3ZlMHVreW9LSTY0UjdpZW5WN1BCT3Z1UnZYOGhITm42bmsybzNWaHM2T3VoT0tHRTY1Mmx2Mm1R?oc=5",
-      "source": "TeslaNorth.com",
+      "id": "1uul9ac",
+      "title": "Elon Musk moves closer to consolidating his AI business empire",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2o5am85M1NmR2g2czBGSjUtdzE0T0kydC1HODlSTU9UZE1RTFhDV0Q1RlY3NmxUSW1aNk1vUEMzWDMxQVlaOVFSX0Z2azFQRlJad2pOVWxOdU5GQ3ZsZ09RWXRxZFZkOXFqTDFJTjVyYmJyYVc3MFAtaTg4bEhDOVJFeUFHN1hidGw1cmtXc2thdGE1TVZkbzBrc01iWHlJLVNJZU4tNVRKSFhnTExrZl85dklUaWluQzZ4bE81WQ?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "TeslaNorth.com",
-        "Yahoo",
-        "Limapagi"
+        "Yahoo Finance"
       ],
-      "date": "2026-11-29T15:52:58.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
+      "date": "2026-12-01T11:00:00.000Z",
+      "firstSeen": "2026-12-01T11:15:01.490Z",
       "image": "",
       "snippet": "",
-      "category": "space",
-      "score": 15.19
-    },
-    {
-      "id": "1529dq9",
-      "title": "SpaceX Targets November 29 Launch for Cygnus XL ISS Mission",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81NFJiZFN0QXM4dTA4MnN3cFMwSXNWQ2hvdGRtU1ZYVm81VTY1RDFXb3h2bVBkY2sxZm10UTVYQXQ4c0ZZYkJXNjl6Tm1sQXdvRlVEV1JtRkpSODI2Si03UEwxTnFSUQ?oc=5",
-      "source": "Demokratis.co.id",
-      "sources": [
-        "Demokratis.co.id",
-        "Peradaban.id",
-        "SuaraGarut.ID"
-      ],
-      "date": "2026-11-29T15:46:30.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.17
-    },
-    {
-      "id": "1hpoiql",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "TechCrunch",
-      "sources": [
-        "TechCrunch",
-        "Kurdistan24"
-      ],
-      "date": "2026-11-29T19:10:00.000Z",
-      "firstSeen": "2026-11-30T03:44:46.038Z",
-      "image": "",
-      "snippet": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "category": "connectivity",
-      "score": 14.88
+      "category": "ai",
+      "score": 14.43
     }
   ],
   "trending": [
     "SpaceX",
-    "Starlink",
     "Tesla",
-    "Robotics",
+    "Starlink",
+    "FSD",
     "Grok",
-    "FSD"
+    "xAI"
   ],
   "spark": [
-    {
-      "date": "2026-11-17",
-      "total": 123
-    },
     {
       "date": "2026-11-18",
       "total": 107
@@ -199,9 +181,13 @@
     },
     {
       "date": "2026-11-30",
-      "total": 38
+      "total": 79
+    },
+    {
+      "date": "2026-12-01",
+      "total": 71
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Starlink. Top story: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction.",
+  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger.",
   "editor": null
 }
