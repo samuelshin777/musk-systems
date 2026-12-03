@@ -394,6 +394,15 @@
       "space": 31,
       "robotics": 4,
       "ai": 23
+    },
+    "2026-12-03": {
+      "total": 150,
+      "mobility": 36,
+      "neuro": 9,
+      "space": 36,
+      "connectivity": 29,
+      "ai": 12,
+      "business": 28
     }
   }
 }

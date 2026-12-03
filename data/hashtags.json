@@ -1,73 +1,69 @@
 {
-  "updated": "2026-12-02T17:52:50.851Z",
+  "updated": "2026-12-03T21:51:55.793Z",
   "hashtags": [
     {
       "tag": "#Tesla",
-      "score": 52
-    },
-    {
-      "tag": "#ElonMusk",
-      "score": 41
+      "score": 80
     },
     {
       "tag": "#SpaceX",
+      "score": 43
+    },
+    {
+      "tag": "#ElonMusk",
       "score": 39
     },
     {
       "tag": "#Starlink",
-      "score": 37
+      "score": 19
+    },
+    {
+      "tag": "#Cybercab",
+      "score": 19
     },
     {
       "tag": "#Neuralink",
-      "score": 17
+      "score": 15
     },
     {
       "tag": "#Robotics",
       "score": 14
     },
     {
-      "tag": "#SatelliteInternet",
-      "score": 13
-    },
-    {
-      "tag": "#Cybercab",
-      "score": 11
-    },
-    {
-      "tag": "#SpaceExploration",
-      "score": 11
-    },
-    {
       "tag": "#xAI",
-      "score": 10
-    },
-    {
-      "tag": "#BrainComputerInterface",
-      "score": 10
-    },
-    {
-      "tag": "#FSD",
-      "score": 9
-    },
-    {
-      "tag": "#Optimus",
-      "score": 8
-    },
-    {
-      "tag": "#Starship",
-      "score": 6
-    },
-    {
-      "tag": "#Robotaxi",
-      "score": 6
+      "score": 12
     },
     {
       "tag": "#Grok",
+      "score": 11
+    },
+    {
+      "tag": "#FSD",
+      "score": 11
+    },
+    {
+      "tag": "#Robotaxi",
+      "score": 10
+    },
+    {
+      "tag": "#Starship",
+      "score": 8
+    },
+    {
+      "tag": "#SatelliteInternet",
+      "score": 7
+    },
+    {
+      "tag": "#SpaceExploration",
       "score": 5
     },
     {
-      "tag": "#TSLA",
+      "tag": "#TowerCatch",
       "score": 5
+    },
+    {
+      "tag": "#Optimus",
+      "score": 4
     },
     {
       "tag": "#Nasdaq",
@@ -78,11 +74,11 @@
       "score": 4
     },
     {
-      "tag": "#ReusableRockets",
-      "score": 4
+      "tag": "#Blindsight",
+      "score": 3
     },
     {
-      "tag": "#Falcon9",
+      "tag": "#FalconHeavy",
       "score": 3
     },
     {
@@ -90,7 +86,7 @@
       "score": 3
     },
     {
-      "tag": "#BoringCompany",
+      "tag": "#Starbase",
       "score": 3
     },
     {
@@ -98,7 +94,11 @@
       "score": 3
     },
     {
-      "tag": "#TowerCatch",
+      "tag": "#TSLA",
+      "score": 3
+    },
+    {
+      "tag": "#CleanEnergy",
       "score": 3
     },
     {
@@ -114,14 +114,6 @@
       "score": 3
     },
     {
-      "tag": "#Mars",
-      "score": 2
-    },
-    {
-      "tag": "#Moon",
-      "score": 2
-    },
-    {
       "tag": "#PayPal",
       "score": 2
     },
@@ -130,19 +122,19 @@
       "score": 2
     },
     {
+      "tag": "#ReusableRockets",
+      "score": 2
+    },
+    {
       "tag": "#HumanoidRobot",
       "score": 2
     },
     {
-      "tag": "#AutonomousDriving",
+      "tag": "#BrainComputerInterface",
       "score": 2
     },
     {
-      "tag": "#Blindsight",
-      "score": 1
-    },
-    {
-      "tag": "#FalconHeavy",
+      "tag": "#Falcon9",
       "score": 1
     },
     {
@@ -150,7 +142,7 @@
       "score": 1
     },
     {
-      "tag": "#Starbase",
+      "tag": "#BoringCompany",
       "score": 1
     },
     {
@@ -160,33 +152,41 @@
     {
       "tag": "#Megapack",
       "score": 1
+    },
+    {
+      "tag": "#ArtificialIntelligence",
+      "score": 1
+    },
+    {
+      "tag": "#ElectricVehicles",
+      "score": 1
     }
   ],
   "keywords": [
     "Tesla",
-    "Elon Musk",
     "SpaceX",
+    "Elon Musk",
     "Starlink",
+    "Cybercab",
     "Neuralink",
     "Robotics",
-    "Satellite Internet",
-    "Cybercab",
-    "Space Exploration",
     "xAI",
-    "Brain Computer Interface",
-    "Full Self-Driving",
-    "Optimus",
-    "Starship",
-    "Robotaxi",
     "Grok",
-    "TSLA",
+    "Full Self-Driving",
+    "Robotaxi",
+    "Starship",
+    "Satellite Internet",
+    "Space Exploration",
+    "Tower Catch",
+    "Optimus",
     "Nasdaq",
     "Cybertruck",
-    "Reusable Rockets",
-    "Falcon 9",
+    "Blindsight",
+    "Falcon Heavy",
     "Dragon",
-    "Boring Company",
+    "Starbase",
     "IPO",
-    "Tower Catch"
+    "TSLA",
+    "Clean Energy"
   ]
 }

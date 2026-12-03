@@ -1,141 +1,142 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "business": 13,
-    "mobility": 34,
-    "connectivity": 41,
-    "neuro": 4,
-    "space": 31,
-    "robotics": 4,
-    "ai": 23
+    "mobility": 36,
+    "neuro": 9,
+    "space": 36,
+    "connectivity": 29,
+    "ai": 12,
+    "business": 28
   },
   "topStory": {
-    "id": "1w51pxo",
-    "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUkIxOWpTZmdTbmNXOThSeGxVbTh3VTk2SGlneXcyR2k0djNmbnNDRndqbW9PMXVHSTJXMGlQanQxZXRvUnJmZXptc1pJMmNrVnN5Y1FfUFRfdTNhWGc?oc=5",
-    "source": "BBC",
+    "id": "1ck6sr6",
+    "title": "Tesla shareholders set to meet as SpaceX merger talks loom",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+    "source": "Reuters",
     "sources": [
-      "BBC",
-      "Yahoo",
-      "Sky News"
+      "Reuters",
+      "NewsNation",
+      "Merced Sun-Star",
+      "San Luis Obispo Tribune",
+      "Kansas City Star"
     ],
-    "date": "2026-12-02T09:05:43.000Z",
-    "firstSeen": "2026-12-02T17:52:50.851Z",
+    "date": "2026-12-03T16:28:14.000Z",
+    "firstSeen": "2026-12-03T21:51:55.793Z",
     "image": "",
     "snippet": "",
-    "category": "connectivity",
-    "score": 16.83
+    "category": "space",
+    "score": 23.61
   },
   "topList": [
     {
-      "id": "d3jnku",
-      "title": "Chinese experimental satellites demonstrate close formation in Starlink-heavy orbit",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjZFdUlLMjEtY1pySGJFOWpRZ0VYUTVtbk92NUFvVDQxS0pQUTBlY0l6aGN0ZmNSV2hGVUNZRUc3R1FjblQ2X1kzMlJPYm0zeHBtcmQzUGNleUdRR3JtOXJ4cEhQTXJHSlNiXzNxZ2s1TVBqbkEwTkhublJqbUVDWThKazJVMkhDakRSdFlYTF93VG1YcUZaOFZ5YWdXeTVNbEd2MUl5YmZUUQ?oc=5",
-      "source": "SpaceNews",
+      "id": "hvq7vv",
+      "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01zYTBuQVNuVm1yVlJNM19xaE4wZF9SODB5cFFMMnlaanZxQnZSZElPM2Q5QmZqQzlnSWpTYzZBUy1GQlpOTExid0xid19xLWM5ZUhDU1dheFFGa3dZTnF5TVUtMHRXaGo5WG0zU2RrYWhnd2VuWEktZ2Z5aERfYnFCNEJZM1VDVzBxT1NydS16UXlnQXRoTzRzb002SjhFaEVoNjN1c3RZQlVhN1E?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "SpaceNews"
+        "Yahoo Finance",
+        "Yahoo Finance UK",
+        "Coinpedia"
       ],
-      "date": "2026-12-02T12:36:04.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
+      "date": "2026-12-03T14:38:20.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
       "image": "",
       "snippet": "",
-      "category": "connectivity",
-      "score": 15.64
+      "category": "space",
+      "score": 18.68
     },
     {
-      "id": "tglgkj",
-      "title": "Elon Musk’s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors.",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUnlQQjhaeTlRRkUyeUNtUnVEQ25lc3h3VDlpZEdiUTVwY0VzNUZGS19PZG9rNU9qVEJYTEpCNHJXWXhHRGs2RmIyMHRhMWtJR2lHRTNYZHNfLWVnTzhEdWpOWUJlVFJVckt3QzlGSVl5UEltcWItMTU1WndHWlJabDAtN0gxRkczUzhRYmFGTFMwMm9ibUoweVVCLURvb0RSMUpJejRWekJQanRRU09QMUViY29YOTI5VldjME12dDh5ZW1vTDEyOVpSak1HQllBdGV5ZW1DVGMtblE1aTZPZ1JqRThuX01UMTNZVU1hUUN3ZkRFV3lB?oc=5",
-      "source": "Barchart.com",
+      "id": "5snbxi",
+      "title": "Musk says Neuralink’s first Blindsight implant is coming ‘soon’—date not included",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rYzB5MnE3MkYyX3FVMDNfSEZlUU82dzlFUDE3cmhIV2JjZmE1dXM0M3NaVFc2VUZaQmxGV2diNXZBZw?oc=5",
+      "source": "Digg",
       "sources": [
-        "Barchart.com"
+        "Digg",
+        "Unboxholics",
+        "TeslaNorth.com"
       ],
-      "date": "2026-12-02T17:00:28.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
+      "date": "2026-12-03T12:03:00.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
       "image": "",
       "snippet": "",
       "category": "neuro",
-      "score": 14.76
+      "score": 16.61
     },
     {
-      "id": "75vojh",
-      "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-      "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
-      "source": "Electrek",
+      "id": "1w9mqqo",
+      "title": "Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lTS0FjQlBuWjZ3dlZQMU5RWFQwSEFmb0RwU09iLWowMHI5Y1Rkc004TW1KeGVqOHNleEhWNlAwM0FzUnRFYkRnWnhwTk1rLTkxWFZBMlVZTlU4cFV6a21WNlllSzBJT2tpN2pQQzJ0X01iNWRjY01WTXAydWtXQldjQWowdHB5b1oyNFpFbVdUSmc?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Electrek"
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
-      "date": "2026-12-02T14:59:13.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&w=1600",
-      "snippet": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is contested: the re-election of board…",
-      "category": "space",
-      "score": 14.73
-    },
-    {
-      "id": "17js52w",
-      "title": "Quantum Cyber Unveils GMUL 16: A Fully NDAA-Compliant Starlink-Enabled Autonomous Drone, Designed, Built and Flight-Tested at the Company's Bridgeport, Connecticut Facility",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc05WSGZPSWQtdnF0NER1ZkhENzNRVjdtU21vUW12X0dXcXdBbEVtRGVZeUxCZGJLZS16NVBtdmVVZS1QSkwyOXhWVXg4YmV2RHZJRmEwc0Vmc2lIOTVjTmFSNU9FV2RYTUVpX2c0eTBocjFIbFprRWNFeVBtdHU0eXZhaXFLN3hpZ052UzBvcjYxOWFjS1Z6RXdBMTZQNnVnMzJWTDkwSm9wNTg?oc=5",
-      "source": "TMCnet",
-      "sources": [
-        "TMCnet",
-        "The Manila Times"
-      ],
-      "date": "2026-12-02T12:46:14.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
+      "date": "2026-12-03T17:24:02.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
       "image": "",
       "snippet": "",
-      "category": "connectivity",
-      "score": 14.68
+      "category": "mobility",
+      "score": 16.33
     },
     {
-      "id": "1vehrxn",
-      "title": "Rubio says he has checked Starlink in Ukraine and confirms system is working",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYUlaQWtxcnpsc3N6eVVXUUw1OGlhZU5zY1pTcXlkLVl1NjM5SlNzZklaaHNhUW5TMlAxdFVaSDhFRGlmV0Y1em1rdjdaRDZwTlRvRDVBa0Z4MThDQ2tLT0g2SWjSAXBBVV95cUxNZFRPSnd6eDlXM244VEs2Ym92S1U5aHZzcXVnRDI3aVlXejdTbC1pSjlERUUxTzhKQXhVTXJnWnROYUpDcGpiWEZwbXdRV1pheGRjSVlHeFJzQXAxNURKdFVYN0FRZU1wdHBSbC1iZjI3?oc=5",
-      "source": "Українська правда",
+      "id": "1mlbsf4",
+      "title": "Bill Gates on Elon Musk’s “horrendous lie” about USAID and DOGE.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVG1HWDk3VnIyV3pucDZXSXRUX2ExTmUyaDZJRm5lN3JPZnZQb295U2FPWnRTSVdtV18zdTdiYUZpQmZ1LWYtenI5VkZqcWxQS3BoNFotR2hTQmVFNjgxeG1ZMWxTTUZXZEVFUWJuVWFTcG5MR2hJZHREVFloN21yNFpjU1FzQi1PNWNmTkdBY0xBaTlKMTNSVGpMT1N5Y0k?oc=5",
+      "source": "The Verge",
       "sources": [
-        "Українська правда",
-        "Mezha.net",
-        "The New Voice of Ukraine"
+        "The Verge"
       ],
-      "date": "2026-12-02T11:51:59.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 14.46
-    },
-    {
-      "id": "zc2qdh",
-      "title": "Intel Falls on Report of Delay at Musk’s Terafab Manufacturing Plant in Texas",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjd1NVlZelJUd3hCUFBtUU12WGY1c1pDWEkxRVRsNUJpaUhLSEVaMWstem8yQmFUU1R1ZWxid1JrcXc5TVhjZlR4TFZPaEVqS0RndjlEYTdfRUUybmVoUmJuaExwZXZBM2lfLTBYWEdHTm1wamJhWkZweXFwOWxlc2FMQ1dFTkl0NXhndHNfRnR2UUU?oc=5",
-      "source": "Barron's",
-      "sources": [
-        "Barron's"
-      ],
-      "date": "2026-12-02T17:42:00.000Z",
-      "firstSeen": "2026-12-02T17:52:50.851Z",
+      "date": "2026-12-03T20:29:32.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 14.45
+      "score": 15.63
+    },
+    {
+      "id": "1rty66",
+      "title": "Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtTNzJIMk1KUWVFS2NqRndybXNlYWZHX0VuQUxGMU9hTFAzV2dHSjd1bzlQdnRTT3JySFpnUmw2dVE1UkV4dkxUcHpud3hXSllNZzRtLWhFUGNJMC1yUTBqQzBVbmJ4Rzl0eXU1UkVaSVBZTEhYZmQ1eHhraDZKYm5DZ3Q1a3hndkZGX3dEVVlZR3JJQjZGSGNQcll1WGg4RUdaQktnaDJ0eWxo?oc=5",
+      "source": "Business Insider",
+      "sources": [
+        "Business Insider"
+      ],
+      "date": "2026-12-03T21:28:00.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 15.39
+    },
+    {
+      "id": "jzkwy3",
+      "title": "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0NGNkp2bmh6azgxdnVWYmJ5X1dyOEV0bWpRbmIwWGtiSURiT1R2MHlScUpJNFl0UVZaWjhhZmtEUERBeFlsMUpxeFhTdHh6eXZLS0VhM3d6NUVCcHNRZTgzR19zVTY5bkhaRElzSkpIRlZwQzg2bkh1Nk51UlpzTTVrQUNzNlBIYkRYa2JiSlVtaUtYM1dVNmM0NkprdFp1Y0Y4LUtWc2JiNGZKWkdwbldpaFJFbXh0eWdfOVlnRDlKUQ?oc=5",
+      "source": "TradingView",
+      "sources": [
+        "TradingView",
+        "Benzinga"
+      ],
+      "date": "2026-12-03T14:35:35.000Z",
+      "firstSeen": "2026-12-03T21:51:55.793Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 15.17
     }
   ],
   "trending": [
     "Tesla",
-    "Starlink",
     "SpaceX",
+    "Starlink",
     "Cybercab",
-    "Robotics",
-    "Grok"
+    "Neuralink",
+    "FSD"
   ],
   "spark": [
-    {
-      "date": "2026-11-19",
-      "total": 137
-    },
     {
       "date": "2026-11-20",
       "total": 139
@@ -187,8 +188,12 @@
     {
       "date": "2026-12-02",
       "total": 150
+    },
+    {
+      "date": "2026-12-03",
+      "total": 150
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Starlink. Top story: UK to sanction 'Russia's answer' to Starlink satellite system.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla shareholders set to meet as SpaceX merger talks loom.",
   "editor": null
 }
