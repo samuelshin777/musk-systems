@@ -1,57 +1,9 @@
 {
-  "updated": "2026-12-03T21:51:55.793Z",
+  "updated": "2026-12-04T11:18:32.260Z",
   "answers": [
     {
       "q": "What is the latest Elon Musk news today?",
-      "a": "As of 03 Dec 2026: 150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla shareholders set to meet as SpaceX merger talks loom.",
-      "links": [
-        {
-          "title": "Tesla shareholders set to meet as SpaceX merger talks loom",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-          "source": "Reuters",
-          "date": "2026-12-03T16:28:14.000Z"
-        },
-        {
-          "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01zYTBuQVNuVm1yVlJNM19xaE4wZF9SODB5cFFMMnlaanZxQnZSZElPM2Q5QmZqQzlnSWpTYzZBUy1GQlpOTExid0xid19xLWM5ZUhDU1dheFFGa3dZTnF5TVUtMHRXaGo5WG0zU2RrYWhnd2VuWEktZ2Z5aERfYnFCNEJZM1VDVzBxT1NydS16UXlnQXRoTzRzb002SjhFaEVoNjN1c3RZQlVhN1E?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-03T14:38:20.000Z"
-        },
-        {
-          "title": "Musk says Neuralink’s first Blindsight implant is coming ‘soon’—date not included",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rYzB5MnE3MkYyX3FVMDNfSEZlUU82dzlFUDE3cmhIV2JjZmE1dXM0M3NaVFc2VUZaQmxGV2diNXZBZw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-03T12:03:00.000Z"
-        }
-      ]
-    },
-    {
-      "q": "What is SpaceX working on right now?",
-      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX (CNBC Technology, 03 Dec 2026); Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA) (Seeking Alpha, 03 Dec 2026).",
-      "links": [
-        {
-          "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-          "source": "CNBC Technology",
-          "date": "2026-12-03T21:37:14.000Z"
-        },
-        {
-          "title": "Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjlTd2JZWTM5MkFJSF9LcGxiOG9kMDZoM3VZM1h6b3IyWks5X2NaTm1lazgxVkxMaG11TjV1dUtxallCeV8zMGw2N0lkT0NYMVgyaGdfbmtVRFFzUjNQUko1MndYM3E4RklEMjNJU0tFS2ptVGdBbjlWRVZ0dnUxZkM1VlBmWTVFNnlHNDVmS3JwYWswQTJkUmpTUDJabmdLc1BYdDVDRG1BUHlybllQbEoxZWdzdw?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-03T21:35:51.000Z"
-        },
-        {
-          "title": "The auditor general is looking into the province’s secret Starlink payout",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oQ1VXclVyQ3RncEtkNlNuVDFQOE1FY183RXZveEJsVVN2NXNDZURDbllMaFF1Qlh6bkRBdlVoSzNvRHV3b1BvYTRxVHhMZE1reXFaOU00MXhPMFA2a1Jwa1hB?oc=5",
-          "source": "Toronto Life",
-          "date": "2026-12-03T21:35:49.000Z"
-        }
-      ]
-    },
-    {
-      "q": "What is Tesla working on right now?",
-      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Elon Musk expects Tesla FSD approval in the EU and China this month (Crypto Briefing, 03 Dec 2026); Musk leaves door open to saving Tesla Cybertruck after pushback (Electrek, 03 Dec 2026).",
+      "a": "As of 04 Dec 2026: 150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk expects Tesla FSD approval in the EU and China this month.",
       "links": [
         {
           "title": "Elon Musk expects Tesla FSD approval in the EU and China this month",
@@ -60,46 +12,94 @@
           "date": "2026-12-03T21:44:25.000Z"
         },
         {
-          "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
-          "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
-          "source": "Electrek",
-          "date": "2026-12-03T21:34:00.000Z"
+          "title": "Elon Musk says MKBHD should save his head as Tesla prepares to sell a 'few' Cybercabs",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ?oc=5",
+          "source": "Business Insider",
+          "date": "2026-12-03T23:01:00.000Z"
         },
         {
-          "title": "Tesla’s Cybercab Tests US Regulatory Structure: Honor System On Wheels",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmY2dmNEcFpyTXBwSXBEdXVmVnhEMFZaUnhiMUI0cUdDRWUyaFRLLTZxS0Q1dVo3QUdEZlZJNm5PSnBkYnlhZ2l0cXhRQkE4eGJwYkI3cFJUUGZaLVY5MlNSbk1Vb0VtbnN3Q2NFSGFGSUtEVWdvNDk0c3JkRlcxOFQ4RGlJRlFFUUdwQzY3QlVLZDRHdjFSX0hfaW5Td29tM3AtZlNMYzEzeDB6R29oMTFDRUEta3lzOUdxSlhpNA?oc=5",
-          "source": "Forbes",
-          "date": "2026-12-03T21:32:00.000Z"
+          "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmVZYXlLbVNGN3ZSSkt0NXlSbWlKMndCZkF3TDhoWmx5UEQ3aUxocnd1VGlsRUk3UjRxOTQxSFZuRFlNSXJIb3Q0enZOREM0aXZEQVpjcFcxc0Y2Rm90dG9vM2Q5Ql9DaFV4RlJQWUJTMXUzVFVmZjRGeFJCaE1oQjZZejVNNGxOWG5wYThxaVE4UkVCUVE?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04T10:00:50.000Z"
+        }
+      ]
+    },
+    {
+      "q": "What is SpaceX working on right now?",
+      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: AT&T Urges FCC to Inspect Starlink Mobile’s $8B Spectrum Buy (Inside Towers, 04 Dec 2026); SpaceX plans to make Vietnam a Starlink production hub (Vietnam.vn, 04 Dec 2026).",
+      "links": [
+        {
+          "title": "AT&T Urges FCC to Inspect Starlink Mobile’s $8B Spectrum Buy",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaE53NGV0OERkWmdlUjEweDlpdGNibWNRcFFZQVEwdDJjdlRlLWFDRmlhV1NOTnBTS1p0VHo2eVRjVEQ4enJOQ0pCNWpkNVNvaG84THNBc0JSdkFvNkc1UHBPb0twcnBXR0NoSWtRNHB5ZFpKUnk3RE5JU01xanBZV1MwME1xWUtMV3B3?oc=5",
+          "source": "Inside Towers",
+          "date": "2026-12-04T11:08:00.000Z"
+        },
+        {
+          "title": "SpaceX plans to make Vietnam a Starlink production hub.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUdMY29CQmJ2VGdwU2dYU25fUzZsdDBYQk50cXdjYWd5dHRNSm01OWxDbWhBTnBEekx0Y2x4TklMa0hwallHcDFJd3lNb050TTFDRnNyMlloWVhYUjhQVmxhLUtEZ3ZNdzVuMzRfQ0dINldvVW1QZHpmT2k4UXpDREFEUGVBV3RtYkw3Rg?oc=5",
+          "source": "Vietnam.vn",
+          "date": "2026-12-04T10:17:22.000Z"
+        },
+        {
+          "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUFN2d3QzYU5tVUY4Y3pmVnlEUVZnd3ZSRG1SdHV6NlBZSTBZazdRbW4templMnBNTHhOVzVzTXEtYzF6Tk43VGQ1VzNKRmYxQ0RiOTVwemY4YmJ1RERZZF9oa2ZoZVc4b2RiZGJmZGR5NHY0OFRnVXAwNngzc3Y0S3B6NVVGTGxQUC0weUlEVEI4R1R0M3Y2cUZXZmM3dnJJeHcxNE9GMG5rWEVZcWl2RExGWUNwZ1M3R3lpaUphYXROSGZuRW1scTRDMXU3TDFIREhRZVRXSXdZQmhHM0wxOVZCSWNXWWtZcFI1M0Y3TjF2a0VIMGVNa3Zfb2tpZw?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-04T10:11:54.000Z"
+        }
+      ]
+    },
+    {
+      "q": "What is Tesla working on right now?",
+      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla Opens FSD to Chinese Buyers, Activation in Two to Six Weeks (eletric-vehicles.com, 04 Dec 2026); Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website (CarNewsChina.com, 04 Dec 2026).",
+      "links": [
+        {
+          "title": "Tesla Opens FSD to Chinese Buyers, Activation in Two to Six Weeks",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWVCRGM4TGxycW9LSWRRNmFxak13MDhqcUtHblB3M1ZjX0c5YVJZMjlGOWhBLVpQM0drZXg4STI0dHM0SjBWSVBVY3dMRjdaalNVaV8tR3p4VDZLY210VWlSdmY3cy0ydWtsMjRzTjM2ZXVfRndtLWxmRzhPWnFKMXBFMW5PdXBCcWNIRXRsek1CYUsyWkFoUW44Vi1YN3ZTbWc?oc=5",
+          "source": "eletric-vehicles.com",
+          "date": "2026-12-04T10:55:00.000Z"
+        },
+        {
+          "title": "Tesla starts pushing its FSD-based driver assistance to owners in China, pulls EAP from its website",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEpnRVlkZG1qbjRRTURNbDBTSk5JeUM5QUVqck5saGw5eGYwb2t1ZVk2SlJ1WUtFWWtkcHI5VURXMzlPSHNBVENnOE9qVTlfQ3pNZ1pRRzZTcFdVbWV0UVlGRjBxWW0zOURjOTcxeVVxaWNYMWZhTkhGWWtfMWVDY3NGNkVuWm52RlViQ0tSZWZxYTc3c25oUDlGZGpVeHhpZjV2eTJnNHY0VkRTbFV4bG9JR3U3V2xBT2VyZzZMUjlkYThmYnVINmVNNDB3aWdk?oc=5",
+          "source": "CarNewsChina.com",
+          "date": "2026-12-04T10:42:00.000Z"
+        },
+        {
+          "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNamNObjJ2NkdRMkJyb3lSV1U2NERrdEh4TEYzOXhLOWcyckJETl9pZVR2VmRHZkVwS18xTHdiSmVxZGV6X0JnSmFTazRvNVkzM3hzR2xOd1lBZF9KRk12TTRjendsQjF6NnNIMTU1cTB6N1N2X2NKUFZYRWVoX0JiRXpZWVVHdG1NSUNRQ1pEN1VxcFBjelotQU9nd1ZTcm5DY1E?oc=5",
+          "source": "CnEVPost",
+          "date": "2026-12-04T10:19:19.000Z"
         }
       ]
     },
     {
       "q": "What are xAI and Neuralink doing now?",
-      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Why Jake Schneider Joined Neuralink’s PRIME Study (TeslaNorth.com, 03 Dec 2026); Tesla FSD vs Rivian Autonomy+ Ahead of Autonomy & AI Day (RivianTrackr, 03 Dec 2026).",
+      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Elon Musk: Artificial intelligence and robotics are the only way out of the U.S. public debt crisis (صوت الإمارات, 04 Dec 2026); StarLink demonstrates AI readiness at GITEX Global 2026 (TahawulTech.com, 04 Dec 2026).",
       "links": [
         {
-          "title": "Why Jake Schneider Joined Neuralink’s PRIME Study",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRWt5RzhWM01nVjZqM3hxcXpsa2EzaVluVGV6RkZGd3dSbFZhOXQ1Z3NYdlBnS1ZPZEpXdm1rOFhEV2RJc1JpUngzMzkyTE1FYWVBNHhCaFMxNDFEMld3OWhpVXk1SGZObnlkRHpXTFN6WXpnYlR2MkhzVlpIUU1xLQ?oc=5",
-          "source": "TeslaNorth.com",
-          "date": "2026-12-03T21:41:38.000Z"
+          "title": "Elon Musk: Artificial intelligence and robotics are the only way out of the U.S. public debt crisis",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcF9YVXFFVTIwVWtURzRpNWEwYWJmejNLa0Q3SUI1U3FpelJRX1VmaXFkTnZMRmtrNVBrd1J2dEczdjRWSmdaR2NQZ3Ayb3ZpQ2J0SGxCWmttT3VuOU1FR3EtaDdzQjR4TFdfNms3WmNPQnpZa1V0YTJheGdZZDE0RFNmc2JEOVJsYXlKcHk3MDVtazZmNFRRNVVGLXF0eTRZT2VQaFFtQjNVSmhrMzNtcTJWMGpPUUR2ekJ5N0pncXZHZEd0VEk3VkJTTExTalR6MG4xcnluYTJwTkd6WXY4d2RoNnJBT2JK?oc=5",
+          "source": "صوت الإمارات",
+          "date": "2026-12-04T08:33:56.000Z"
         },
         {
-          "title": "Tesla FSD vs Rivian Autonomy+ Ahead of Autonomy & AI Day",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCU1JSRGttaW1KQmplRDhCOUFVOHZrZExUMnNNZmh5eFczcVBRYktGZnp5VFAwaWczVXZvWmpmVmc2VTh2eGJRR29HdGFILW5XR1NvREloSll4VmJDWk5QbHJJSXdyYWRtdjJVS05sY1BFQQ?oc=5",
-          "source": "RivianTrackr",
-          "date": "2026-12-03T21:34:06.000Z"
+          "title": "StarLink demonstrates AI readiness at GITEX Global 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXIzNm9DVldxSllBdjU4djV0RGFWRFhYamtZVmxjRWRyUERpVlVRWnpPSUpiaDFCQW5kcXRtdm11OTFWZWdBNXRKVDg4UVhTanNqbnl3NkYtbk9mbmNDSXBzNkZJTzZFV1RTbWFIQllzTGNkdkdqWGo5aGxVSC10endncUk4QWdvMmVDbVJRVFFSa1BmTWhOM3FlRQ?oc=5",
+          "source": "TahawulTech.com",
+          "date": "2026-12-04T08:22:26.000Z"
         },
         {
-          "title": "Grok Bot 1.7.0 Lets Routines Use Saved Logins",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aQVFXZkFYVEpZTkxZUnpIZE5fWk9sZXVSTVM2bkJwdEVhRU9iNjJxbWNMaDlSeHJ4UVJ2MWZGZEVnMFhWZ2RlN05Pc0t4SDJVYWhRN3hyWEFmSm9YaGxSbkd2amVsVGhmMzA2UE50b0h1T2c?oc=5",
-          "source": "TeslaNorth.com",
-          "date": "2026-12-03T20:41:18.000Z"
+          "title": "StarLink outlines the best ways to integrate AI into existing workflows",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm5BcEcyTVhTMVdlOTdGbjBoZ01TdVZTUFlvd0xmeldiSWJIbXRsU3llcVlaZ0NrajEzdTN5WGhKSjF1QXlSbnZ5cUotbDJ0WWpYdmxObHozRThCYS01MnNKVmVpbGE0bVZCR0hlaHZFZVl2VVZXMUxYTGNhbS16Vm9UX2Zud1dpQjVqVEJlaU1lVmIwS1RJci1jbGo1NUV1WHFXUnNYWEZJZnFTakE?oc=5",
+          "source": "TahawulTech.com",
+          "date": "2026-12-04T08:04:11.000Z"
         }
       ]
     },
     {
       "q": "How often is Musk Systems updated?",
-      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 03 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
+      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 04 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
       "links": []
     },
     {

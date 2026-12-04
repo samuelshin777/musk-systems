@@ -1,146 +1,145 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "mobility": 36,
-    "neuro": 9,
-    "space": 36,
-    "connectivity": 29,
+    "connectivity": 26,
+    "business": 24,
+    "mobility": 39,
+    "space": 28,
+    "robotics": 18,
     "ai": 12,
-    "business": 28
+    "neuro": 3
   },
   "topStory": {
-    "id": "1ck6sr6",
-    "title": "Tesla shareholders set to meet as SpaceX merger talks loom",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-    "source": "Reuters",
+    "id": "5hwu5s",
+    "title": "Elon Musk expects Tesla FSD approval in the EU and China this month",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XREF3MHZfYVhmMGJQV25CYXhqZU13bUpZTVlDY0pvT2hPQlRnU0NMLXc1bkxZcDUwTVl2ekVkekI0S0pzZjREYnRWaHZCTUpXZ2NfbzVWWF9DVjNNNnhVSWJmZWdJNmp3eXNaVg?oc=5",
+    "source": "Crypto Briefing",
     "sources": [
-      "Reuters",
-      "NewsNation",
-      "Merced Sun-Star",
-      "San Luis Obispo Tribune",
-      "Kansas City Star"
+      "Crypto Briefing",
+      "CnEVPost",
+      "BASENOR - Tesla Accessories",
+      "PrimeXBT",
+      "MLQ.ai"
     ],
-    "date": "2026-12-03T16:28:14.000Z",
+    "date": "2026-12-03T21:44:25.000Z",
     "firstSeen": "2026-12-03T21:51:55.793Z",
     "image": "",
     "snippet": "",
-    "category": "space",
-    "score": 23.61
+    "category": "mobility",
+    "score": 19.86
   },
   "topList": [
     {
-      "id": "hvq7vv",
-      "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01zYTBuQVNuVm1yVlJNM19xaE4wZF9SODB5cFFMMnlaanZxQnZSZElPM2Q5QmZqQzlnSWpTYzZBUy1GQlpOTExid0xid19xLWM5ZUhDU1dheFFGa3dZTnF5TVUtMHRXaGo5WG0zU2RrYWhnd2VuWEktZ2Z5aERfYnFCNEJZM1VDVzBxT1NydS16UXlnQXRoTzRzb002SjhFaEVoNjN1c3RZQlVhN1E?oc=5",
-      "source": "Yahoo Finance",
+      "id": "d0xb15",
+      "title": "Elon Musk says MKBHD should save his head as Tesla prepares to sell a 'few' Cybercabs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ?oc=5",
+      "source": "Business Insider",
       "sources": [
-        "Yahoo Finance",
-        "Yahoo Finance UK",
-        "Coinpedia"
+        "Business Insider",
+        "InsideEVs",
+        "Benzinga",
+        "Yahoo Tech",
+        "Yahoo Autos"
       ],
-      "date": "2026-12-03T14:38:20.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 18.68
-    },
-    {
-      "id": "5snbxi",
-      "title": "Musk says Neuralink’s first Blindsight implant is coming ‘soon’—date not included",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rYzB5MnE3MkYyX3FVMDNfSEZlUU82dzlFUDE3cmhIV2JjZmE1dXM0M3NaVFc2VUZaQmxGV2diNXZBZw?oc=5",
-      "source": "Digg",
-      "sources": [
-        "Digg",
-        "Unboxholics",
-        "TeslaNorth.com"
-      ],
-      "date": "2026-12-03T12:03:00.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
-      "image": "",
-      "snippet": "",
-      "category": "neuro",
-      "score": 16.61
-    },
-    {
-      "id": "1w9mqqo",
-      "title": "Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lTS0FjQlBuWjZ3dlZQMU5RWFQwSEFmb0RwU09iLWowMHI5Y1Rkc004TW1KeGVqOHNleEhWNlAwM0FzUnRFYkRnWnhwTk1rLTkxWFZBMlVZTlU4cFV6a21WNlllSzBJT2tpN2pQQzJ0X01iNWRjY01WTXAydWtXQldjQWowdHB5b1oyNFpFbVdUSmc?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Nasdaq",
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-03T17:24:02.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
+      "date": "2026-12-03T23:01:00.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 16.33
+      "score": 19.61
     },
     {
-      "id": "1mlbsf4",
-      "title": "Bill Gates on Elon Musk’s “horrendous lie” about USAID and DOGE.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVG1HWDk3VnIyV3pucDZXSXRUX2ExTmUyaDZJRm5lN3JPZnZQb295U2FPWnRTSVdtV18zdTdiYUZpQmZ1LWYtenI5VkZqcWxQS3BoNFotR2hTQmVFNjgxeG1ZMWxTTUZXZEVFUWJuVWFTcG5MR2hJZHREVFloN21yNFpjU1FzQi1PNWNmTkdBY0xBaTlKMTNSVGpMT1N5Y0k?oc=5",
+      "id": "3z17vg",
+      "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmVZYXlLbVNGN3ZSSkt0NXlSbWlKMndCZkF3TDhoWmx5UEQ3aUxocnd1VGlsRUk3UjRxOTQxSFZuRFlNSXJIb3Q0enZOREM0aXZEQVpjcFcxc0Y2Rm90dG9vM2Q5Ql9DaFV4RlJQWUJTMXUzVFVmZjRGeFJCaE1oQjZZejVNNGxOWG5wYThxaVE4UkVCUVE?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "Bitcoin News",
+        "Yahoo Finance"
+      ],
+      "date": "2026-12-04T10:00:50.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 16.15
+    },
+    {
+      "id": "1pbh4vb",
+      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mX08zREZWcHdLSjZMNUE2aGNWOC0xeGVDT1NFTXB5U3ViNkUtS1dEZ2dFYVhLN09ZaVNsd2lhZlhWUmxjdDVWUUo0bENnSE1QYTg2SVVNRE82Ym9maklCNkZMSW5kemRqbUlPZjZUVU14VUdaT0E?oc=5",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine",
+        "Bitcoin Foundation",
+        "TradingView"
+      ],
+      "date": "2026-12-03T23:10:11.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 16.14
+    },
+    {
+      "id": "1frt2r5",
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Technology"
+      ],
+      "date": "2026-12-04T00:38:00.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "image": "",
+      "snippet": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+      "category": "mobility",
+      "score": 15.43
+    },
+    {
+      "id": "mpsw9t",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBZdnZhWHJHNDItTUtMTVFINnhwMFlIREZCaXBLbnAzVFY5YzN4RUgyTy13Y3JpUE1JMGpSdmJBckVBeW1IbVFXa0cxZkY0RlBTRE4xNzdtUnJ5S1JJVlZaV2poTUM4cy1MRXdyNEc1d3NJcTFOYVM4QTBGRGNGNWJzYUVkMmNKSElIcktXa0dYeG0wRTRWNUZ6Zw?oc=5",
       "source": "The Verge",
       "sources": [
         "The Verge"
       ],
-      "date": "2026-12-03T20:29:32.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 15.63
-    },
-    {
-      "id": "1rty66",
-      "title": "Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtTNzJIMk1KUWVFS2NqRndybXNlYWZHX0VuQUxGMU9hTFAzV2dHSjd1bzlQdnRTT3JySFpnUmw2dVE1UkV4dkxUcHpud3hXSllNZzRtLWhFUGNJMC1yUTBqQzBVbmJ4Rzl0eXU1UkVaSVBZTEhYZmQ1eHhraDZKYm5DZ3Q1a3hndkZGX3dEVVlZR3JJQjZGSGNQcll1WGg4RUdaQktnaDJ0eWxo?oc=5",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider"
-      ],
-      "date": "2026-12-03T21:28:00.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
+      "date": "2026-12-04T00:06:00.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.39
+      "score": 15.32
     },
     {
-      "id": "jzkwy3",
-      "title": "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0NGNkp2bmh6azgxdnVWYmJ5X1dyOEV0bWpRbmIwWGtiSURiT1R2MHlScUpJNFl0UVZaWjhhZmtEUERBeFlsMUpxeFhTdHh6eXZLS0VhM3d6NUVCcHNRZTgzR19zVTY5bkhaRElzSkpIRlZwQzg2bkh1Nk51UlpzTTVrQUNzNlBIYkRYa2JiSlVtaUtYM1dVNmM0NkprdFp1Y0Y4LUtWc2JiNGZKWkdwbldpaFJFbXh0eWdfOVlnRDlKUQ?oc=5",
-      "source": "TradingView",
+      "id": "fv1rx3",
+      "title": "SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWtNX3llZ3hjUk45dGtVWmZNU3piRmFNRzl1dWUtcExpTjhFdG9fd1FpR3VudUZLLXJlSHNLbURtYkM2U1g1SUhkRmJkeHNCaV94NWxKUUx5SGp3dHRlcVI5VzVCdGxyMHFSQjVycXl3VGc5T0dCak5VcVpMUHVkbEhZeTRBUEQyODVfQWszWHc2SHNDOHBfcTZaYldMVWxBYVVwNkhNa1pySF85X2tpc3lDeWY2YVE5VkItT2VNZUItcEtBOTZYUzg2dE4?oc=5",
+      "source": "Benzinga",
       "sources": [
-        "TradingView",
-        "Benzinga"
+        "Benzinga",
+        "TradingView"
       ],
-      "date": "2026-12-03T14:35:35.000Z",
-      "firstSeen": "2026-12-03T21:51:55.793Z",
+      "date": "2026-12-04T04:18:00.000Z",
+      "firstSeen": "2026-12-04T11:18:32.260Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 15.17
+      "category": "space",
+      "score": 15.23
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
+    "Robotics",
     "Cybercab",
-    "Neuralink",
-    "FSD"
+    "Optimus"
   ],
   "spark": [
-    {
-      "date": "2026-11-20",
-      "total": 139
-    },
     {
       "date": "2026-11-21",
       "total": 137
@@ -192,8 +191,12 @@
     {
       "date": "2026-12-03",
       "total": 150
+    },
+    {
+      "date": "2026-12-04",
+      "total": 112
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla shareholders set to meet as SpaceX merger talks loom.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk expects Tesla FSD approval in the EU and China this month.",
   "editor": null
 }

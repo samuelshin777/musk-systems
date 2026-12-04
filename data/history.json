@@ -403,6 +403,16 @@
       "connectivity": 29,
       "ai": 12,
       "business": 28
+    },
+    "2026-12-04": {
+      "total": 112,
+      "connectivity": 24,
+      "business": 21,
+      "mobility": 21,
+      "space": 22,
+      "robotics": 15,
+      "ai": 8,
+      "neuro": 1
     }
   }
 }
