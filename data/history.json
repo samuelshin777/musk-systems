@@ -405,14 +405,23 @@
       "business": 28
     },
     "2026-12-04": {
-      "total": 112,
-      "connectivity": 24,
-      "business": 21,
-      "mobility": 21,
-      "space": 22,
-      "robotics": 15,
-      "ai": 8,
-      "neuro": 1
+      "total": 131,
+      "connectivity": 15,
+      "space": 33,
+      "ai": 16,
+      "mobility": 37,
+      "business": 14,
+      "robotics": 14,
+      "neuro": 2
+    },
+    "2026-12-05": {
+      "total": 19,
+      "connectivity": 3,
+      "mobility": 3,
+      "ai": 2,
+      "business": 6,
+      "space": 4,
+      "robotics": 1
     }
   }
 }

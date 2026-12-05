@@ -1,149 +1,142 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "connectivity": 26,
-    "business": 24,
-    "mobility": 39,
-    "space": 28,
-    "robotics": 18,
-    "ai": 12,
-    "neuro": 3
+    "connectivity": 18,
+    "mobility": 40,
+    "ai": 18,
+    "business": 20,
+    "space": 37,
+    "robotics": 15,
+    "neuro": 2
   },
   "topStory": {
-    "id": "5hwu5s",
-    "title": "Elon Musk expects Tesla FSD approval in the EU and China this month",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XREF3MHZfYVhmMGJQV25CYXhqZU13bUpZTVlDY0pvT2hPQlRnU0NMLXc1bkxZcDUwTVl2ekVkekI0S0pzZjREYnRWaHZCTUpXZ2NfbzVWWF9DVjNNNnhVSWJmZWdJNmp3eXNaVg?oc=5",
-    "source": "Crypto Briefing",
+    "id": "116q6cn",
+    "title": "Tesla’s 3 Biggest Milestones of 2026",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjFnVEhrb255YmNxZzVtdEkyMWtxUnFxWllGVnFqUXNpcExKakljeGxBOXlqd1dzX2JqTVEyYU9KS2RwT3V6c3MtdDRCRTBCWkxRcEtfT3NUZUo2M2hJMlZReDlrdm5QNkhCdVlYM3lhSjhfc3AwZUo4TVNsXzE2T1ZmSTQ3WW9VSWtjXzhxWFRxM2NfaFlwUUI4dDQ?oc=5",
+    "source": "Yahoo Finance",
     "sources": [
-      "Crypto Briefing",
-      "CnEVPost",
-      "BASENOR - Tesla Accessories",
-      "PrimeXBT",
-      "MLQ.ai"
+      "Yahoo Finance",
+      "cnhinews.com",
+      "The Globe and Mail",
+      "AOL.com"
     ],
-    "date": "2026-12-03T21:44:25.000Z",
-    "firstSeen": "2026-12-03T21:51:55.793Z",
+    "date": "2026-12-04T19:14:37.000Z",
+    "firstSeen": "2026-12-05T03:52:05.417Z",
     "image": "",
     "snippet": "",
     "category": "mobility",
-    "score": 19.86
+    "score": 19.37
   },
   "topList": [
     {
-      "id": "d0xb15",
-      "title": "Elon Musk says MKBHD should save his head as Tesla prepares to sell a 'few' Cybercabs",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ?oc=5",
-      "source": "Business Insider",
+      "id": "rn84vy",
+      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHgtSFRmRnFxUk9KMm1DRGxpVmx3MzB3cXhRN3VFQ3N3MGIyRVJtaVlvUVFNQlpnd29vdktDVEVJUkl6b3BrRWoxTzRJVFd6UWlyMkFIN2pFTEZXXzZGWWlSSnZJbWwteTR6QkQyckRSQU1EZ3VGYnF1NWcxYVZvZHF5SEwxanFPaU82b1ln?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Business Insider",
-        "InsideEVs",
-        "Benzinga",
-        "Yahoo Tech",
-        "Yahoo Autos"
+        "Yahoo Finance",
+        "The Motley Fool",
+        "AOL.com"
       ],
-      "date": "2026-12-03T23:01:00.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "date": "2026-12-05T00:51:00.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 19.61
+      "score": 17.7
     },
     {
-      "id": "3z17vg",
-      "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmVZYXlLbVNGN3ZSSkt0NXlSbWlKMndCZkF3TDhoWmx5UEQ3aUxocnd1VGlsRUk3UjRxOTQxSFZuRFlNSXJIb3Q0enZOREM0aXZEQVpjcFcxc0Y2Rm90dG9vM2Q5Ql9DaFV4RlJQWUJTMXUzVFVmZjRGeFJCaE1oQjZZejVNNGxOWG5wYThxaVE4UkVCUVE?oc=5",
+      "id": "vanqa2",
+      "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWlhRVJDMDA1N2g3QVpNMHg3ak8ydlg1VFkzY2VBUUJnbTVjUlljLXlaV1o4alVOendOZDlpSjMyX18tMmZrUE9nUWUxN21mWkZCV25COUViNWFwakN6VktVUnJZenh2ak82VXk5a0J3LUFfSFEyZ0RubkIwQ295TlY4b3FmYWFTLUNhbmJ3d3NGNXJF?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "Bitcoin News",
+        "The Motley Fool",
+        "Nasdaq",
         "Yahoo Finance"
       ],
-      "date": "2026-12-04T10:00:50.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "date": "2026-12-04T20:54:08.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 16.15
+      "category": "mobility",
+      "score": 15.74
     },
     {
-      "id": "1pbh4vb",
-      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mX08zREZWcHdLSjZMNUE2aGNWOC0xeGVDT1NFTXB5U3ViNkUtS1dEZ2dFYVhLN09ZaVNsd2lhZlhWUmxjdDVWUUo0bENnSE1QYTg2SVVNRE82Ym9maklCNkZMSW5kemRqbUlPZjZUVU14VUdaT0E?oc=5",
-      "source": "Bitcoin Magazine",
+      "id": "bt10rr",
+      "title": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ193WjRvVDhvVzZSS0F2NHdaa0U0SFdJck5fZzA3WTRBWlZQa1RuT2Z5UF8zcVBQT0RJTWNfSy1KUWRQWVY5U21hbzg4eFNvLW4wTkd6YkhQLUFHSE1lVy1QUlhHM0RUTGwyaWtueWdKR0xESnhFSmt5LXkyWGhJUElvOGdHNFBtcldsZ2RId3A?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Bitcoin Magazine",
-        "Bitcoin Foundation",
-        "TradingView"
+        "Yahoo Finance",
+        "MoneyWise.com"
       ],
-      "date": "2026-12-03T23:10:11.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "date": "2026-12-04T22:30:07.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 16.14
+      "category": "ai",
+      "score": 15.12
     },
     {
-      "id": "1frt2r5",
-      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+      "id": "1w6zfdp",
+      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjk2OGJqV0NRVzJwdmxWVGtmY3MzbExIaDB6dTR5aFh5YV9oWktVYlVBYm1DRVBkNlM1ZFV2Rll4alRlYTlyTmhYaGJjUGdmTE5kblQ4WmNnVTVocV9sSllkSkVGZmVfUXVKYXRxRXExQlZlNTFaRzlQYm5CT2w4OVdIUGpVVlh3Q0xIYm9pZEIxZFJ5LXfSAZsBQVVfeXFMTzR6MjlsTnVDRlQxMXUzdzNYYW9XSFM1MG1mTFRfVGZMTkgxV2I0eE9iZWR0T3JVTUx6M2t5Z1RZRnAwendidTVaaHYtMnJreHFZb0tOT1BzTGhCTTdlQ3hOVzZNRkFEUW01cnlmMDZObDJLeWRJVEJVVkFzc2V6YTRsdU4yeWpaVmRiY1FScVRFcmpFVnk4RDNyTmM?oc=5",
       "source": "CNBC",
       "sources": [
         "CNBC",
         "CNBC Technology"
       ],
-      "date": "2026-12-04T00:38:00.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
+      "date": "2026-12-04T15:18:57.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
       "image": "",
-      "snippet": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+      "snippet": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
+      "category": "business",
+      "score": 15.06
+    },
+    {
+      "id": "1vkcw12",
+      "title": "OpenAI & Elon Musk Officially Reconcile: 96 Days From API Supply Threat To Unveiling The Most Powerful GPT Model",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdG02VjZGNE9sV3FJTkVMVVg4ZUY3NmdVeGRCYm9ZNWpHNUNMWGxnLWk4UXZhMnNyVnhobDJOWTl5T1hURGs5RGV1ZDVwN3Q1T3Yw?oc=5",
+      "source": "eu.36kr.com",
+      "sources": [
+        "eu.36kr.com"
+      ],
+      "date": "2026-12-05T03:04:09.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 14.78
+    },
+    {
+      "id": "b6t5dq",
+      "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+      "source": "Teslarati",
+      "sources": [
+        "Startup Fortune",
+        "Teslarati"
+      ],
+      "date": "2026-12-04T15:22:23.000Z",
+      "firstSeen": "2026-12-05T03:52:05.417Z",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png",
+      "snippet": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between the two…",
       "category": "mobility",
-      "score": 15.43
-    },
-    {
-      "id": "mpsw9t",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBZdnZhWHJHNDItTUtMTVFINnhwMFlIREZCaXBLbnAzVFY5YzN4RUgyTy13Y3JpUE1JMGpSdmJBckVBeW1IbVFXa0cxZkY0RlBTRE4xNzdtUnJ5S1JJVlZaV2poTUM4cy1MRXdyNEc1d3NJcTFOYVM4QTBGRGNGNWJzYUVkMmNKSElIcktXa0dYeG0wRTRWNUZ6Zw?oc=5",
-      "source": "The Verge",
-      "sources": [
-        "The Verge"
-      ],
-      "date": "2026-12-04T00:06:00.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.32
-    },
-    {
-      "id": "fv1rx3",
-      "title": "SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWtNX3llZ3hjUk45dGtVWmZNU3piRmFNRzl1dWUtcExpTjhFdG9fd1FpR3VudUZLLXJlSHNLbURtYkM2U1g1SUhkRmJkeHNCaV94NWxKUUx5SGp3dHRlcVI5VzVCdGxyMHFSQjVycXl3VGc5T0dCak5VcVpMUHVkbEhZeTRBUEQyODVfQWszWHc2SHNDOHBfcTZaYldMVWxBYVVwNkhNa1pySF85X2tpc3lDeWY2YVE5VkItT2VNZUItcEtBOTZYUzg2dE4?oc=5",
-      "source": "Benzinga",
-      "sources": [
-        "Benzinga",
-        "TradingView"
-      ],
-      "date": "2026-12-04T04:18:00.000Z",
-      "firstSeen": "2026-12-04T11:18:32.260Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.23
+      "score": 14.57
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
-    "Robotics",
+    "Optimus",
     "Cybercab",
-    "Optimus"
+    "SatelliteInternet"
   ],
   "spark": [
-    {
-      "date": "2026-11-21",
-      "total": 137
-    },
     {
       "date": "2026-11-22",
       "total": 15
@@ -194,9 +187,13 @@
     },
     {
       "date": "2026-12-04",
-      "total": 112
+      "total": 131
+    },
+    {
+      "date": "2026-12-05",
+      "total": 19
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk expects Tesla FSD approval in the EU and China this month.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla’s 3 Biggest Milestones of 2026.",
   "editor": null
 }
