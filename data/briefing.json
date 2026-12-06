@@ -1,146 +1,145 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "windowLabel": "LAST 24H",
-  "total": 150,
+  "total": 149,
   "counts": {
-    "connectivity": 18,
-    "mobility": 40,
-    "ai": 18,
-    "business": 20,
-    "space": 37,
-    "robotics": 15,
-    "neuro": 2
+    "connectivity": 24,
+    "robotics": 4,
+    "mobility": 38,
+    "space": 31,
+    "business": 32,
+    "ai": 15,
+    "neuro": 5
   },
   "topStory": {
-    "id": "116q6cn",
-    "title": "Tesla’s 3 Biggest Milestones of 2026",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjFnVEhrb255YmNxZzVtdEkyMWtxUnFxWllGVnFqUXNpcExKakljeGxBOXlqd1dzX2JqTVEyYU9KS2RwT3V6c3MtdDRCRTBCWkxRcEtfT3NUZUo2M2hJMlZReDlrdm5QNkhCdVlYM3lhSjhfc3AwZUo4TVNsXzE2T1ZmSTQ3WW9VSWtjXzhxWFRxM2NfaFlwUUI4dDQ?oc=5",
-    "source": "Yahoo Finance",
+    "id": "pa1vb0",
+    "title": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5",
+    "source": "Reuters",
     "sources": [
-      "Yahoo Finance",
-      "cnhinews.com",
-      "The Globe and Mail",
-      "AOL.com"
+      "Reuters",
+      "Detroit Free Press",
+      "CNN",
+      "Wanted in Rome",
+      "Yahoo",
+      "Al Arabiya English",
+      "NDTV"
     ],
-    "date": "2026-12-04T19:14:37.000Z",
-    "firstSeen": "2026-12-05T03:52:05.417Z",
+    "date": "2026-12-05T14:39:00.000Z",
+    "firstSeen": "2026-12-06T03:31:51.652Z",
     "image": "",
     "snippet": "",
-    "category": "mobility",
-    "score": 19.37
+    "category": "business",
+    "score": 22.99
   },
   "topList": [
     {
-      "id": "rn84vy",
-      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHgtSFRmRnFxUk9KMm1DRGxpVmx3MzB3cXhRN3VFQ3N3MGIyRVJtaVlvUVFNQlpnd29vdktDVEVJUkl6b3BrRWoxTzRJVFd6UWlyMkFIN2pFTEZXXzZGWWlSSnZJbWwteTR6QkQyckRSQU1EZ3VGYnF1NWcxYVZvZHF5SEwxanFPaU82b1ln?oc=5",
-      "source": "Yahoo Finance",
+      "id": "10ftz95",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "source": "Space.com",
       "sources": [
-        "Yahoo Finance",
-        "The Motley Fool",
-        "AOL.com"
+        "Space",
+        "Space.com"
       ],
-      "date": "2026-12-05T00:51:00.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 17.7
+      "date": "2026-12-06T02:37:57.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+      "snippet": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office (NRO) today (Dec. 5). A Falcon 9 rocket lifted off from Space Launch Complex 4 East…",
+      "category": "space",
+      "score": 18.75
     },
     {
-      "id": "vanqa2",
-      "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWlhRVJDMDA1N2g3QVpNMHg3ak8ydlg1VFkzY2VBUUJnbTVjUlljLXlaV1o4alVOendOZDlpSjMyX18tMmZrUE9nUWUxN21mWkZCV25COUViNWFwakN6VktVUnJZenh2ak82VXk5a0J3LUFfSFEyZ0RubkIwQ295TlY4b3FmYWFTLUNhbmJ3d3NGNXJF?oc=5",
+      "id": "oljz7u",
+      "title": "Elon Musk brands Lewis Hamilton a 'hypocrite' after the F1 driver calls out the ultra-rich",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWJvUl9ycWQtR3FSOHNjeDhwWEhMMVpIWjZOMXhQdUR4Tm52cFJtSlE0U2FSZFJzdjJjc1VlNlVKMjF2RVJ6TUJ3UGNydDlzSjk4UEl3U0VoZk1Wek53MHZ6Z29RVTduM2Rva3VuemdtU1BleUFtOF9LZElmTEswcUdnRW9JZnRSbzg0NmZFc0VWVEtORUxSU1FhaE4tdUtPUlNFSjFKUktQY01vTk9SWFMzQU4yeFNEaXVkYQ?oc=5",
+      "source": "Business Insider",
+      "sources": [
+        "Business Insider",
+        "Complex",
+        "LinkedIn",
+        "Grande Prêmio"
+      ],
+      "date": "2026-12-05T13:21:26.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 17.25
+    },
+    {
+      "id": "1suzl1q",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5",
+      "source": "Nasdaq",
+      "sources": [
+        "Nasdaq",
+        "The Motley Fool"
+      ],
+      "date": "2026-12-06T01:05:00.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 16.34
+    },
+    {
+      "id": "15qelfg",
+      "title": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzJKeG1Pa0E2cXlKOG1LZ2c2NTJmblVlaXVOa29hR1ZQTnRvX3MzS2FYWldPRHhBLWllTmNWMXY3WEhnSHBRZXdteGdUTlNCeG5NYXhjWkllWmhYck1IUk1ObmhPVk5vU09GZC1Vc2VsNE91WFNVdzg1ZFZ3dHZXdWlwOUdLbW1PODJHb25CQzFNc21CUHhLZzk2dHI1TzV5LTl5ZDY0Y3JseWltN1JKdW11NnZxQQ?oc=5",
+      "source": "Nasdaq",
+      "sources": [
+        "Nasdaq",
+        "The Motley Fool",
+        "cnhinews.com"
+      ],
+      "date": "2026-12-05T20:15:02.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 15.17
+    },
+    {
+      "id": "1mk5fkt",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "The Motley Fool",
-        "Nasdaq",
         "Yahoo Finance"
       ],
-      "date": "2026-12-04T20:54:08.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
+      "date": "2026-12-06T01:30:00.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
       "image": "",
       "snippet": "",
-      "category": "mobility",
-      "score": 15.74
+      "category": "space",
+      "score": 14.95
     },
     {
-      "id": "bt10rr",
-      "title": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ193WjRvVDhvVzZSS0F2NHdaa0U0SFdJck5fZzA3WTRBWlZQa1RuT2Z5UF8zcVBQT0RJTWNfSy1KUWRQWVY5U21hbzg4eFNvLW4wTkd6YkhQLUFHSE1lVy1QUlhHM0RUTGwyaWtueWdKR0xESnhFSmt5LXkyWGhJUElvOGdHNFBtcldsZ2RId3A?oc=5",
-      "source": "Yahoo Finance",
+      "id": "15j7yt",
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "source": "Spaceflight Now",
       "sources": [
-        "Yahoo Finance",
-        "MoneyWise.com"
+        "Spaceflight Now"
       ],
-      "date": "2026-12-04T22:30:07.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
-      "image": "",
-      "snippet": "",
-      "category": "ai",
-      "score": 15.12
-    },
-    {
-      "id": "1w6zfdp",
-      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjk2OGJqV0NRVzJwdmxWVGtmY3MzbExIaDB6dTR5aFh5YV9oWktVYlVBYm1DRVBkNlM1ZFV2Rll4alRlYTlyTmhYaGJjUGdmTE5kblQ4WmNnVTVocV9sSllkSkVGZmVfUXVKYXRxRXExQlZlNTFaRzlQYm5CT2w4OVdIUGpVVlh3Q0xIYm9pZEIxZFJ5LXfSAZsBQVVfeXFMTzR6MjlsTnVDRlQxMXUzdzNYYW9XSFM1MG1mTFRfVGZMTkgxV2I0eE9iZWR0T3JVTUx6M2t5Z1RZRnAwendidTVaaHYtMnJreHFZb0tOT1BzTGhCTTdlQ3hOVzZNRkFEUW01cnlmMDZObDJLeWRJVEJVVkFzc2V6YTRsdU4yeWpaVmRiY1FScVRFcmpFVnk4RDNyTmM?oc=5",
-      "source": "CNBC",
-      "sources": [
-        "CNBC",
-        "CNBC Technology"
-      ],
-      "date": "2026-12-04T15:18:57.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
-      "image": "",
-      "snippet": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
-      "category": "business",
-      "score": 15.06
-    },
-    {
-      "id": "1vkcw12",
-      "title": "OpenAI & Elon Musk Officially Reconcile: 96 Days From API Supply Threat To Unveiling The Most Powerful GPT Model",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdG02VjZGNE9sV3FJTkVMVVg4ZUY3NmdVeGRCYm9ZNWpHNUNMWGxnLWk4UXZhMnNyVnhobDJOWTl5T1hURGs5RGV1ZDVwN3Q1T3Yw?oc=5",
-      "source": "eu.36kr.com",
-      "sources": [
-        "eu.36kr.com"
-      ],
-      "date": "2026-12-05T03:04:09.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 14.78
-    },
-    {
-      "id": "b6t5dq",
-      "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-      "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-      "source": "Teslarati",
-      "sources": [
-        "Startup Fortune",
-        "Teslarati"
-      ],
-      "date": "2026-12-04T15:22:23.000Z",
-      "firstSeen": "2026-12-05T03:52:05.417Z",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png",
-      "snippet": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between the two…",
-      "category": "mobility",
-      "score": 14.57
+      "date": "2026-12-05T18:44:12.000Z",
+      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
+      "snippet": "A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026. Guardians…",
+      "category": "space",
+      "score": 14.83
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
-    "Optimus",
-    "Cybercab",
+    "Robotics",
+    "FSD",
     "SatelliteInternet"
   ],
   "spark": [
-    {
-      "date": "2026-11-22",
-      "total": 15
-    },
     {
       "date": "2026-11-23",
       "total": 104
@@ -191,9 +190,13 @@
     },
     {
       "date": "2026-12-05",
-      "total": 19
+      "total": 123
+    },
+    {
+      "date": "2026-12-06",
+      "total": 27
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla’s 3 Biggest Milestones of 2026.",
+  "summary": "149 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke.",
   "editor": null
 }
