@@ -1,149 +1,136 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "windowLabel": "LAST 24H",
-  "total": 149,
+  "total": 150,
   "counts": {
-    "connectivity": 24,
-    "robotics": 4,
-    "mobility": 38,
-    "space": 31,
-    "business": 32,
-    "ai": 15,
-    "neuro": 5
+    "robotics": 10,
+    "space": 27,
+    "business": 30,
+    "connectivity": 28,
+    "mobility": 42,
+    "ai": 13
   },
   "topStory": {
-    "id": "pa1vb0",
-    "title": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5",
-    "source": "Reuters",
+    "id": "7ota2e",
+    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zRHpqMDZZQUx1YUJBVUJQMmlJM3ZNRXhhZld5SHJKYk5UdUpZb0NKUFJDOEVGekwyeFFkMFl3dXJoSk1kemVyZnM3bWMxRUFkRVVrVTZqeUJmUW5PcVhYdF9hcWVUZmU5bFh3M1IyTGVYZ3PSAXhBVV95cUxOME5EckhNOGhFVUdkTURsUkpQWWNWNjlickpVLTRTWWVlbjM4QzBLNWtkZ2gwOFhlc1NmcUVaTjNLNWpMWkhuWWRjZFl0bnkxOGZaZy01ajRpZjMxb3ZLR1otb1RNejNha1Y1YXpuWUJMeF9USGFETWs?oc=5",
+    "source": "CNBC",
     "sources": [
-      "Reuters",
-      "Detroit Free Press",
-      "CNN",
-      "Wanted in Rome",
-      "Yahoo",
-      "Al Arabiya English",
-      "NDTV"
+      "CNBC",
+      "BigGo Finance",
+      "MLQ.ai",
+      "CNBC Technology"
     ],
-    "date": "2026-12-05T14:39:00.000Z",
-    "firstSeen": "2026-12-06T03:31:51.652Z",
+    "date": "2026-12-07T02:20:00.000Z",
+    "firstSeen": "2026-12-07T03:49:01.290Z",
     "image": "",
-    "snippet": "",
-    "category": "business",
-    "score": 22.99
+    "snippet": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+    "category": "space",
+    "score": 21.6
   },
   "topList": [
     {
-      "id": "10ftz95",
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-      "source": "Space.com",
+      "id": "1yoptsh",
+      "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcy1YYTN4RUVwaWxXdzNkbVFPNE9Ma0h0Z2d2WHhuWF8wb2c0NUVwRmxnajl1a3JJSHU3cUU4UUxhazdEZENwSjdYa043VVUwSjdGUGEtclo4T2dqM2k2R1NLdHBwaktHRUI3OHZNd3JkalUtdXY4TV9hV1F2RVNRYWhmSmtMUWRCenZlZ3VYYTBWVlZreFE?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Space",
-        "Space.com"
-      ],
-      "date": "2026-12-06T02:37:57.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
-      "snippet": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office (NRO) today (Dec. 5). A Falcon 9 rocket lifted off from Space Launch Complex 4 East…",
-      "category": "space",
-      "score": 18.75
-    },
-    {
-      "id": "oljz7u",
-      "title": "Elon Musk brands Lewis Hamilton a 'hypocrite' after the F1 driver calls out the ultra-rich",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWJvUl9ycWQtR3FSOHNjeDhwWEhMMVpIWjZOMXhQdUR4Tm52cFJtSlE0U2FSZFJzdjJjc1VlNlVKMjF2RVJ6TUJ3UGNydDlzSjk4UEl3U0VoZk1Wek53MHZ6Z29RVTduM2Rva3VuemdtU1BleUFtOF9LZElmTEswcUdnRW9JZnRSbzg0NmZFc0VWVEtORUxSU1FhaE4tdUtPUlNFSjFKUktQY01vTk9SWFMzQU4yeFNEaXVkYQ?oc=5",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider",
-        "Complex",
-        "LinkedIn",
-        "Grande Prêmio"
-      ],
-      "date": "2026-12-05T13:21:26.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 17.25
-    },
-    {
-      "id": "1suzl1q",
-      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5",
-      "source": "Nasdaq",
-      "sources": [
-        "Nasdaq",
-        "The Motley Fool"
-      ],
-      "date": "2026-12-06T01:05:00.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 16.34
-    },
-    {
-      "id": "15qelfg",
-      "title": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzJKeG1Pa0E2cXlKOG1LZ2c2NTJmblVlaXVOa29hR1ZQTnRvX3MzS2FYWldPRHhBLWllTmNWMXY3WEhnSHBRZXdteGdUTlNCeG5NYXhjWkllWmhYck1IUk1ObmhPVk5vU09GZC1Vc2VsNE91WFNVdzg1ZFZ3dHZXdWlwOUdLbW1PODJHb25CQzFNc21CUHhLZzk2dHI1TzV5LTl5ZDY0Y3JseWltN1JKdW11NnZxQQ?oc=5",
-      "source": "Nasdaq",
-      "sources": [
-        "Nasdaq",
         "The Motley Fool",
-        "cnhinews.com"
+        "Yahoo Finance",
+        "AOL.com"
       ],
-      "date": "2026-12-05T20:15:02.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "date": "2026-12-06T18:46:34.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.17
+      "score": 16.28
     },
     {
-      "id": "1mk5fkt",
-      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5",
+      "id": "1ddnnju",
+      "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
+      "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
+      "source": "Teslarati",
+      "sources": [
+        "Teslarati"
+      ],
+      "date": "2026-12-06T22:12:52.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
+      "image": "",
+      "snippet": "SpaceX President and COO Gwynne Shotwell used an appearance at the Reagan National Defense Forum on Saturday to draw a hard line between Starlink and the government’s own satellite network,…",
+      "category": "connectivity",
+      "score": 14.06
+    },
+    {
+      "id": "12wj7s1",
+      "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFIwcUM0bVVKZHZNUUw5bjVXLW1FdVVab0oyV3dsLTk4bTB2a1ZwZXRjZnZtX1RhWVZVVmhNZlJGb2hqbC0tTjZnQlI2OUNPNllJQ0NfcWxja1lnTkhaNW1SU052QW5yT2diLW5BVHg0QzJCQWxKa1AzSW14blF1emVlOHQtTER3OV9TQm5sTGNqVmlC?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Yahoo Finance"
       ],
-      "date": "2026-12-06T01:30:00.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
+      "date": "2026-12-07T01:53:00.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 14.95
+      "score": 13.98
     },
     {
-      "id": "15j7yt",
-      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-      "source": "Spaceflight Now",
+      "id": "19fa6lw",
+      "title": "SpaceX launch Monday may cause a sonic boom near Vandenberg Space Force Base",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcmowM0ZPQmVCZnRwbk5lY3FHdWhUUVc0WllpUldvRnVIaGNCRC1BR2REbG9qR0xWMGF0UjJSeHFLaFYtOFNQUHkta2d5UEh6SWVhcFpnZUZNVEkyOHNlTklOU0hDN25pR1NlR3JmNHgwb05WcGsxSVdoLTBuNW1YNExKNnp1RUxTLURtVXR1MHdkcXhmdXVBcE1lbkphNXZla3FFSUpVTjg1dGxoVXpCbWlpNVBIM3FN?oc=5",
+      "source": "KSBY News",
       "sources": [
-        "Spaceflight Now"
+        "KSBY News"
       ],
-      "date": "2026-12-05T18:44:12.000Z",
-      "firstSeen": "2026-12-06T03:31:51.652Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
-      "snippet": "A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026. Guardians…",
+      "date": "2026-12-07T03:12:22.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
+      "image": "",
+      "snippet": "",
       "category": "space",
-      "score": 14.83
+      "score": 13.83
+    },
+    {
+      "id": "y2fijl",
+      "title": "Amazon orders 120 Blue Origin launches to challenge Starlink",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rc3ozZ3pwREJ1QnRmQWgzeXl2QWlmYWhIRHlHX1dvdnFsRjlmQ2tVSjZTY3BGVnpzaVZRMVUtSWxpR19Ua1BjdlROSDNjNTg5SzdFT2huaG5SZ0lGRENyRl9YblpCb2g1VXEzclg4RmhlOGJQNnlKOE52Yw?oc=5",
+      "source": "The Rundown AI",
+      "sources": [
+        "The Rundown AI"
+      ],
+      "date": "2026-12-07T02:45:28.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
+      "image": "",
+      "snippet": "",
+      "category": "connectivity",
+      "score": 13.71
+    },
+    {
+      "id": "i4omgv",
+      "title": "Musk cites 1.7 million paid FSD customers as China grants partial approval and Austin robotaxi area grows",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0RtRzJzbEdwMnlBYkZaVmVDSkVtMmNUYXBFNUEtQ0R0N0JBSzJfQ3BVOU9jeDVzRUJBb1VHVE5DektKdnE2eDBUUDNOUkZyVl9nclNCcUJaQkI3YVQyT2h6d2xGdTVwakN3cGxtTV9PWnFfekNTQzNWZ3RISDRVRUV0Y3VPRTNYaGNiNWVPaXdDSTVtTWdLZEVMMzQ0XzN5SjN4RmJOMW95NHM?oc=5",
+      "source": "PrimeXBT",
+      "sources": [
+        "PrimeXBT"
+      ],
+      "date": "2026-12-06T22:02:04.000Z",
+      "firstSeen": "2026-12-07T03:49:01.290Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.52
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
-    "Robotics",
     "FSD",
-    "SatelliteInternet"
+    "Robotics",
+    "Cybercab"
   ],
   "spark": [
-    {
-      "date": "2026-11-23",
-      "total": 104
-    },
     {
       "date": "2026-11-24",
       "total": 120
@@ -194,9 +181,13 @@
     },
     {
       "date": "2026-12-06",
-      "total": 27
+      "total": 128
+    },
+    {
+      "date": "2026-12-07",
+      "total": 22
     }
   ],
-  "summary": "149 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk says SpaceX shares could reach Trump Accounts within a week.",
   "editor": null
 }
