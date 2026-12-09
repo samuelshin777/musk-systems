@@ -1,96 +1,84 @@
 {
-  "updated": "2026-12-08T07:54:27.105Z",
+  "updated": "2026-12-09T07:12:40.606Z",
   "hashtags": [
     {
-      "tag": "#Tesla",
-      "score": 56
+      "tag": "#ElonMusk",
+      "score": 51
     },
     {
-      "tag": "#SpaceX",
-      "score": 53
+      "tag": "#Tesla",
+      "score": 40
     },
     {
       "tag": "#Starlink",
-      "score": 45
+      "score": 31
     },
     {
-      "tag": "#ElonMusk",
-      "score": 39
-    },
-    {
-      "tag": "#Robotics",
-      "score": 22
-    },
-    {
-      "tag": "#Neuralink",
-      "score": 17
-    },
-    {
-      "tag": "#SatelliteInternet",
-      "score": 15
-    },
-    {
-      "tag": "#Starship",
-      "score": 14
+      "tag": "#SpaceX",
+      "score": 29
     },
     {
       "tag": "#Grok",
-      "score": 13
+      "score": 23
     },
     {
-      "tag": "#Cybercab",
-      "score": 13
+      "tag": "#Starship",
+      "score": 16
     },
     {
-      "tag": "#Robotaxi",
+      "tag": "#Neuralink",
+      "score": 15
+    },
+    {
+      "tag": "#Robotics",
       "score": 12
-    },
-    {
-      "tag": "#Optimus",
-      "score": 10
     },
     {
       "tag": "#xAI",
       "score": 10
     },
     {
-      "tag": "#Falcon9",
-      "score": 7
+      "tag": "#Moon",
+      "score": 8
+    },
+    {
+      "tag": "#Robotaxi",
+      "score": 6
+    },
+    {
+      "tag": "#Cybercab",
+      "score": 5
+    },
+    {
+      "tag": "#FSD",
+      "score": 5
+    },
+    {
+      "tag": "#SpaceXIPO",
+      "score": 5
+    },
+    {
+      "tag": "#SatelliteInternet",
+      "score": 5
     },
     {
       "tag": "#SpaceExploration",
       "score": 5
     },
     {
+      "tag": "#Optimus",
+      "score": 4
+    },
+    {
+      "tag": "#Mars",
+      "score": 4
+    },
+    {
       "tag": "#Nasdaq",
       "score": 4
     },
     {
-      "tag": "#ReusableRockets",
-      "score": 4
-    },
-    {
-      "tag": "#HumanoidRobot",
-      "score": 4
-    },
-    {
-      "tag": "#BrainComputerInterface",
-      "score": 4
-    },
-    {
-      "tag": "#FSD",
-      "score": 3
-    },
-    {
       "tag": "#SpaceXDragon",
-      "score": 3
-    },
-    {
-      "tag": "#SpaceXIPO",
-      "score": 3
-    },
-    {
-      "tag": "#FutureTech",
       "score": 3
     },
     {
@@ -118,15 +106,27 @@
       "score": 2
     },
     {
-      "tag": "#Cybertruck",
+      "tag": "#ReusableRockets",
       "score": 2
     },
     {
-      "tag": "#OrbitalDataCenters",
+      "tag": "#HumanoidRobot",
+      "score": 2
+    },
+    {
+      "tag": "#AutonomousDriving",
+      "score": 2
+    },
+    {
+      "tag": "#BrainComputerInterface",
       "score": 2
     },
     {
       "tag": "#Blindsight",
+      "score": 1
+    },
+    {
+      "tag": "#Falcon9",
       "score": 1
     },
     {
@@ -163,30 +163,30 @@
     }
   ],
   "keywords": [
-    "Tesla",
-    "SpaceX",
-    "Starlink",
     "Elon Musk",
-    "Robotics",
-    "Neuralink",
-    "Satellite Internet",
-    "Starship",
+    "Tesla",
+    "Starlink",
+    "SpaceX",
     "Grok",
-    "Cybercab",
-    "Robotaxi",
-    "Optimus",
+    "Starship",
+    "Neuralink",
+    "Robotics",
     "xAI",
-    "Falcon 9",
-    "Space Exploration",
-    "Nasdaq",
-    "Reusable Rockets",
-    "Humanoid Robot",
-    "Brain Computer Interface",
+    "Moon",
+    "Robotaxi",
+    "Cybercab",
     "Full Self-Driving",
-    "Dragon",
     "IPO",
-    "Future Tech",
+    "Satellite Internet",
+    "Space Exploration",
+    "Optimus",
+    "Mars",
+    "Nasdaq",
+    "Dragon",
     "Tower Catch",
-    "Musk Systems"
+    "Musk Systems",
+    "Future Technology",
+    "Systems Thinking",
+    "PayPal"
   ]
 }

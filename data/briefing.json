@@ -1,143 +1,145 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "mobility": 30,
-    "business": 19,
-    "connectivity": 29,
-    "space": 45,
-    "ai": 16,
-    "neuro": 4,
-    "robotics": 7
+    "ai": 29,
+    "space": 38,
+    "business": 26,
+    "connectivity": 26,
+    "mobility": 21,
+    "neuro": 9,
+    "robotics": 1
   },
   "topStory": {
-    "id": "xdgrqa",
-    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
-    "source": "CNBC",
+    "id": "kjv90",
+    "title": "Lewis Hamilton says he will keep speaking up after Elon Musk branded him a 'hypocrite'",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UFVBNXIyclZoSUR0YWZaVXBrb21fS1Q3MGhENjNNc3BZVHNCd3M2SGgtM2ZKVlBGT0ZUU3RaRnBlX3oxY1psa0s4TVp2RURqM1lZSjRpWExJb0pScGpraXgyMlVIMVA1?oc=5",
+    "source": "BBC",
     "sources": [
-      "CNBC",
-      "CNBC Technology"
+      "Los Angeles Times",
+      "ESPN",
+      "BBC",
+      "Motorsport.com"
     ],
-    "date": "2026-12-07T23:33:35.000Z",
-    "firstSeen": "2026-12-08T07:54:27.105Z",
+    "date": "2026-12-08T16:54:32.000Z",
+    "firstSeen": "2026-12-09T07:12:40.606Z",
     "image": "",
-    "snippet": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
-    "category": "space",
-    "score": 16.93
+    "snippet": "",
+    "category": "business",
+    "score": 18.72
   },
   "topList": [
     {
-      "id": "gibmgl",
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5",
-      "source": "The Guardian",
+      "id": "vl7efg",
+      "title": "Elon Musk discovers that ‘American elections are not just about money’",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQjZxQmhsWENOazk5TFlhMHZ1dGZiSFl1T2lyNGU4QWNtUU5VQXVCOEFRRGMtRFByMkk0ZXQxdzE1S2FmZ2xRZnVsZk5MT054eHpEMnRLM2dLNWFMODlLaTQwWTk5ZmJVdWNnWnBnelRJOHIyYUJiMmFkRHExVS1EUXZxSVg0TFJtc1JzQ1lUZGFyQzJEeld3ejQyd25Pd1FDU0FYcGRDdmdmRkE?oc=5",
+      "source": "Orange County Register",
       "sources": [
-        "The Guardian",
-        "Arise News",
-        "The Jerusalem Post"
+        "Orange County Register",
+        "Daily Bulletin",
+        "Whittier Daily News",
+        "Press Telegram",
+        "Daily Breeze"
       ],
-      "date": "2026-12-08T06:18:24.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
+      "date": "2026-12-08T18:00:32.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 16.57
+      "category": "business",
+      "score": 17.93
     },
     {
-      "id": "96s4a1",
-      "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
-      "source": "Reuters",
+      "id": "1tsmfc4",
+      "title": "Mamdani calls out Elon Musk in his ‘tax the rich’ speech",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWNaSGRSR0kzeF9Ra3huT0VKcUZzNTlCNktKdTV0V3lyeWFhQmlJMnV3TVltX2RqSVNiV3hCVkdkWEtPeVhxM25YS1k0VjBJUHJpRVB0aEJMXzdqSDRxRUE0MWd4RnNJdWlSd0loengyczBJdjdoN2hoSFF0Zi16VWRxYjdTejlQeFdKb0VYWDVxWnlCZjRTSTRTblVOcE9od0syLXllOTJvWmZVdGR3VFN3?oc=5",
+      "source": "CNN",
       "sources": [
-        "Reuters",
-        "TradingView",
-        "The Sunday Guardian"
+        "CNN",
+        "NBC News",
+        "Modern Ghana"
       ],
-      "date": "2026-12-07T20:20:26.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
+      "date": "2026-12-09T02:53:00.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
       "image": "",
       "snippet": "",
-      "category": "robotics",
-      "score": 16.25
+      "category": "business",
+      "score": 17.37
     },
     {
-      "id": "fx38sp",
-      "title": "Tesla battery chief leaves EV maker, Bloomberg News reports",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUw4bEt5MGt0ZmVtQkQtdWhDOExiUDNiUXhPR2VhRnpQTnBNRlEwbDQzVnIyOWM4dk1jeUhJSEYzN2loQmt6LVR3WG8wQjk2UGxad1dMVmMxWG9aOEtDbmFXNi0xaHdOLXExd2l5SkFMQm5lUWRlMmhtdUwyZUYxVVp4N19mTGNZai1tR3NEX2h5azdxcGZxVDBfQnE4Mlp4YllSeGJR?oc=5",
-      "source": "Reuters",
+      "id": "4qrk2p",
+      "title": "Lewis Hamilton hits back after Elon Musk ‘hypocrite’ criticism: ‘I’ll keep speaking up’ - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMU1ibG5oQXFuTmMxX1FVc2JIVXVFVkhkbnZDaUIzMXVlaHZRalVWRi1JdUpjeGxINzl6cXdFeWFrc3padV9WRFBLa3pCcWpweFlzNUlhdGhoVldpVlFTc1NQMGhMaFVYd0VGYUJkdmhQNmNhb1ZVX1hhdmFGaDFFTWVXYnZmZU0?oc=5",
+      "source": "The New York Times",
       "sources": [
-        "Reuters",
-        "Bradenton Herald"
+        "The New York Times",
+        "Sky Sports",
+        "Rediff.com"
       ],
-      "date": "2026-12-07T21:59:21.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
+      "date": "2026-12-08T18:20:54.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
       "image": "",
       "snippet": "",
-      "category": "mobility",
-      "score": 14.59
+      "category": "business",
+      "score": 17
     },
     {
-      "id": "rsxr5j",
-      "title": "Tesla and SpaceX abandon merger talks. Why did Elon Musk’s mega-deal fall apart?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkxjbVZvZEVuSjVZMFVqeHhPWGJJaFZxdE52U0RjZ0ZPMzlHNVU1ejJrY1NxYU96ZGVsTjNxMFFBU1hOVFVfTDFjdk1jRzN3SWtURnc2amVsc2V2UzdMN29PMkc3ejNrYml4QlBXQV82OTBhYjhPMUtFbFpHWXU2N19obzRwMlFHV2VqNENLSGd6RW9CLUZMZ0NLY1FCbkkwR2tXOWVDd0lSSC1YdUIwY3VMRzFDSVVPMFMxQmVsc2pHWU5tajRnVdIByAFBVV95cUxPYkxjbVZvZEVuSjVZMFVqeHhPWGJJaFZxdE52U0RjZ0ZPMzlHNVU1ejJrY1NxYU96ZGVsTjNxMFFBU1hOVFVfTDFjdk1jRzN3SWtURnc2amVsc2V2UzdMN29PMkc3ejNrYml4QlBXQV82OTBhYjhPMUtFbFpHWXU2N19obzRwMlFHV2VqNENLSGd6RW9CLUZMZ0NLY1FCbkkwR2tXOWVDd0lSSC1YdUIwY3VMRzFDSVVPMFMxQmVsc2pHWU5tajRnVQ?oc=5",
-      "source": "ThePrint",
+      "id": "kv7pw5",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm01ZFdaOHBNbUc3U0JObUtZaVlhaGpHMk92OGpuUm5DZ3NIZF9tb0c5MFBRMDd1SGN5MC1ELTRRODA3eWpLTU9Bbk9yM3Nab3dvTXVzXzZhSmU3bG5feWtXdDFRV0NLamFYUFJDcFYtQUNhSUY0c1F1YlM5bmpSVmplZUhERzdDX0lPNWNPNEpPOEFrWnRxbzl0ZTY?oc=5",
+      "source": "TechCrunch",
       "sources": [
-        "ThePrint"
+        "TechCrunch"
       ],
-      "date": "2026-12-08T06:09:55.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
+      "date": "2026-12-08T23:54:44.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 14.53
+      "score": 16.16
     },
     {
-      "id": "1k17kdh",
-      "title": "The World in Brief: Musk’s mega-merger plans fall apart; transcripts from Nvidia hearings released",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFkweUxKQlVwWU82dGNBbFR4N2FPanFZVVlNVVFkQU5HM0d6Z0lyWlowVmVNVy1RUlFPeUlKUzBJVTdkRi02MWRjcll2bFFyZ3pUVHB1c2c1N2dBRV84ZXk4Z0VsendTakhncmhyVUIyaVBDd29hNnBVaWE5ZXUwd2pScHdnZldOLXMwS0Q0Sk9aemQ2X19F?oc=5",
-      "source": "The Economist",
+      "id": "6gowd7",
+      "title": "Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here’s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjBYV1UzNGI5VG1HUkh1NmExR0dWTmVIMk51RkdpbUtObmg1N1JsQnpNcFlWbkdUYXNFakh2dk0zZzFGQ290OW1QZm1lSWtGUVM4d0h0cDZBQ0x4OFlhT21ER2dENlhERFI0OGdmb1pmUURpSjc0U3R6a1FRR25ZTktsY3IwNmpUU2hTVkxBWGR5UzhETTdfVDNPMA?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "The Economist"
+        "24/7 Wall St.",
+        "Yahoo Finance"
       ],
-      "date": "2026-12-08T05:11:21.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
+      "date": "2026-12-08T20:08:00.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 14.27
+      "category": "space",
+      "score": 15.85
     },
     {
-      "id": "1cnr5aq",
-      "title": "‘Price Was Always the Issue’: Wall Street Reacts to Elon Musk Mega-Merger Collapse",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlA4RzdoRV80V3NiZHN6V3dJVGtzSURtcXl0RlhGYzQwY2N4WXc2Nm1vR2l5S0gtTHpaSy1fR3J0RkM0NHo4MV9OWG01TXBYVkFBOXpoZmpCbGdyRDVULVRyclFTdWR4S2d6Vi1QdWU1amJDWEpoTzZCcENEQjNEYkw3VVVpQmpiTmNWeExManQtOExEZzJUWjE5c2ZDazllbmdzYWlOdThMZFV3bVBSQ0llMTFHaEo3T0E5anFEQlhoa2FJb3NKc1J4RkNOZWR0a0xrekpNZw?oc=5",
-      "source": "Benzinga",
+      "id": "1fzszey",
+      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "source": "Space.com",
       "sources": [
-        "Benzinga",
-        "TradingView"
+        "Space",
+        "Space.com"
       ],
-      "date": "2026-12-07T20:07:54.000Z",
-      "firstSeen": "2026-12-08T07:54:27.105Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 14.21
+      "date": "2026-12-08T17:00:00.000Z",
+      "firstSeen": "2026-12-09T07:12:40.606Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/AjxLrgTioZbWTuu6knjwxP-1920-80.jpg",
+      "snippet": "If you're still reeling from the jaw-dropping launch and catch Starship's Flight 15 mission, go find yourself some Dramamine, because the giant rocket's next launch is just around the…",
+      "category": "space",
+      "score": 15.74
     }
   ],
   "trending": [
-    "Tesla",
     "SpaceX",
+    "Tesla",
     "Starlink",
-    "Cybercab",
-    "Starship",
-    "FSD"
+    "Grok",
+    "Robotics",
+    "Starship"
   ],
   "spark": [
-    {
-      "date": "2026-11-25",
-      "total": 125
-    },
     {
       "date": "2026-11-26",
       "total": 129
@@ -188,9 +190,13 @@
     },
     {
       "date": "2026-12-08",
-      "total": 61
+      "total": 110
+    },
+    {
+      "date": "2026-12-09",
+      "total": 40
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: Tesla under pressure to find new growth driver as SpaceX merger talks hit wall.",
+  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: Lewis Hamilton says he will keep speaking up after Elon Musk branded him a 'hypocrite'.",
   "editor": null
 }
