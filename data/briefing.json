@@ -1,147 +1,135 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "connectivity": 24,
-    "ai": 21,
-    "mobility": 32,
-    "business": 25,
-    "robotics": 4,
-    "space": 36,
-    "neuro": 8
+    "business": 18,
+    "connectivity": 31,
+    "ai": 20,
+    "mobility": 37,
+    "space": 30,
+    "neuro": 6,
+    "robotics": 8
   },
   "topStory": {
-    "id": "kpjpag",
-    "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1BuNUFDaEVLdDlfdl9wQllpMDVuXzdUNW5RUTdJSWR5TkFtcU9hb2xacTRRd1Uwd05MZXNPZ2RoUUlMd3dPWnZuR09hNnFVdjNLNnM4NUJFSERHMWhMR3pZYXY4ai1xaTVKQ2I2NjdSLU9SX2RFWlcweVJ0aHZzbFZQY1F5REMydklGa29RRQ?oc=5",
-    "source": "Yahoo Finance",
+    "id": "1lzonxl",
+    "title": "Finland's ICEYE accelerates push for European alternative to Musk's SpaceX",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5",
+    "source": "Reuters",
     "sources": [
-      "Nasdaq",
-      "The Motley Fool",
-      "Yahoo Finance",
-      "The Globe and Mail"
+      "Reuters",
+      "Yahoo Finance"
     ],
-    "date": "2026-12-10T01:16:00.000Z",
-    "firstSeen": "2026-12-10T10:50:34.333Z",
+    "date": "2026-12-11T08:28:03.000Z",
+    "firstSeen": "2026-12-11T11:48:49.194Z",
     "image": "",
     "snippet": "",
     "category": "space",
-    "score": 17.16
+    "score": 17.11
   },
   "topList": [
     {
-      "id": "4ewgbp",
-      "title": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% L",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWJEaUIxeHAxLW12TmpDTW1KRDJleWVWZjdKbjJ0S1BZY1JvSDgzQmRSZ0pnUXNadWQ5VjQxeDI1N2NLOHRkVTJkRFZvMHlqejVjYkdqR2xJWnNnZlNFSl8zallITHFTR3JRVE1McUhvZm43UmltZEp2SW1aUUoyTnZZT3NJOEVBZ2JVZVpjSnd6NEx3amxpeFNzQWRfNk5KRThQc0FvcjRuYXZQcnRiSVpWYjBqMVFzZGt6SkFn?oc=5",
-      "source": "Benzinga",
+      "id": "1ho17ly",
+      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+      "source": "Space.com",
       "sources": [
-        "Benzinga",
-        "TradingView"
+        "Space",
+        "Space.com"
       ],
-      "date": "2026-12-10T07:41:00.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
-      "image": "",
-      "snippet": "",
+      "date": "2026-12-10T21:46:26.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/sffkFhsSvZteVyVhHrKG77-1920-80.jpg",
+      "snippet": "Air travelers shouldn't worry about the coming launch boom, according to SpaceX. Elon Musk has said that the company wants to be flying its fully reusable Starship megarocket, the biggest…",
       "category": "space",
-      "score": 16.16
+      "score": 15.77
     },
     {
-      "id": "1ierwew",
-      "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTI1bmE1QXROdEM1UWFVYVdqTS14UnFmNExSMjZUd0NKekZ1eFAxXzNBaEI0VGVFM09UNG11VmE1YUc4VjNrZlRXQW92Z2hOV0tiU09JbTVGUTZITGpDeHpfcFdDSFQ1MEtocFFtamZXYWI1TUpvZXlmMzRuTU9ldlQtbExIYnM1OVZPZkhhUGM0MDBFNy1VdW1fdE4?oc=5",
-      "source": "Yahoo Finance",
+      "id": "10avbkq",
+      "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXZvUGdOdUpjaFhwazlleGdDcmJ4S3huMUR6SFJudVFaMHpLdVc5MTA3dURlZmxoUHBhWXhQeTJJZjZ5U0dnU0ExelRZN19MWlpjS1UtRGdoMjd2ekYwcmlCbk5lY0JOQ1VBS21WX0gtZGlFSlBReWxib2gyMVpaMk1qRWFmWFEwcUxJaA?oc=5",
+      "source": "The New York Times",
       "sources": [
-        "Yahoo Finance",
-        "The Motley Fool",
-        "The Globe and Mail",
-        "AOL.com"
+        "The New York Times"
       ],
-      "date": "2026-12-09T19:00:02.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 15.94
-    },
-    {
-      "id": "oqi4de",
-      "title": "Elon Musk’s SpaceX-Tesla Merger Runs Into $1 Trillion Wall as Adam Jonas Flags 2028 Election Risk",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3R5VWhaSExEQkF2SUxmZjBXQzQteDRlZGF3M2kteExOY2htM3JVanRqczRKX2ZsVjJHNG80ejROWWdJczZMNndqUmRtbU5DZk9TeGsyNVZ3RHJpYXVDdF9IblE0b2ZOMHJ6MUhxSGRxdVg4Y0lKNHQ2Zm1tTFZRd09HX2ZBTnk3ZFB6SWVRQWlwSENfbTItak1XNHc4cTcxSFhQQXZyaERUdUY5eTJLNzdSaFM1UXFMV0JCWWl4OEtMaG1rX1VFdTFmM19VRHd2NXZ0UA?oc=5",
-      "source": "Benzinga",
-      "sources": [
-        "Benzinga",
-        "TradingView"
-      ],
-      "date": "2026-12-10T05:27:00.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.61
-    },
-    {
-      "id": "1q6vc5q",
-      "title": "Musk says Cybercab will make 10 times Cybertruck's profit, hedges on ending truck production",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmhTa2dKZXFBenJsZlAzWGxvcDd5cVFIMkJoOF8tRVFYTmthOUpVUjNTX1BpUnR4TkdCTno5N0FDdzNabldZZ1YxLTZPaVRUSHVJdGZRM0hfenNpcWRfS0Y4eGtJSXZJM3lKbjhzNDl4aVdITTdaZUNpUnFiU2VkM2RqTFZFMGJWS1hfbTFYWE1aU0F0c0ZR?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance",
-        "The Cool Down"
-      ],
-      "date": "2026-12-10T06:30:00.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 15.36
-    },
-    {
-      "id": "n7vkn7",
-      "title": "Elon Musk wants to build a million space data centers. The FCC's chair says there should be more.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWppTW5LTWhwTlZfcFd1QkYtYlU0ZWVuUTZ5UC1xM280a3FOUlctcHQyd3BFVFNqRE1MOE1UY09NeEhMVWJ2ck1aX2lJaG5WVVdBbkdpWjFlNEY1UUYyQnRtdGxJTXFraW8zeXprTXg4X1FlWU9nTG1fbTJieFJFNFl4MGp0bXR2MjJLUlFJMFczbHFpTVJhVmJtMGpZMVBxRUNz?oc=5",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider",
-        "Yahoo"
-      ],
-      "date": "2026-12-10T06:07:00.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
-      "image": "",
-      "snippet": "",
-      "category": "ai",
-      "score": 15.27
-    },
-    {
-      "id": "18getmg",
-      "title": "Mamdani Says 'Billionaires Like Jeff Bezos' and 'Trillionaires Like Elon Musk' Will Be 'Terrified' of His Plan to Raise More Than $8 Billion a Year From the Rich and Big Businesses",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOM25EdVNMNUxaOHNmS1ROcDhCdVJuWW9QMExOdHpvYVZNS3FCc3pSd0RUN1RVVXB5NmthVHgya3FIZ1BsalVmU1ZhTVoyUzZvVzJ0cHVqX3JrclUzWXo0bU96UzFJVVR6T2pySXh6Rm45QmoxMVptNmdjMTNZUlJGcVhWNHBwTXo0TTd5NmhaSVBtQVhoWVQwRklUNG1IelVJQ25XZHl0UnVyNzhhSnQxNUMxdGJ4Q3d1VGlmYzJhM2J4bnpLcEpDLXRDSUxtWVZNUzhKWFE3VUpPYnBmb3U4WnRxTU0yUUhpN1F5RnlQeFRKUzRRMGdVVjZjQmhfUTI4Qk5BN01YZXhUb01UY0thLTB3RGV4WkpZUXoyaW1tcjJ4UFFqelRIcTg2andheTZONlgxRThzVXhaU1l3RDQ1RXVtN1NpS1U?oc=5",
-      "source": "24/7 Wall St.",
-      "sources": [
-        "24/7 Wall St.",
-        "Yahoo"
-      ],
-      "date": "2026-12-10T10:25:00.000Z",
-      "firstSeen": "2026-12-10T10:50:34.333Z",
+      "date": "2026-12-11T10:01:00.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 14.88
+      "score": 15.51
+    },
+    {
+      "id": "1slvwhi",
+      "title": "Lewis Hamilton is F1’s leading moral voice. Elon Musk’s criticism won’t change that",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXU2YnkwYVpSYkFENDBhM19rYmthTE9iMVYydVhDNnZvN2ZNLWY5SFpiNk9Ub1RIelVjYXlyWTU3Q24xUW85a2djVTVEdTN6ZWttMm44NHIzQ0xlYkxLV1k2YnpsMHNUeUhFMGRfT2JVTmxab0lfXzFOVWo2T1FhMlVJNGhhTnU3bGt3R19YTnBSTEJjdmNjRThzOVBGS1hJ?oc=5",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "date": "2026-12-11T10:00:12.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 15.51
+    },
+    {
+      "id": "17j1phb",
+      "title": "Elon Musk Could Announce Tesla-SpaceX Merger By December: Report",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwWHBNNS1xNW5VQ1JQNE80MHphQWJTbkdacl9DTkROcnJXRFdzaUVJUUNGUTdUWHlJN2xuWXJSeFFLeTVYY1lQNE5QZWU4S2UwMzFibXVSajVHWllFX3FYZjRrbURIYWtqWnFHeVVR?oc=5",
+      "source": "Investor's Business Daily",
+      "sources": [
+        "Investor's Business Daily",
+        "MoneyWeek"
+      ],
+      "date": "2026-12-11T03:11:29.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.87
+    },
+    {
+      "id": "1qnfdbn",
+      "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "date": "2026-12-11T11:12:05.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 14.83
+    },
+    {
+      "id": "1jhzq0w",
+      "title": "'I might be late, but I always deliver': Elon Musk promises the moon by 2028, says AI will make everyone r",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSURxOEsyUm5ZUzdwREZsWWZjX1BmLVB5bWpKcWUwWGtlakNHcGpISW5NVzF1NUhzYUpOTjdXVE5mYjNqSDNZQ0x0RzNOOFdIUjNuQjZlYjNHb1A5M3R6ZWhiQjI0d1ZKVjhqZDhmYTg0bC1YVklQU1plNVlsUnJ1THVQdnBUUFI2X1ZxV1JXcENiOVladmxkRlBVdXlIY1hsdjVzeFo5WmsyWUlLcDNZeHl1Skxubk5xRlRDdm50bUtfV1pLR0JNdWtWT0pZTWhZaHB4WDZNY0E5Zm1kX25DbEp5ejUzMkdNRnZic3lSNVBRdjNWYkt2V0czY2R5ZUlPVHBNSExkd2lqNkZiS1B5aFdoTkFnTWdJTmRGeVlycGNtNUhPQUQ3UFhfUdIBsAJBVV95cUxNQ1dWakxfMThZWkx2TXVIenRja09pbUNxTFFZdzBOUVE3WEpDbTVTWWdZTjRjOG5BT0ZLTDl0R2RkbU9VXzBoYTY2SzNqb2dZeU9TZlc5aUhoWUUzVzhqekQ3dkRqZVdnTE8xSjNpQ1QzbEU5b2VyOWtsb1pwYVQ0WmlxMnhtU2lYN2ozMFNLRUs2TTZvRTVFNERTN2RJbi11QWk3OGZqMHBKbXlqMV9uTEhFZ0FpYzFSVGZaYzFRNm0wbmh1bnAtSDgzVFlNZEhEclk2SDFTVXVNT0xlVzgySGVxUjhfdV9yOUt1elNGT1oybkVkWHowSkJwcXZtUlJNb2ZtY053a292NWhjMmhqc2tHTmdiSVp1VDZMb3NTbll5bHBfZWdxdVVVOG82d184?oc=5",
+      "source": "The Economic Times",
+      "sources": [
+        "The Economic Times"
+      ],
+      "date": "2026-12-11T10:58:28.000Z",
+      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 14.77
     }
   ],
   "trending": [
-    "SpaceX",
     "Tesla",
+    "SpaceX",
     "Starlink",
-    "FSD",
-    "Starship",
-    "Robotics"
+    "Robotics",
+    "Cybercab",
+    "Starship"
   ],
   "spark": [
-    {
-      "date": "2026-11-27",
-      "total": 139
-    },
     {
       "date": "2026-11-28",
       "total": 135
@@ -193,8 +181,12 @@
     {
       "date": "2026-12-10",
       "total": 79
+    },
+    {
+      "date": "2026-12-11",
+      "total": 80
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: Dec. 16 Could Be a Huge Day for SpaceX Stock.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Finland's ICEYE accelerates push for European alternative to Musk's SpaceX.",
   "editor": null
 }
