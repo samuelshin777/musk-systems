@@ -33,10 +33,6 @@
       "total": 1,
       "connectivity": 1
     },
-    "2026-10-13": {
-      "total": 1,
-      "space": 1
-    },
     "2026-10-26": {
       "total": 142,
       "mobility": 29,
@@ -470,14 +466,24 @@
       "neuro": 7
     },
     "2026-12-11": {
-      "total": 80,
-      "business": 13,
-      "connectivity": 16,
-      "ai": 9,
-      "mobility": 18,
-      "space": 17,
+      "total": 97,
+      "space": 14,
+      "ai": 25,
+      "business": 14,
+      "connectivity": 14,
       "neuro": 2,
-      "robotics": 5
+      "mobility": 25,
+      "robotics": 3
+    },
+    "2026-12-12": {
+      "total": 53,
+      "space": 14,
+      "connectivity": 9,
+      "business": 9,
+      "robotics": 3,
+      "mobility": 13,
+      "ai": 4,
+      "neuro": 1
     }
   }
 }

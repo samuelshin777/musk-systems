@@ -1,139 +1,140 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "business": 18,
-    "connectivity": 31,
-    "ai": 20,
-    "mobility": 37,
-    "space": 30,
-    "neuro": 6,
-    "robotics": 8
+    "space": 28,
+    "connectivity": 23,
+    "business": 23,
+    "robotics": 6,
+    "mobility": 38,
+    "ai": 29,
+    "neuro": 3
   },
   "topStory": {
-    "id": "1lzonxl",
-    "title": "Finland's ICEYE accelerates push for European alternative to Musk's SpaceX",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5",
-    "source": "Reuters",
+    "id": "164o1p4",
+    "title": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejIzSTVCaEJzNWpjQnY3ZGtzaXg1TEx5UjR4WWhYNWxUNzVYenQySE5lZzZHYUtCcjhXR19HemFjSXJ4TXFrOE5Pd1BVemtoTG0yYWd0aGlkRTVMRFVBNl9PeFdpc2VUZFJKUHJGTUN6a2t6NDZhenplUGFwbWVweE5rRklkSDhuaGlIdVk4M1Jqb3hXeUpPX3JR?oc=5",
+    "source": "Yahoo Finance",
     "sources": [
-      "Reuters",
+      "Nasdaq",
       "Yahoo Finance"
     ],
-    "date": "2026-12-11T08:28:03.000Z",
-    "firstSeen": "2026-12-11T11:48:49.194Z",
+    "date": "2026-12-12T10:45:00.000Z",
+    "firstSeen": "2026-12-12T11:59:37.818Z",
     "image": "",
     "snippet": "",
-    "category": "space",
-    "score": 17.11
+    "category": "business",
+    "score": 16.16
   },
   "topList": [
     {
-      "id": "1ho17ly",
-      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-      "source": "Space.com",
+      "id": "11wv65x",
+      "title": "Musk's AI center to get 64-foot wall, taller than Great Wall of China",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSYjZrbjQtQmJTSnVybTdkSktDRU9keDRObkUyQ29GWUd3c0pmOXJRNWxzWGxMb2kwbEtrTk9qdXBhWERJR0dpM3hhZHo3QVdiMTUwOVN4MDREZzdfSzRXdUhURWxmTFVQVmpmSzhR?oc=5",
+      "source": "Durham Herald Sun",
       "sources": [
-        "Space",
-        "Space.com"
+        "Durham Herald Sun",
+        "The Olympian",
+        "USA Today",
+        "Detroit Free Press"
       ],
-      "date": "2026-12-10T21:46:26.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/sffkFhsSvZteVyVhHrKG77-1920-80.jpg",
-      "snippet": "Air travelers shouldn't worry about the coming launch boom, according to SpaceX. Elon Musk has said that the company wants to be flying its fully reusable Starship megarocket, the biggest…",
-      "category": "space",
-      "score": 15.77
-    },
-    {
-      "id": "10avbkq",
-      "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXZvUGdOdUpjaFhwazlleGdDcmJ4S3huMUR6SFJudVFaMHpLdVc5MTA3dURlZmxoUHBhWXhQeTJJZjZ5U0dnU0ExelRZN19MWlpjS1UtRGdoMjd2ekYwcmlCbk5lY0JOQ1VBS21WX0gtZGlFSlBReWxib2gyMVpaMk1qRWFmWFEwcUxJaA?oc=5",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times"
-      ],
-      "date": "2026-12-11T10:01:00.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "date": "2026-12-11T22:01:00.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 15.51
+      "category": "ai",
+      "score": 15.78
     },
     {
-      "id": "1slvwhi",
-      "title": "Lewis Hamilton is F1’s leading moral voice. Elon Musk’s criticism won’t change that",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXU2YnkwYVpSYkFENDBhM19rYmthTE9iMVYydVhDNnZvN2ZNLWY5SFpiNk9Ub1RIelVjYXlyWTU3Q24xUW85a2djVTVEdTN6ZWttMm44NHIzQ0xlYkxLV1k2YnpsMHNUeUhFMGRfT2JVTmxab0lfXzFOVWo2T1FhMlVJNGhhTnU3bGt3R19YTnBSTEJjdmNjRThzOVBGS1hJ?oc=5",
-      "source": "The New York Times",
+      "id": "8mwnu",
+      "title": "Elon Musk's SpaceX launches mysterious US spy satellite. It's not the first",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYnI5SWpkd1JGMnRXRnR6TFJIamswdmJEQzZzUWY3VXYxZTdWWmlsc0NyZnRpYUpaTnRhN2RSUE4ydlgyb2ZHVlVaZkdDUVkwUko0dWZwU3BuQjE4bWV6eFVibFZYamV5ZXM2bFM3NWlralRQR0NPZjlSakdpNEFOMFBQMFhpazE5OXlRQ01QM3JncXlJZDJKVGlyVXBHZ21kLXVoR0pKWkxRSEdXMWhMR3g2cFlOaWlkS1VSNHZWMXppMXNWNlk4Z3YtS3FsUdIB0wFBVV95cUxQT3k3RHpDSDNnX2poV0NaWEVuYlJxZ0xEbENUVWpuT0loS1VPTnE1WHBCcGdrSUpQVFkzdnFxT3hsS1NnQlFMdTUtUzJrZ0NlMjhNVFoxMlpwVmRZNUp2WTh0d0dXYUlBdWIxVXgxeTdIdjhHQmgzclIyb3dPaldYRHVTZUpOZXc3bW1RRFV0WEJRNTNSUk9iUlJadzdNMWF0eVpIMS1hWExwYnUtTnJGUnAzUU50c2FjQThpZ0J2YUxGMnc0RTUxNjUyTDVKdndpYmlF?oc=5",
+      "source": "India Today",
       "sources": [
-        "The New York Times"
+        "India Today"
       ],
-      "date": "2026-12-11T10:00:12.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 15.51
-    },
-    {
-      "id": "17j1phb",
-      "title": "Elon Musk Could Announce Tesla-SpaceX Merger By December: Report",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwWHBNNS1xNW5VQ1JQNE80MHphQWJTbkdacl9DTkROcnJXRFdzaUVJUUNGUTdUWHlJN2xuWXJSeFFLeTVYY1lQNE5QZWU4S2UwMzFibXVSajVHWllFX3FYZjRrbURIYWtqWnFHeVVR?oc=5",
-      "source": "Investor's Business Daily",
-      "sources": [
-        "Investor's Business Daily",
-        "MoneyWeek"
-      ],
-      "date": "2026-12-11T03:11:29.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "date": "2026-12-12T11:31:46.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
       "image": "",
       "snippet": "",
       "category": "space",
       "score": 14.87
     },
     {
-      "id": "1qnfdbn",
-      "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
-      "source": "Reuters",
+      "id": "1snmel",
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE0yd0VqdmFZb19VczhGcWJFdG9ycEVFR0c0Qm51amZKRzlRdzRRQ2FLWGhYbTF3SXplTUw5dlFneEZPWEZHOG1vNlJXNmZCNEZ5b2ZHSEZKeDg2WlFXMjRrQW9TYS1VVWVFTnN1MXFaUW1Rcnc2TjJlM25UalN4YXBwM1V1RHVxcFBuekFVNklYZnM4?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Reuters"
+        "Nasdaq",
+        "Yahoo Finance",
+        "The Globe and Mail"
       ],
-      "date": "2026-12-11T11:12:05.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 14.83
-    },
-    {
-      "id": "1jhzq0w",
-      "title": "'I might be late, but I always deliver': Elon Musk promises the moon by 2028, says AI will make everyone r",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSURxOEsyUm5ZUzdwREZsWWZjX1BmLVB5bWpKcWUwWGtlakNHcGpISW5NVzF1NUhzYUpOTjdXVE5mYjNqSDNZQ0x0RzNOOFdIUjNuQjZlYjNHb1A5M3R6ZWhiQjI0d1ZKVjhqZDhmYTg0bC1YVklQU1plNVlsUnJ1THVQdnBUUFI2X1ZxV1JXcENiOVladmxkRlBVdXlIY1hsdjVzeFo5WmsyWUlLcDNZeHl1Skxubk5xRlRDdm50bUtfV1pLR0JNdWtWT0pZTWhZaHB4WDZNY0E5Zm1kX25DbEp5ejUzMkdNRnZic3lSNVBRdjNWYkt2V0czY2R5ZUlPVHBNSExkd2lqNkZiS1B5aFdoTkFnTWdJTmRGeVlycGNtNUhPQUQ3UFhfUdIBsAJBVV95cUxNQ1dWakxfMThZWkx2TXVIenRja09pbUNxTFFZdzBOUVE3WEpDbTVTWWdZTjRjOG5BT0ZLTDl0R2RkbU9VXzBoYTY2SzNqb2dZeU9TZlc5aUhoWUUzVzhqekQ3dkRqZVdnTE8xSjNpQ1QzbEU5b2VyOWtsb1pwYVQ0WmlxMnhtU2lYN2ozMFNLRUs2TTZvRTVFNERTN2RJbi11QWk3OGZqMHBKbXlqMV9uTEhFZ0FpYzFSVGZaYzFRNm0wbmh1bnAtSDgzVFlNZEhEclk2SDFTVXVNT0xlVzgySGVxUjhfdV9yOUt1elNGT1oybkVkWHowSkJwcXZtUlJNb2ZtY053a292NWhjMmhqc2tHTmdiSVp1VDZMb3NTbll5bHBfZWdxdVVVOG82d184?oc=5",
-      "source": "The Economic Times",
-      "sources": [
-        "The Economic Times"
-      ],
-      "date": "2026-12-11T10:58:28.000Z",
-      "firstSeen": "2026-12-11T11:48:49.194Z",
+      "date": "2026-12-11T18:20:00.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 14.77
+      "score": 14.62
+    },
+    {
+      "id": "156cc0p",
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "date": "2026-12-12T10:30:00.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.59
+    },
+    {
+      "id": "1a50zrr",
+      "title": "Elon Musk has been granted permission to launch one million satellites: 'It will transform the night sky'",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWjJMSWIwZGZvTWxoaHV4a2FCQ2N2QlNuVzZFVTZlZ3VnWFhkWVBjdEhKNWNyUkRrM2FYcWc0aWFwOEp2NHI2ZWFLcHFodWJZVXlTOGdWdEVodm9Lc1h6QmpaQ2pRVlpWRWxXbFhtaTRCcXhCb3M3MVphcWhLdjloZWZ6Yk5pOGs3OTVsVWttcE53UzdPemgwQVl3Y0JiOVpiLW5JN2VhX1doc0RVbGVQazBRS3REREpqSUVtbmkxTGFXampaSkRpYUJJZURKd2tFS0NKczItYU1JdE1QbjZwaWNqNENMNEJYczNBZHB6VmRaTm42SElvSWI4Tms?oc=5",
+      "source": "ScienceNorway",
+      "sources": [
+        "ScienceNorway"
+      ],
+      "date": "2026-12-12T09:00:00.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.2
+    },
+    {
+      "id": "w9kxi0",
+      "title": "SpaceX plans first Starship launch from Florida next month",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdS1hWjJiZ0tiMEI1OXpQV1gyWVJ5a3hOQVdieTJGODlnQndDSHQ5LV8zM2F1RmptZm8tOU9tWm02c1FLNHBmMkNaT1hZa0F2ZW9lYlpyTHMwUnBEcWZYbENndlB1bzF5RUM5NFBhS1o2V3BHckluM2dNMVZubnlyTnJBRW9qNjBGcHFMNF9kOEdvRzhqQTliMGdBNnpkRVFwamJxem4yZ2lEYlpmelR2ZGtGSdIBxwFBVV95cUxQaDN6Vzdzblp3eUNJUG04b0steko0RFBFaE91RWY2WlQ2V1AwMFhEMENVUFIxU3EyaVVLMW5JWDdsTUE2dUs1OGxHV1ZxczlXdmNZY1dHWFVnQVVINWx4ZEVOaDZPSVVMbkEwYVY4QVVEOXQtMDVsV1Q5TmtxVVpSZ0YzSHNUdFg3czRHNHB3OGtnTkdkTjBTWGlrUlhwcy1vdGNIZl9LRk1RUnF2U1pUaXZEb21oa0FxLUl5LUdOTHNKN1BONnhV?oc=5",
+      "source": "WFTV",
+      "sources": [
+        "WFTV",
+        "USA Today",
+        "Yahoo Tech"
+      ],
+      "date": "2026-12-11T16:09:02.000Z",
+      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 13.76
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
-    "Robotics",
     "Cybercab",
-    "Starship"
+    "Robotics",
+    "SatelliteInternet"
   ],
   "spark": [
-    {
-      "date": "2026-11-28",
-      "total": 135
-    },
     {
       "date": "2026-11-29",
       "total": 112
@@ -184,9 +185,13 @@
     },
     {
       "date": "2026-12-11",
-      "total": 80
+      "total": 97
+    },
+    {
+      "date": "2026-12-12",
+      "total": 53
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Finland's ICEYE accelerates push for European alternative to Musk's SpaceX.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right..",
   "editor": null
 }
