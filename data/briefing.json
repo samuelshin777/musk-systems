@@ -1,129 +1,125 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "windowLabel": "LAST 24H",
-  "total": 150,
+  "total": 129,
   "counts": {
-    "space": 28,
+    "business": 21,
     "connectivity": 23,
-    "business": 23,
-    "robotics": 6,
-    "mobility": 38,
-    "ai": 29,
-    "neuro": 3
+    "space": 28,
+    "mobility": 42,
+    "ai": 9,
+    "robotics": 5,
+    "neuro": 1
   },
   "topStory": {
-    "id": "164o1p4",
-    "title": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejIzSTVCaEJzNWpjQnY3ZGtzaXg1TEx5UjR4WWhYNWxUNzVYenQySE5lZzZHYUtCcjhXR19HemFjSXJ4TXFrOE5Pd1BVemtoTG0yYWd0aGlkRTVMRFVBNl9PeFdpc2VUZFJKUHJGTUN6a2t6NDZhenplUGFwbWVweE5rRklkSDhuaGlIdVk4M1Jqb3hXeUpPX3JR?oc=5",
-    "source": "Yahoo Finance",
+    "id": "1f8uquz",
+    "title": "Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\"",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHpUN0tkdFVKcEtVTnFWOTJGZUI4alY0eVBoMEJ5U05NeVBndXluYWo1NHNfaTVMWVNZemFzanM4djc2bW9jSVJjQUlpalZKdHRHbDBVYUlOeG12Tk5HazN0eDA2czM3UHhWWnE3eF9QVHJpWjkyTmt6WE9Vc2tsZVBYMXBJVVFwc1hMSHU2UEUwUzJqWTFvMkZTbU9uNllGQjFfYVJ3aXRhU0dXNUhSYVJR0gG6AUFVX3lxTE1pTmFnYmFDeDhycmNPbVVWN1FQeDhvZ1hLX1FtdTN5TkM0NzZJbG1aV0VNR3duUVctelpocENzRC1ZTTU3Vi1RUnZicXhBdXU4T0NhbFRNazlxZGdOb253U2F3cWtza1gxVUhmLVczLTVmN1JfZXJUNFdrV2lEWmxtYURITUxHb2MwOWsxR19lczNTQjFQQTl2aUZjaWhwOWJ6Z2NEbnJEYUdtNFZYMUdJLXRRbUFuSWpJQQ?oc=5",
+    "source": "NDTV",
     "sources": [
-      "Nasdaq",
-      "Yahoo Finance"
+      "NDTV",
+      "Hindustan Times",
+      "شبكة تواصل الإخبارية"
     ],
-    "date": "2026-12-12T10:45:00.000Z",
-    "firstSeen": "2026-12-12T11:59:37.818Z",
+    "date": "2026-12-13T01:12:31.000Z",
+    "firstSeen": "2026-12-13T09:48:26.551Z",
     "image": "",
     "snippet": "",
-    "category": "business",
-    "score": 16.16
+    "category": "mobility",
+    "score": 14.88
   },
   "topList": [
     {
-      "id": "11wv65x",
-      "title": "Musk's AI center to get 64-foot wall, taller than Great Wall of China",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSYjZrbjQtQmJTSnVybTdkSktDRU9keDRObkUyQ29GWUd3c0pmOXJRNWxzWGxMb2kwbEtrTk9qdXBhWERJR0dpM3hhZHo3QVdiMTUwOVN4MDREZzdfSzRXdUhURWxmTFVQVmpmSzhR?oc=5",
-      "source": "Durham Herald Sun",
-      "sources": [
-        "Durham Herald Sun",
-        "The Olympian",
-        "USA Today",
-        "Detroit Free Press"
-      ],
-      "date": "2026-12-11T22:01:00.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
-      "image": "",
-      "snippet": "",
-      "category": "ai",
-      "score": 15.78
-    },
-    {
-      "id": "8mwnu",
-      "title": "Elon Musk's SpaceX launches mysterious US spy satellite. It's not the first",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYnI5SWpkd1JGMnRXRnR6TFJIamswdmJEQzZzUWY3VXYxZTdWWmlsc0NyZnRpYUpaTnRhN2RSUE4ydlgyb2ZHVlVaZkdDUVkwUko0dWZwU3BuQjE4bWV6eFVibFZYamV5ZXM2bFM3NWlralRQR0NPZjlSakdpNEFOMFBQMFhpazE5OXlRQ01QM3JncXlJZDJKVGlyVXBHZ21kLXVoR0pKWkxRSEdXMWhMR3g2cFlOaWlkS1VSNHZWMXppMXNWNlk4Z3YtS3FsUdIB0wFBVV95cUxQT3k3RHpDSDNnX2poV0NaWEVuYlJxZ0xEbENUVWpuT0loS1VPTnE1WHBCcGdrSUpQVFkzdnFxT3hsS1NnQlFMdTUtUzJrZ0NlMjhNVFoxMlpwVmRZNUp2WTh0d0dXYUlBdWIxVXgxeTdIdjhHQmgzclIyb3dPaldYRHVTZUpOZXc3bW1RRFV0WEJRNTNSUk9iUlJadzdNMWF0eVpIMS1hWExwYnUtTnJGUnAzUU50c2FjQThpZ0J2YUxGMnc0RTUxNjUyTDVKdndpYmlF?oc=5",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "date": "2026-12-12T11:31:46.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 14.87
-    },
-    {
-      "id": "1snmel",
-      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE0yd0VqdmFZb19VczhGcWJFdG9ycEVFR0c0Qm51amZKRzlRdzRRQ2FLWGhYbTF3SXplTUw5dlFneEZPWEZHOG1vNlJXNmZCNEZ5b2ZHSEZKeDg2WlFXMjRrQW9TYS1VVWVFTnN1MXFaUW1Rcnc2TjJlM25UalN4YXBwM1V1RHVxcFBuekFVNklYZnM4?oc=5",
+      "id": "164o1p4",
+      "title": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejIzSTVCaEJzNWpjQnY3ZGtzaXg1TEx5UjR4WWhYNWxUNzVYenQySE5lZzZHYUtCcjhXR19HemFjSXJ4TXFrOE5Pd1BVemtoTG0yYWd0aGlkRTVMRFVBNl9PeFdpc2VUZFJKUHJGTUN6a2t6NDZhenplUGFwbWVweE5rRklkSDhuaGlIdVk4M1Jqb3hXeUpPX3JR?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Nasdaq",
         "Yahoo Finance",
         "The Globe and Mail"
       ],
-      "date": "2026-12-11T18:20:00.000Z",
+      "date": "2026-12-12T10:45:00.000Z",
       "firstSeen": "2026-12-12T11:59:37.818Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 14.62
+      "category": "business",
+      "score": 13.77
     },
     {
-      "id": "156cc0p",
-      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
-      "source": "WSJ",
+      "id": "9niten",
+      "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+      "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+      "source": "Teslarati",
       "sources": [
-        "WSJ"
+        "Teslarati"
       ],
-      "date": "2026-12-12T10:30:00.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "date": "2026-12-13T05:15:40.000Z",
+      "firstSeen": "2026-12-13T09:48:26.551Z",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png",
+      "snippet": "Elon Musk says Tesla has fixes on the way for a problem the Cybercab ran into in Miami this week: a cat that would not get out of the way. “ Improvements are coming,” Musk wrote on X on…",
+      "category": "mobility",
+      "score": 13.31
+    },
+    {
+      "id": "8jwrqp",
+      "title": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "date": "2026-12-12T19:00:08.000Z",
+      "firstSeen": "2026-12-13T09:48:26.551Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 14.59
+      "score": 13.13
     },
     {
-      "id": "1a50zrr",
-      "title": "Elon Musk has been granted permission to launch one million satellites: 'It will transform the night sky'",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWjJMSWIwZGZvTWxoaHV4a2FCQ2N2QlNuVzZFVTZlZ3VnWFhkWVBjdEhKNWNyUkRrM2FYcWc0aWFwOEp2NHI2ZWFLcHFodWJZVXlTOGdWdEVodm9Lc1h6QmpaQ2pRVlpWRWxXbFhtaTRCcXhCb3M3MVphcWhLdjloZWZ6Yk5pOGs3OTVsVWttcE53UzdPemgwQVl3Y0JiOVpiLW5JN2VhX1doc0RVbGVQazBRS3REREpqSUVtbmkxTGFXampaSkRpYUJJZURKd2tFS0NKczItYU1JdE1QbjZwaWNqNENMNEJYczNBZHB6VmRaTm42SElvSWI4Tms?oc=5",
-      "source": "ScienceNorway",
+      "id": "smlcy3",
+      "title": "Zhuhai air show visitors get a first look at engine for Starship rival Long March-9B",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUxvVDRXTzY1d0swai1wT29XLS1yRU9PZE5YQTd3alRENmVrdXpUTmNrZGdXal9aNFFxRTZIZ0gxQ2tZUVF6eWhmSGt1MUI1cV9hWi1aMVdyeUdUVzBkYU9TTjZxUGVCXzJWd2lPVnpNMklvODNhSXJhUmhSYk91elBkTUNZb1dwQVdfSG5OTzdOQnVEYjl2dHA2RVRoazdnWFlnOFZ6QWNFS1k0S1NlZmt4MkpVVHdOQ0ZURm9aRGZ4YTUtWHNzb0l2SXMyWE9RUmRxa2ZVZVVxNEdJSFduYw?oc=5",
+      "source": "The Star",
       "sources": [
-        "ScienceNorway"
+        "The Star"
       ],
-      "date": "2026-12-12T09:00:00.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "date": "2026-12-13T06:15:00.000Z",
+      "firstSeen": "2026-12-13T09:48:26.551Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 14.2
+      "score": 13.06
     },
     {
-      "id": "w9kxi0",
-      "title": "SpaceX plans first Starship launch from Florida next month",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdS1hWjJiZ0tiMEI1OXpQV1gyWVJ5a3hOQVdieTJGODlnQndDSHQ5LV8zM2F1RmptZm8tOU9tWm02c1FLNHBmMkNaT1hZa0F2ZW9lYlpyTHMwUnBEcWZYbENndlB1bzF5RUM5NFBhS1o2V3BHckluM2dNMVZubnlyTnJBRW9qNjBGcHFMNF9kOEdvRzhqQTliMGdBNnpkRVFwamJxem4yZ2lEYlpmelR2ZGtGSdIBxwFBVV95cUxQaDN6Vzdzblp3eUNJUG04b0steko0RFBFaE91RWY2WlQ2V1AwMFhEMENVUFIxU3EyaVVLMW5JWDdsTUE2dUs1OGxHV1ZxczlXdmNZY1dHWFVnQVVINWx4ZEVOaDZPSVVMbkEwYVY4QVVEOXQtMDVsV1Q5TmtxVVpSZ0YzSHNUdFg3czRHNHB3OGtnTkdkTjBTWGlrUlhwcy1vdGNIZl9LRk1RUnF2U1pUaXZEb21oa0FxLUl5LUdOTHNKN1BONnhV?oc=5",
-      "source": "WFTV",
+      "id": "1o3as4f",
+      "title": "Billionaire tech investor Vinod Khosla, who has clashed with Elon Musk many times, may have agreed with S",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVHBRRWlHQ3VlRUJfN05mSFZub3ZiVU14eVhLbG16V1ZpcnRpSmVnVU9tQTVRNTZvVmtIX2JZOWxFR3JLNEVMY3lwWU5mbXlSNF9aVTJ4V2h3d19SWHhMSlpuRm90a1Mwd1JaU3JsZGpMVGd0TEtzUXBYclk4eExSRzRieUlCMFl3YWNSRFV2a1hucjdWcGhZOHdFTDByOWQyTTFzeFNiQmxDT1dIdUVRcVoxRGNRYjJ3U1pRb1B3RzBuZk1GckF6SlduX1N5N19ERm4ycE5wMkNGeE0yd0NRWnZQOHFMUkl6MzRXLXlDRExTWjl6aGFmMGJWb2VvZGVoVlB2Wk1mR2FHUlZyaUpEajloVVVaNldxM21zSjFCUUlGWWRTYmtVbGJQTGVxdXFmb1VlbmFBN3RUTlVyeG9ydTA3U2tST2PSAcwCQVVfeXFMT3YtS0dCQXdiN0o1bjhQNTFoSkRuanVuOW9TdnVnWlhEb0ZqYXBwZlY2Y200SU1VSE11NmotU25FajR0Rm13dzZESl85V0I0SDJNdFhuSmpQSXF4R2lSZlJqTGlSVVN2WExsZnUtSzVDNXdzYmcyb2NPTWZ0ai1vWXNCQ1ZNY1dtUS1ERFlQOFlGMmJsWlZwSG5XZUFfM0tZeXJERnZRQ25RVFI1WDZHVU4tNDdkM292TUpMRUJwOUc1YVhyNDRZeWdIUXF6SzkybkVRRDV6XzBUc2haX0JSTGloRkU2eWtpYTdKT3YzMFdjbm9pekFZbHFJRC1VY21Zb0thTnBtNUJ1b0ZwU1VhOERWbzc1OFhySm96UkhaaG1sOHBvTDJtMWdOakZVZFpmdU9UZGJ4V19LVzhBb0Vhd25UZXhQbnNDVm9ORHQ?oc=5",
+      "source": "The Times of India",
       "sources": [
-        "WFTV",
-        "USA Today",
-        "Yahoo Tech"
+        "The Times of India"
       ],
-      "date": "2026-12-11T16:09:02.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "date": "2026-12-13T09:37:00.000Z",
+      "firstSeen": "2026-12-13T09:48:26.551Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 12.95
+    },
+    {
+      "id": "1o7wdzp",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
+      "source": "The Verge",
+      "sources": [
+        "The Verge"
+      ],
+      "date": "2026-12-12T15:00:00.000Z",
+      "firstSeen": "2026-12-13T09:48:26.551Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 13.76
+      "score": 12.93
     }
   ],
   "trending": [
@@ -131,14 +127,10 @@
     "SpaceX",
     "Starlink",
     "Cybercab",
-    "Robotics",
-    "SatelliteInternet"
+    "FSD",
+    "Starship"
   ],
   "spark": [
-    {
-      "date": "2026-11-29",
-      "total": 112
-    },
     {
       "date": "2026-11-30",
       "total": 79
@@ -189,9 +181,13 @@
     },
     {
       "date": "2026-12-12",
-      "total": 53
+      "total": 111
+    },
+    {
+      "date": "2026-12-13",
+      "total": 39
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right..",
+  "summary": "129 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\".",
   "editor": null
 }

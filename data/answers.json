@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-12T11:59:37.818Z",
+  "updated": "2026-12-13T09:48:26.551Z",
   "answers": [
     {
       "q": "What is the latest Elon Musk news today?",
-      "a": "As of 12 Dec 2026: 150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right..",
+      "a": "As of 13 Dec 2026: 129 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\".",
       "links": [
+        {
+          "title": "Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\"",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHpUN0tkdFVKcEtVTnFWOTJGZUI4alY0eVBoMEJ5U05NeVBndXluYWo1NHNfaTVMWVNZemFzanM4djc2bW9jSVJjQUlpalZKdHRHbDBVYUlOeG12Tk5HazN0eDA2czM3UHhWWnE3eF9QVHJpWjkyTmt6WE9Vc2tsZVBYMXBJVVFwc1hMSHU2UEUwUzJqWTFvMkZTbU9uNllGQjFfYVJ3aXRhU0dXNUhSYVJR0gG6AUFVX3lxTE1pTmFnYmFDeDhycmNPbVVWN1FQeDhvZ1hLX1FtdTN5TkM0NzZJbG1aV0VNR3duUVctelpocENzRC1ZTTU3Vi1RUnZicXhBdXU4T0NhbFRNazlxZGdOb253U2F3cWtza1gxVUhmLVczLTVmN1JfZXJUNFdrV2lEWmxtYURITUxHb2MwOWsxR19lczNTQjFQQTl2aUZjaWhwOWJ6Z2NEbnJEYUdtNFZYMUdJLXRRbUFuSWpJQQ?oc=5",
+          "source": "NDTV",
+          "date": "2026-12-13T01:12:31.000Z"
+        },
         {
           "title": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejIzSTVCaEJzNWpjQnY3ZGtzaXg1TEx5UjR4WWhYNWxUNzVYenQySE5lZzZHYUtCcjhXR19HemFjSXJ4TXFrOE5Pd1BVemtoTG0yYWd0aGlkRTVMRFVBNl9PeFdpc2VUZFJKUHJGTUN6a2t6NDZhenplUGFwbWVweE5rRklkSDhuaGlIdVk4M1Jqb3hXeUpPX3JR?oc=5",
@@ -12,94 +18,88 @@
           "date": "2026-12-12T10:45:00.000Z"
         },
         {
-          "title": "Musk's AI center to get 64-foot wall, taller than Great Wall of China",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSYjZrbjQtQmJTSnVybTdkSktDRU9keDRObkUyQ29GWUd3c0pmOXJRNWxzWGxMb2kwbEtrTk9qdXBhWERJR0dpM3hhZHo3QVdiMTUwOVN4MDREZzdfSzRXdUhURWxmTFVQVmpmSzhR?oc=5",
-          "source": "Durham Herald Sun",
-          "date": "2026-12-11T22:01:00.000Z"
-        },
-        {
-          "title": "Elon Musk's SpaceX launches mysterious US spy satellite. It's not the first",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYnI5SWpkd1JGMnRXRnR6TFJIamswdmJEQzZzUWY3VXYxZTdWWmlsc0NyZnRpYUpaTnRhN2RSUE4ydlgyb2ZHVlVaZkdDUVkwUko0dWZwU3BuQjE4bWV6eFVibFZYamV5ZXM2bFM3NWlralRQR0NPZjlSakdpNEFOMFBQMFhpazE5OXlRQ01QM3JncXlJZDJKVGlyVXBHZ21kLXVoR0pKWkxRSEdXMWhMR3g2cFlOaWlkS1VSNHZWMXppMXNWNlk4Z3YtS3FsUdIB0wFBVV95cUxQT3k3RHpDSDNnX2poV0NaWEVuYlJxZ0xEbENUVWpuT0loS1VPTnE1WHBCcGdrSUpQVFkzdnFxT3hsS1NnQlFMdTUtUzJrZ0NlMjhNVFoxMlpwVmRZNUp2WTh0d0dXYUlBdWIxVXgxeTdIdjhHQmgzclIyb3dPaldYRHVTZUpOZXc3bW1RRFV0WEJRNTNSUk9iUlJadzdNMWF0eVpIMS1hWExwYnUtTnJGUnAzUU50c2FjQThpZ0J2YUxGMnc0RTUxNjUyTDVKdndpYmlF?oc=5",
-          "source": "India Today",
-          "date": "2026-12-12T11:31:46.000Z"
+          "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+          "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+          "source": "Teslarati",
+          "date": "2026-12-13T05:15:40.000Z"
         }
       ]
     },
     {
       "q": "What is SpaceX working on right now?",
-      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: Elon Musk's SpaceX launches mysterious US spy satellite. It's not the first (India Today, 12 Dec 2026); Airtel Starlink: new phone-to-satellite deal in Seychelles (DNE Africa, 12 Dec 2026).",
+      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: Europe's Starlink alternative is a D2D mobile plan (NeoTeo, 13 Dec 2026); Six Starlink Satellites Set to Reenter (KeepTrack, 13 Dec 2026).",
       "links": [
         {
-          "title": "Elon Musk's SpaceX launches mysterious US spy satellite. It's not the first",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYnI5SWpkd1JGMnRXRnR6TFJIamswdmJEQzZzUWY3VXYxZTdWWmlsc0NyZnRpYUpaTnRhN2RSUE4ydlgyb2ZHVlVaZkdDUVkwUko0dWZwU3BuQjE4bWV6eFVibFZYamV5ZXM2bFM3NWlralRQR0NPZjlSakdpNEFOMFBQMFhpazE5OXlRQ01QM3JncXlJZDJKVGlyVXBHZ21kLXVoR0pKWkxRSEdXMWhMR3g2cFlOaWlkS1VSNHZWMXppMXNWNlk4Z3YtS3FsUdIB0wFBVV95cUxQT3k3RHpDSDNnX2poV0NaWEVuYlJxZ0xEbENUVWpuT0loS1VPTnE1WHBCcGdrSUpQVFkzdnFxT3hsS1NnQlFMdTUtUzJrZ0NlMjhNVFoxMlpwVmRZNUp2WTh0d0dXYUlBdWIxVXgxeTdIdjhHQmgzclIyb3dPaldYRHVTZUpOZXc3bW1RRFV0WEJRNTNSUk9iUlJadzdNMWF0eVpIMS1hWExwYnUtTnJGUnAzUU50c2FjQThpZ0J2YUxGMnc0RTUxNjUyTDVKdndpYmlF?oc=5",
-          "source": "India Today",
-          "date": "2026-12-12T11:31:46.000Z"
+          "title": "Europe's Starlink alternative is a D2D mobile plan",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcldwWVU5VDFGZm5HR0lFd05hdUtZN0NvZW5jWnZwUXRQaWdtTE5oZ3ZGaTRhQ0EzR21TLXhHa0ViRVNscDZSZGV3ejBPWDRyWEV2dDdMOXBfZXl6cFQyUVpYRGhrZUN1NGR2TGxsU1p2MkstNEFad29TR0VMT3UwaEdnQzB4Wl8takY5NFI5Vzk1Zw?oc=5",
+          "source": "NeoTeo",
+          "date": "2026-12-13T09:21:35.000Z"
         },
         {
-          "title": "Airtel Starlink: new phone-to-satellite deal in Seychelles",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11b1Z2U215UWd0aG5weGZzTXVqR0k3cXZEM1JNakZ6NHgxSGtPYmE3S3c5UWl5c2pNMER3SkwyWG9VLVFiR01GU05PUjQ0dEQzT3V2TmNDckhmYlhyQTlsU2VyeDZvVnc3enkyU2Vn?oc=5",
-          "source": "DNE Africa",
-          "date": "2026-12-12T11:29:00.000Z"
+          "title": "Six Starlink Satellites Set to Reenter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTHI0cnF3TFBRcG1ab251X1Y1ajl3NnJINEhuWEViVjc1ME8zSkpHVWxFcWhkdnhlb3FTMkZremhKa05idmNuZzY1TlAxN3o1Z0FRLVhaOWpxUU1zTm03Z2RXYlVET0k?oc=5",
+          "source": "KeepTrack",
+          "date": "2026-12-13T09:03:14.000Z"
         },
         {
-          "title": "SpaceX Falcon 9 launches secretive U.S. spy satellite a day after initial launch scrubbed",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzljU04tbHI2bUV5aEM2UG0zbmJ6Y0ZNSWNhN3ZhYVlZZW80TnRLVklpSUI0bEh0OU42RzNZZEw5ZHNHREE5STVoUS1QWmNzMkE0dGluakROOGM2TUx6SDNBWWlKOFZNUGtGbVVmUlRlQnc1d3BGWG43TlI3NkRDSUxMUXdtWDcxeElvZVYwb2JGQmExcDY3UHpkUEUtQVRWRUR2ZzZqMUo1d09nVWRR?oc=5",
-          "source": "Starlust.org",
-          "date": "2026-12-12T10:33:44.000Z"
+          "title": "Europe’s Starlink rival IRIS² is years behind Musk. Italy holds the key card",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LY3NaeDJ5UmZLX0dfQnhNRnVSSkRoZlVNdkhJdmd1WVVMeFpPVG5oOGNmcDB2SV9ldXBjUUFMXzN3bjlYNTlaaGVBeGtHc2ZpZUZQbkQ2RFA0dy1wUVVzS3hjeUFmTmxWdjVrRGlWX3ExZmhGbTI1UmxsQlg?oc=5",
+          "source": "Il Politico Web",
+          "date": "2026-12-13T08:50:04.000Z"
         }
       ]
     },
     {
       "q": "What is Tesla working on right now?",
-      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That (TIKR.com, 12 Dec 2026); This Is the U.S., but Tesla's Cybercab Answered in Korean (Seoul Economic Daily, 12 Dec 2026).",
+      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Hyundai Shucle Robotaxi: Level 4 in Seoul Dec. 15 (shattered.io, 13 Dec 2026); Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing (Teslarati, 13 Dec 2026).",
       "links": [
         {
-          "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdmpQLUlJSm00UWpMQUEyT1l5TnNzcEJ0MU4xVzJXbThQcjJWWVk3T0ZSV0o4TG1kSlFYZmtkRUlSWXRnSDZ0M2x3R1VIOW9WTUhhczZzYk96Mzg1aUFEc2pBbEZjV0FZTnR2M3NNN1RrTGl0a3BiRkZNUU5halBVRGxodVRqUnR5end0Vk5idWpWWUZMLWlBRHlkTlhFd3hvUzhSbkxUdktoMGpISVRnR0RsUGRzWnJaRlVYZVprUnlaSEdYcGtqOXBKUkVnSWhDMV9admZQWGNfY2ZSeWNET0Npb29wVVd1Wm1icnRlb251c2Y3bGxuODllaDh0dy1CZXNtc19vbTg?oc=5",
-          "source": "TIKR.com",
-          "date": "2026-12-12T11:02:24.000Z"
+          "title": "Hyundai Shucle Robotaxi: Level 4 in Seoul Dec. 15",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1RvN2JYMmNsb1dldFZ0eVhaR2RJakNENTgyanVvdGVkaDVBb0RtRHVCRTdNWVlPSC1Cd3FIcTYxc0lZdEVxRWVYN1FBN0FXVHc5SU4xQmVqQ1o4T1ljSjJpY3Fkd085ZXZoem9lcGF6OVViSTRIdmk3a1F0aDRwUHE1NEc1TFRiRUc2TQ?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-13T05:36:08.000Z"
         },
         {
-          "title": "This Is the U.S., but Tesla's Cybercab Answered in Korean",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFJTZHRoaWtnU19hallNNmVQQzVyN2lxOUtqeHoxbHlyZ05weGRnX0pjUHl5RFQ1X2pjS0dyZ3NuUVV6RkhseXlIVEx1X3Y2bkhDVk9adGVFSlY0Zy1BVGZSWVUybVVRSFBfLTFieEN6OWY2Qzl1bzNrdnlKNF9Dc3lRMFlsdU12YThUTlJoVjhzT0prVzNWVHF3?oc=5",
-          "source": "Seoul Economic Daily",
-          "date": "2026-12-12T11:00:18.000Z"
+          "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+          "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+          "source": "Teslarati",
+          "date": "2026-12-13T05:15:40.000Z"
         },
         {
-          "title": "I tried Rivian’s Tesla FSD challenger. I'd choose Tesla, but Rivian's progress is impressive.",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDg4VklDSjNmdVppNDdLRmVJeF9xODRVaEY5ekxoTzYtTWllalo4Mm9MVHFPM0xhT1dmOFZlWE5mVDRuTVpfcFQteUtzSHNXTUtIRmJicU5DZWJHUXU5eGd0T1dqcWtOVDV4Nm5TY1RBX2drdWZiRUIyN3hoemFxRUNvWkRURHRDY2d3S1NQYmhqcThxZE1V?oc=5",
-          "source": "Business Insider",
-          "date": "2026-12-12T10:09:00.000Z"
+          "title": "Korea Presses Tesla on FSD: 183,407 China-Made Cars Wait",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFdVR1JfOE5qaHdJaUdRTHRnd2VRNFU4dk9ubzdnX09WRFQ3WHEtV1VIVzRNMkhKaEN0bUhqSmY3T2ZiVzJPRkMtZXhuRXMydHhwaFI0LU9IMjlkVGdralI2RXc5TUhXTXhLUGlnc19JTXdBbXZZYlRUaWxMbzNnNUp2NzNrV0hwZEhrYWJqSVJEWEwzVnF6LTZKMA?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-13T03:50:53.000Z"
         }
       ]
     },
     {
       "q": "What are xAI and Neuralink doing now?",
-      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Skyhorse Publishing sues SpaceXSI, saying Grok trained on pirated books (MLQ.ai, 12 Dec 2026); NINE YEARS of being fed by someone else. This Thanksgiving was different. Thanks to NEURALINK, Billy can control a robotic arm with his thoughts and feed himself. For the first time in nine years, his mom could sit next to him at Thanksgiving and enjoy her (X, 12 Dec 2026).",
+      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Skyhorse Sues SpaceX’s AI Unit Over Grok Training (TeslaNorth.com, 13 Dec 2026); Elon Musk’s Grok wants to take control of your computer to help you get more done (RuntimeWire, 13 Dec 2026).",
       "links": [
         {
-          "title": "Skyhorse Publishing sues SpaceXSI, saying Grok trained on pirated books",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkk5QkV1NDhHLU5hRnh3TjQ3Y1VDQ2t4UENfeGRUaHgzVWlpUHdDM0owc3pXbkNXa0txMjUzM29kNDlKcmQ3RjZ4ODJSTU5lNk9sbGlNRDFENnpxQlc5a0VxbllnQW9aLWJvRUFWM0dvU0wzeW9lMVhNTzNoTTVoZHFZS0xERzdXWWl5T1pwbnJLbk83Znc?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-12T08:19:51.000Z"
+          "title": "Skyhorse Sues SpaceX’s AI Unit Over Grok Training",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWRQQnc5ZjVKbXBDVl9CQlYtSVJOUmxSQXZVLVBYMUtpV1VCY1pSTlN6akdxRzZzMFhmWWlhejB6MDZnQkdoMGVGaVZBYmFuZWkwY3paYllTMlF6MmlhZ0dqTjlkdkNLVU5ZQWpaN3B4QjhZLU5iSXkwTV9YWFAzRXBGcW9tVUE?oc=5",
+          "source": "TeslaNorth.com",
+          "date": "2026-12-13T04:40:12.000Z"
         },
         {
-          "title": "NINE YEARS of being fed by someone else. This Thanksgiving was different. Thanks to NEURALINK, Billy can control a robotic arm with his thoughts and feed himself. For the first time in nine years, his mom could sit next to him at Thanksgiving and enjoy her",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKOTEzajloWnlaTlQtT21WWmdMNUxKeFpxdlZTLUQyb2w5YUQ2RXJKSjE5ZXJCWlh3bDRsY2pjS1ZIZWh1QUJXcWpENU5xSUg0V21CZlpiV0NmMFFUczJyZTkyMmpFMGNXWFBnUA?oc=5",
-          "source": "X",
-          "date": "2026-12-12T07:00:02.000Z"
+          "title": "Elon Musk’s Grok wants to take control of your computer to help you get more done",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWZ1MVdQU2d6b1lMR1FtN0lESEMzN05zUi1pc2J3Rk45S0lSU2FJdkFJbkFaMm1vdlhIRzFmbmJGMEVrclB5LXNPZi1KUjRnOTdCM0FZSDhNU1dEVng3cXpHcWJfLVQza2JoWXBzRVFsVjFpcTR3Nzd0RTdiUjJzSEg2dVRHT1NpcV93WXhHTkFPOXRlVnU5N2VReDF0dDhsOWFkdEtnRmRZVWFO?oc=5",
+          "source": "RuntimeWire",
+          "date": "2026-12-13T03:42:00.000Z"
         },
         {
-          "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUlNKQ2tFTENpR3FlX0o3TlZ5NjgwdmJ6bm50blFGWm9EX0R3akNXM0ZRMjhkaUFkbWJUUUlxVUxhNGlxZ2sxSjdHMjNiU3E1TTRZWGJqd3hZVV8zM0h4YmY4MmZjN2xuMWFONkhqdHhSWUhkcGhyRjBldVRKQnBuZzQxb2VVY3VMVndyQmtzLURlZjg2VklMeXQtTXd4Z2RfUnZGZ3U3Y25VOHlBZjFZLXhpRFV4VWpxeFBYX21MRTRmTURodlpmQWFKa0Vvc2lHbXNKaWNRTzloei1lYlJZU1BMaGZpbFF4M041Q0hFc1ZEcEMzSXl6bFJZVTJvSEhJcWc?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-12T04:11:00.000Z"
+          "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaG9rVXh3NFBHazlMNkJ1T2pxRldBdkQ3Smt2d2hsakp0czd6X3IxRUFtMlRqRVpWVUZNUUN4RkhLTi1DWGNtUC1qOUcwNEtsQXBWalhZVWgwY29qYzc3NkxqMDEtRVdRS3Y2QUVyMjNQUW1RQ1dfMWY3WFV4OUFHUEFxVmdOSE5FaE50T0NDNnpEMVczOVJ4Q00tbFRTMklfOXdIeGR1bzRKZFdEQkpQZ2J6R2x3SnRjMWh0T2V4Ml8tanROVVRyOGp3?oc=5",
+          "source": "TIKR.com",
+          "date": "2026-12-13T01:13:57.000Z"
         }
       ]
     },
     {
       "q": "How often is Musk Systems updated?",
-      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 12 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
+      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 13 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
       "links": []
     },
     {
