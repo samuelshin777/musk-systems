@@ -1,59 +1,61 @@
-MUSK SYSTEMS — KEYWORD & HASHTAG REPORT (auto-generated 2026-12-13T09:48:26.551Z)
+MUSK SYSTEMS — KEYWORD & HASHTAG REPORT (auto-generated 2026-12-14T10:15:43.281Z)
 ==========================================================================
 
 TOP KEYWORDS (by frequency across visible site text + headlines)
- 1. Tesla
- 2. Elon Musk
- 3. SpaceX
+ 1. SpaceX
+ 2. Tesla
+ 3. Elon Musk
  4. Starlink
  5. Starship
- 6. Full Self-Driving
- 7. Robotics
- 8. Super Heavy
- 9. Satellite Internet
-10. Grok
-11. Optimus
-12. xAI
-13. Neuralink
-14. Cybercab
-15. Robotaxi
-16. TSLA
-17. Space Exploration
-18. SPCX
-19. Nasdaq
-20. Falcon 9
-21. Dragon
-22. IPO
-23. Tower Catch
-24. Musk Systems
-25. Future Technology
+ 6. Cybercab
+ 7. Full Self-Driving
+ 8. xAI
+ 9. Falcon 9
+10. Robotics
+11. Neuralink
+12. Satellite Internet
+13. Optimus
+14. Robotaxi
+15. Space Exploration
+16. IPO
+17. SPCX
+18. Nasdaq
+19. Humanoid Robot
+20. Brain Computer Interface
+21. Grok
+22. Dragon
+23. TSLA
+24. Future Tech
+25. Tower Catch
 
 TRENDING TODAY (LAST 24H)
-#Tesla #SpaceX #Starlink #Cybercab #FSD #Starship
+#Tesla #SpaceX #Starship #Cybercab #FSD #Starlink
 
 HASHTAGS (score = weighted occurrences)
-#Tesla  (54)
-#ElonMusk  (35)
-#SpaceX  (33)
-#Starlink  (33)
-#Starship  (22)
+#SpaceX  (55)
+#Tesla  (52)
+#ElonMusk  (41)
+#Starlink  (27)
+#Starship  (16)
+#Cybercab  (15)
 #FSD  (15)
-#Robotics  (14)
-#SuperHeavy  (13)
-#SatelliteInternet  (13)
-#Grok  (11)
-#Optimus  (10)
-#xAI  (10)
-#Neuralink  (9)
-#Cybercab  (9)
+#xAI  (14)
+#Falcon9  (13)
+#Robotics  (12)
+#Neuralink  (11)
+#SatelliteInternet  (11)
+#Optimus  (8)
 #Robotaxi  (8)
-#TSLA  (5)
-#SpaceExploration  (5)
+#SpaceExploration  (7)
+#SpaceXIPO  (5)
 #SPCX  (4)
 #Nasdaq  (4)
-#Falcon9  (3)
+#HumanoidRobot  (4)
+#BrainComputerInterface  (4)
+#Grok  (3)
 #SpaceXDragon  (3)
-#SpaceXIPO  (3)
+#TSLA  (3)
+#FutureTech  (3)
 #TowerCatch  (3)
 #MuskSystems  (3)
 #FutureTechnology  (3)
@@ -62,19 +64,17 @@ HASHTAGS (score = weighted occurrences)
 #FAA  (2)
 #PayPal  (2)
 #ReusableRockets  (2)
-#HumanoidRobot  (2)
-#BrainComputerInterface  (2)
+#AutonomousDriving  (2)
+#OrbitalDataCenters  (2)
 #Blindsight  (1)
 #FalconHeavy  (1)
+#SuperHeavy  (1)
 #Starbase  (1)
 #BoringCompany  (1)
 #Zip2  (1)
-#Megapack  (1)
-#ArtificialIntelligence  (1)
-#ElectricVehicles  (1)
 
 READY-TO-POST SETS (3–8 per post)
-Today:      #ElonMusk #Tesla #SpaceX #Starlink #Cybercab #FSD
+Today:      #ElonMusk #Tesla #SpaceX #Starship #Cybercab #FSD
 Space:      #ElonMusk #SpaceX #Starship #Starlink #SpaceExploration #Mars
 Tesla:      #ElonMusk #Tesla #Robotaxi #Cybercab #Optimus #AutonomousDriving
 AI/Neuro:   #ElonMusk #xAI #Grok #ArtificialIntelligence #Neuralink #BrainComputerInterface

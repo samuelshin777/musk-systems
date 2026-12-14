@@ -1,140 +1,141 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "windowLabel": "LAST 24H",
-  "total": 129,
+  "total": 150,
   "counts": {
-    "business": 21,
-    "connectivity": 23,
-    "space": 28,
-    "mobility": 42,
-    "ai": 9,
-    "robotics": 5,
-    "neuro": 1
+    "ai": 20,
+    "business": 13,
+    "mobility": 48,
+    "connectivity": 15,
+    "space": 48,
+    "robotics": 4,
+    "neuro": 2
   },
   "topStory": {
-    "id": "1f8uquz",
-    "title": "Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\"",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHpUN0tkdFVKcEtVTnFWOTJGZUI4alY0eVBoMEJ5U05NeVBndXluYWo1NHNfaTVMWVNZemFzanM4djc2bW9jSVJjQUlpalZKdHRHbDBVYUlOeG12Tk5HazN0eDA2czM3UHhWWnE3eF9QVHJpWjkyTmt6WE9Vc2tsZVBYMXBJVVFwc1hMSHU2UEUwUzJqWTFvMkZTbU9uNllGQjFfYVJ3aXRhU0dXNUhSYVJR0gG6AUFVX3lxTE1pTmFnYmFDeDhycmNPbVVWN1FQeDhvZ1hLX1FtdTN5TkM0NzZJbG1aV0VNR3duUVctelpocENzRC1ZTTU3Vi1RUnZicXhBdXU4T0NhbFRNazlxZGdOb253U2F3cWtza1gxVUhmLVczLTVmN1JfZXJUNFdrV2lEWmxtYURITUxHb2MwOWsxR19lczNTQjFQQTl2aUZjaWhwOWJ6Z2NEbnJEYUdtNFZYMUdJLXRRbUFuSWpJQQ?oc=5",
-    "source": "NDTV",
+    "id": "154jh1r",
+    "title": "SpaceX launches classified Space Force mission from California (photos)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+    "source": "Space.com",
     "sources": [
-      "NDTV",
-      "Hindustan Times",
-      "شبكة تواصل الإخبارية"
+      "Space",
+      "MLQ.ai",
+      "Starlust.org",
+      "Space.com"
     ],
-    "date": "2026-12-13T01:12:31.000Z",
-    "firstSeen": "2026-12-13T09:48:26.551Z",
-    "image": "",
-    "snippet": "",
-    "category": "mobility",
-    "score": 14.88
+    "date": "2026-12-14T03:57:23.000Z",
+    "firstSeen": "2026-12-14T10:15:43.281Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/xVZauqRA4BhzrqTyhsJMrL-1920-80.jpg",
+    "snippet": "SpaceX just launched its second national-security mission in a three-day span. A Falcon 9 rocket lifted off from California's Vandenberg Space Force Base today (Dec. 13) at 9:10 p.m. EST…",
+    "category": "space",
+    "score": 21.39
   },
   "topList": [
     {
-      "id": "164o1p4",
-      "title": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejIzSTVCaEJzNWpjQnY3ZGtzaXg1TEx5UjR4WWhYNWxUNzVYenQySE5lZzZHYUtCcjhXR19HemFjSXJ4TXFrOE5Pd1BVemtoTG0yYWd0aGlkRTVMRFVBNl9PeFdpc2VUZFJKUHJGTUN6a2t6NDZhenplUGFwbWVweE5rRklkSDhuaGlIdVk4M1Jqb3hXeUpPX3JR?oc=5",
+      "id": "1jx5fn4",
+      "title": "SpaceX's Falcon 9 launches from California carrying 'national security payload' for US Space Force",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVkyWnc3NlI4YkpHRkxILU9oY3cxTHhDM0J4c0E5T2MxSjd5ZVZjZjdKSjZzMmJFRERfT2JETzZjRk8tb0FjWkYwbUppNGRyNTdrN2Z2SlhhLXBJZFRkMkxUN2pOSnlBNmtyZkNhLUlYN0Zzemo5MnpJbDNvMklzSlBLQVNnVnJJYmZuU2FuLVgxTWZyaGYxYW0wemtWcUhVNFZQMm5GZGVzU01fZktKOUVCSV9oUW4zVzcxLS0xQy0zeUdveEJvb1Foa19yYXFmZmEyRzZWd0pWZU84ZzllT2JUSXdGVHJm?oc=5",
+      "source": "AP News",
+      "sources": [
+        "Yahoo News Canada",
+        "Shoreline Media Group",
+        "AP News"
+      ],
+      "date": "2026-12-14T05:02:00.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 19.65
+    },
+    {
+      "id": "u6gl99",
+      "title": "Tesla-SpaceX Merger Talk Collapse Rekindles ‘Piggy Bank’ Concerns Among Musk Supporters – Gary Black Sees FSD Marketing Gaps",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTl5YndneWZvUjhISXROV21jVnV1RGp4R0Z4Zllibmt5Rkl6aFEta0FYRmtKMFpaT2pFcm1HNXgwSFFRQVVyQzhFbzJmVXJUdDdGY1RNTlNTdXJfWENUZ0xWOWw4UEp2blNvUXg1U1NxX3Y5R2ZEdXBlMnZneVZJLWhVR3RFMkNQQW1aQVJhenZFMnJkRmVoNmF4SGhCcUE?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "Nasdaq",
         "Yahoo Finance",
-        "The Globe and Mail"
+        "TradingView"
       ],
-      "date": "2026-12-12T10:45:00.000Z",
-      "firstSeen": "2026-12-12T11:59:37.818Z",
+      "date": "2026-12-14T02:59:00.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 13.77
+      "category": "space",
+      "score": 16.67
     },
     {
-      "id": "9niten",
-      "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-      "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
-      "source": "Teslarati",
+      "id": "1hblcbi",
+      "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNTHNQeDgycXk3aWFpclpVMUkydWhZN1hhUFVSS1B4ZDhmanJGd2I2ODlYUXQydk10Wm5OVnJjR1NFYm5FOTByLW5GXzJhN2VybDFkOGZvT0thRThlR2dvYU15WTJiSHN0QTJjUjdlVHJPNThHVU5JVG9UaVNPSVNsYXRud005QTJLTVMyOVBmaV95V1FFdHlkMlpfMExqNzBIUURxUG5ZbW4wT1RkZ2NpNHdoNmNLODc5VGhfU3p0aFB4Z0gyVHQyaGJFLTlub25GTTVFRHhlQk1CWlJseGZBX196cEFSS0JSaUE4YzJMVHMySGpHRWRkSmh3TGs2Y0lZMFB6dzNQbmVHVk9nQS1LUDFIYVJhaEQ3REYwQUNnOGd3d0NFeXVqVDVFQ2hvb3R4NE1iR0Fobw?oc=5",
+      "source": "WPEC",
       "sources": [
-        "Teslarati"
+        "WPEC",
+        "WCIV",
+        "Benzinga"
       ],
-      "date": "2026-12-13T05:15:40.000Z",
-      "firstSeen": "2026-12-13T09:48:26.551Z",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png",
-      "snippet": "Elon Musk says Tesla has fixes on the way for a problem the Cybercab ran into in Miami this week: a cat that would not get out of the way. “ Improvements are coming,” Musk wrote on X on…",
+      "date": "2026-12-13T22:28:11.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "image": "",
+      "snippet": "",
       "category": "mobility",
-      "score": 13.31
+      "score": 16.21
     },
     {
-      "id": "8jwrqp",
-      "title": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5",
-      "source": "Yahoo Finance",
+      "id": "xvqrjd",
+      "title": "SpaceX Rocket Launches Could Cause Chaos At Airports Worldwide - Reports",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZGk1dDF0Um9OcXFvRS1yU0ZiY0xYQlRsaEpfMEtlWXBVbUJVR1hmdkFfY1loYmU1QWVYWWlEX1JIbTZBbDFMQmJNYXU4VGk2c09BYUtPcThXQQ?oc=5",
+      "source": "Bernama",
       "sources": [
-        "Yahoo Finance"
+        "Bernama",
+        "Free Malaysia Today"
       ],
-      "date": "2026-12-12T19:00:08.000Z",
-      "firstSeen": "2026-12-13T09:48:26.551Z",
+      "date": "2026-12-14T07:45:44.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 13.13
+      "score": 15.33
     },
     {
-      "id": "smlcy3",
-      "title": "Zhuhai air show visitors get a first look at engine for Starship rival Long March-9B",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUxvVDRXTzY1d0swai1wT29XLS1yRU9PZE5YQTd3alRENmVrdXpUTmNrZGdXal9aNFFxRTZIZ0gxQ2tZUVF6eWhmSGt1MUI1cV9hWi1aMVdyeUdUVzBkYU9TTjZxUGVCXzJWd2lPVnpNMklvODNhSXJhUmhSYk91elBkTUNZb1dwQVdfSG5OTzdOQnVEYjl2dHA2RVRoazdnWFlnOFZ6QWNFS1k0S1NlZmt4MkpVVHdOQ0ZURm9aRGZ4YTUtWHNzb0l2SXMyWE9RUmRxa2ZVZVVxNEdJSFduYw?oc=5",
-      "source": "The Star",
+      "id": "1h2zz9q",
+      "title": "Musk Fans Feel Betrayed by Failed Merger | The Wall Street Journal - newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2ZtbFZyb0R3TXR1UWpyUVRYLVBKZzFfZDRwYVZnVzBOckNEaUEzZUpveHZpZWUtUExjZTdjM3B4dU01WlhoamE1Ukh2QVNXLXdYbXFmSjFGSzJkVXJJTGpIVHVoS2VoTHgtX0JsSHBlSlY0enI1QWlCanNmSFRFQk1BTG8yRGdtVnE2RV84c0VIOFl1ZG1kS2RsZUl5djJELTYzMGNtS3ZmUQ?oc=5",
+      "source": "Magzter",
       "sources": [
-        "The Star"
+        "Magzter"
       ],
-      "date": "2026-12-13T06:15:00.000Z",
-      "firstSeen": "2026-12-13T09:48:26.551Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 13.06
-    },
-    {
-      "id": "1o3as4f",
-      "title": "Billionaire tech investor Vinod Khosla, who has clashed with Elon Musk many times, may have agreed with S",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVHBRRWlHQ3VlRUJfN05mSFZub3ZiVU14eVhLbG16V1ZpcnRpSmVnVU9tQTVRNTZvVmtIX2JZOWxFR3JLNEVMY3lwWU5mbXlSNF9aVTJ4V2h3d19SWHhMSlpuRm90a1Mwd1JaU3JsZGpMVGd0TEtzUXBYclk4eExSRzRieUlCMFl3YWNSRFV2a1hucjdWcGhZOHdFTDByOWQyTTFzeFNiQmxDT1dIdUVRcVoxRGNRYjJ3U1pRb1B3RzBuZk1GckF6SlduX1N5N19ERm4ycE5wMkNGeE0yd0NRWnZQOHFMUkl6MzRXLXlDRExTWjl6aGFmMGJWb2VvZGVoVlB2Wk1mR2FHUlZyaUpEajloVVVaNldxM21zSjFCUUlGWWRTYmtVbGJQTGVxdXFmb1VlbmFBN3RUTlVyeG9ydTA3U2tST2PSAcwCQVVfeXFMT3YtS0dCQXdiN0o1bjhQNTFoSkRuanVuOW9TdnVnWlhEb0ZqYXBwZlY2Y200SU1VSE11NmotU25FajR0Rm13dzZESl85V0I0SDJNdFhuSmpQSXF4R2lSZlJqTGlSVVN2WExsZnUtSzVDNXdzYmcyb2NPTWZ0ai1vWXNCQ1ZNY1dtUS1ERFlQOFlGMmJsWlZwSG5XZUFfM0tZeXJERnZRQ25RVFI1WDZHVU4tNDdkM292TUpMRUJwOUc1YVhyNDRZeWdIUXF6SzkybkVRRDV6XzBUc2haX0JSTGloRkU2eWtpYTdKT3YzMFdjbm9pekFZbHFJRC1VY21Zb0thTnBtNUJ1b0ZwU1VhOERWbzc1OFhySm96UkhaaG1sOHBvTDJtMWdOakZVZFpmdU9UZGJ4V19LVzhBb0Vhd25UZXhQbnNDVm9ORHQ?oc=5",
-      "source": "The Times of India",
-      "sources": [
-        "The Times of India"
-      ],
-      "date": "2026-12-13T09:37:00.000Z",
-      "firstSeen": "2026-12-13T09:48:26.551Z",
+      "date": "2026-12-14T09:44:32.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 12.95
+      "score": 14.86
     },
     {
-      "id": "1o7wdzp",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
-      "source": "The Verge",
+      "id": "ylbpg9",
+      "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "source": "Spaceflight Now",
       "sources": [
-        "The Verge"
+        "Spaceflight Now"
       ],
-      "date": "2026-12-12T15:00:00.000Z",
-      "firstSeen": "2026-12-13T09:48:26.551Z",
-      "image": "",
-      "snippet": "",
+      "date": "2026-12-14T01:15:02.000Z",
+      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Southwest_Hill.jpg",
+      "snippet": "A SpaceX Falcon 9 rocket lifts off from Vandenberg Space Force Base on the USSF-321 mission on Dec. 13, 2026. Image: SpaceX SpaceX launched a Falcon 9 rocket from Vandenberg Space Force…",
       "category": "space",
-      "score": 12.93
+      "score": 14.79
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
-    "Starlink",
+    "Starship",
     "Cybercab",
     "FSD",
-    "Starship"
+    "Starlink"
   ],
   "spark": [
-    {
-      "date": "2026-11-30",
-      "total": 79
-    },
     {
       "date": "2026-12-01",
       "total": 71
@@ -185,9 +186,13 @@
     },
     {
       "date": "2026-12-13",
-      "total": 39
+      "total": 81
+    },
+    {
+      "date": "2026-12-14",
+      "total": 69
     }
   ],
-  "summary": "129 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk Reacts To Viral Dense Fog Video, Says Tesla Has \"Superhuman Vision\".",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: SpaceX launches classified Space Force mission from California (photos).",
   "editor": null
 }
