@@ -1,145 +1,140 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "ai": 20,
-    "business": 13,
-    "mobility": 48,
-    "connectivity": 15,
-    "space": 48,
-    "robotics": 4,
-    "neuro": 2
+    "connectivity": 37,
+    "mobility": 41,
+    "ai": 19,
+    "space": 33,
+    "business": 18,
+    "robotics": 2
   },
   "topStory": {
-    "id": "154jh1r",
-    "title": "SpaceX launches classified Space Force mission from California (photos)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-    "source": "Space.com",
+    "id": "1t84jlx",
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
+    "source": "CNBC",
     "sources": [
-      "Space",
-      "MLQ.ai",
-      "Starlust.org",
-      "Space.com"
+      "CNBC",
+      "CNBC Africa",
+      "Yahoo News Singapore",
+      "RFI",
+      "CNBC Technology"
     ],
-    "date": "2026-12-14T03:57:23.000Z",
-    "firstSeen": "2026-12-14T10:15:43.281Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/xVZauqRA4BhzrqTyhsJMrL-1920-80.jpg",
-    "snippet": "SpaceX just launched its second national-security mission in a three-day span. A Falcon 9 rocket lifted off from California's Vandenberg Space Force Base today (Dec. 13) at 9:10 p.m. EST…",
-    "category": "space",
-    "score": 21.39
+    "date": "2026-12-15T11:20:30.000Z",
+    "firstSeen": "2026-12-15T16:15:54.692Z",
+    "image": "",
+    "snippet": "Tesla said European Union countries had voted in favor of its assisted driving.",
+    "category": "mobility",
+    "score": 24.72
   },
   "topList": [
     {
-      "id": "1jx5fn4",
-      "title": "SpaceX's Falcon 9 launches from California carrying 'national security payload' for US Space Force",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVkyWnc3NlI4YkpHRkxILU9oY3cxTHhDM0J4c0E5T2MxSjd5ZVZjZjdKSjZzMmJFRERfT2JETzZjRk8tb0FjWkYwbUppNGRyNTdrN2Z2SlhhLXBJZFRkMkxUN2pOSnlBNmtyZkNhLUlYN0Zzemo5MnpJbDNvMklzSlBLQVNnVnJJYmZuU2FuLVgxTWZyaGYxYW0wemtWcUhVNFZQMm5GZGVzU01fZktKOUVCSV9oUW4zVzcxLS0xQy0zeUdveEJvb1Foa19yYXFmZmEyRzZWd0pWZU84ZzllT2JUSXdGVHJm?oc=5",
-      "source": "AP News",
+      "id": "6ftux6",
+      "title": "Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: ‘You Already Got Elon Musk’",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0ZqTXUxV2FQZG9OZ1RpeGJlMDd0OVF2Sm5OWnp4Zkx0bkNSdFRWMGxCbVNIWXhDbTU2bXZiRDVLUWFZZ2E3VEpxMEljTmtLTW9PMGRYNF9nM3htaXFTR1JoUW9Ib0ktLTQwQThPVnFHWVAzOXRHcTMwa3cyeTJFT3BkUGpLdXZCbUUtSmpSRVV4RHIwSXlfS2pOTHNjRll4dDF4eXJVN0lMb0NDX0ZGcXZTNnhYdWxfcVVkdEoweGlmUGdxM042UG9IVldabWZ4UG9oeC1VR1Njclg1MTJzcTloWXd6VVRmTVg0azdiU0VhZjQ?oc=5",
+      "source": "Benzinga",
       "sources": [
-        "Yahoo News Canada",
-        "Shoreline Media Group",
-        "AP News"
+        "Benzinga",
+        "TradingView",
+        "NewsBreak: Local News & Alerts"
       ],
-      "date": "2026-12-14T05:02:00.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "date": "2026-12-15T10:26:08.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 19.65
+      "score": 17.5
     },
     {
-      "id": "u6gl99",
-      "title": "Tesla-SpaceX Merger Talk Collapse Rekindles ‘Piggy Bank’ Concerns Among Musk Supporters – Gary Black Sees FSD Marketing Gaps",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTl5YndneWZvUjhISXROV21jVnV1RGp4R0Z4Zllibmt5Rkl6aFEta0FYRmtKMFpaT2pFcm1HNXgwSFFRQVVyQzhFbzJmVXJUdDdGY1RNTlNTdXJfWENUZ0xWOWw4UEp2blNvUXg1U1NxX3Y5R2ZEdXBlMnZneVZJLWhVR3RFMkNQQW1aQVJhenZFMnJkRmVoNmF4SGhCcUE?oc=5",
-      "source": "Yahoo Finance",
+      "id": "166sc41",
+      "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+      "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+      "source": "Electrek",
       "sources": [
-        "Yahoo Finance",
-        "TradingView"
+        "Teslarati",
+        "Electrek"
       ],
-      "date": "2026-12-14T02:59:00.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 16.67
+      "date": "2026-12-15T12:42:00.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?quality=82&strip=all&w=1600",
+      "snippet": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval…",
+      "category": "mobility",
+      "score": 16.56
     },
     {
-      "id": "1hblcbi",
-      "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNTHNQeDgycXk3aWFpclpVMUkydWhZN1hhUFVSS1B4ZDhmanJGd2I2ODlYUXQydk10Wm5OVnJjR1NFYm5FOTByLW5GXzJhN2VybDFkOGZvT0thRThlR2dvYU15WTJiSHN0QTJjUjdlVHJPNThHVU5JVG9UaVNPSVNsYXRud005QTJLTVMyOVBmaV95V1FFdHlkMlpfMExqNzBIUURxUG5ZbW4wT1RkZ2NpNHdoNmNLODc5VGhfU3p0aFB4Z0gyVHQyaGJFLTlub25GTTVFRHhlQk1CWlJseGZBX196cEFSS0JSaUE4YzJMVHMySGpHRWRkSmh3TGs2Y0lZMFB6dzNQbmVHVk9nQS1LUDFIYVJhaEQ3REYwQUNnOGd3d0NFeXVqVDVFQ2hvb3R4NE1iR0Fobw?oc=5",
-      "source": "WPEC",
+      "id": "a3krz5",
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGF0ZFdSMnA4Qko2MjV3ei1QUkFyRzFHTnlmNE44WjZQSDZaOEw2TkY1M3NVdjFQLXBYUXJCWFJYa2xneDhVWUNrbl9QZy1oeDN1U3N5YzVDZWphQlJvWVZVX1JSdVRhQklGRDl1UERfd0lFcjNUUWMyUWs0c0R2YzVjZkh5STBzdEJxVDJiZGN0WmRNYzlaOHBn?oc=5",
+      "source": "The Verge",
       "sources": [
-        "WPEC",
-        "WCIV",
-        "Benzinga"
+        "The Verge",
+        "Mezha"
       ],
-      "date": "2026-12-13T22:28:11.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "date": "2026-12-15T12:50:00.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 16.21
+      "score": 16.09
     },
     {
-      "id": "xvqrjd",
-      "title": "SpaceX Rocket Launches Could Cause Chaos At Airports Worldwide - Reports",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZGk1dDF0Um9OcXFvRS1yU0ZiY0xYQlRsaEpfMEtlWXBVbUJVR1hmdkFfY1loYmU1QWVYWWlEX1JIbTZBbDFMQmJNYXU4VGk2c09BYUtPcThXQQ?oc=5",
-      "source": "Bernama",
+      "id": "xbn59k",
+      "title": "EU countries approve assisted driving software for Tesla cars",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3lDVmdnaTZKMUlqUWpYU2JQTVh0VzlGTVBsa0lQZmVJQzVZSXBFcWlTYWxGYXpheWpDUVg0RktYUUItWUVMYVpPNDlKRWQ2MXZvcUtsRHZ6RjVXR1RoTllua0c4OGVINUV2bDBvT3hvSTY4aE51X1JxZi04dHZSSU9MSDc2Qklyemkyak1nOENlaknSAZMBQVVfeXFMUEFqaW1zc0E5Vk5zejloLTNtbFpZUGctUzh3d2ZXUFM3ZHQ4SU1taTNETUlGSTVPOEljajI2YzFtQTdOSnd0STFXTW52bjg3aGZtT1pKbUJENVd3eHN3c3VKbDNiUFRQVzhrczE3d3M5MlJ3MGEwU2tUejRxSnRFSnRqSk8zRGFUcW84VGJTU3hOWGdN?oc=5",
+      "source": "DW.com",
       "sources": [
-        "Bernama",
-        "Free Malaysia Today"
+        "DW.com",
+        "Tesla North"
       ],
-      "date": "2026-12-14T07:45:44.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "date": "2026-12-15T14:26:34.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
       "image": "",
       "snippet": "",
-      "category": "space",
-      "score": 15.33
+      "category": "mobility",
+      "score": 15.51
     },
     {
-      "id": "1h2zz9q",
-      "title": "Musk Fans Feel Betrayed by Failed Merger | The Wall Street Journal - newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2ZtbFZyb0R3TXR1UWpyUVRYLVBKZzFfZDRwYVZnVzBOckNEaUEzZUpveHZpZWUtUExjZTdjM3B4dU01WlhoamE1Ukh2QVNXLXdYbXFmSjFGSzJkVXJJTGpIVHVoS2VoTHgtX0JsSHBlSlY0enI1QWlCanNmSFRFQk1BTG8yRGdtVnE2RV84c0VIOFl1ZG1kS2RsZUl5djJELTYzMGNtS3ZmUQ?oc=5",
-      "source": "Magzter",
+      "id": "82h6z0",
+      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+      "source": "Electrek",
       "sources": [
-        "Magzter"
+        "Electrek"
       ],
-      "date": "2026-12-14T09:44:32.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
+      "date": "2026-12-15T15:10:00.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/09/Tesla-Self-Driving-FSD-Hero.png?w=1600",
+      "snippet": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators says…",
+      "category": "mobility",
+      "score": 15.2
+    },
+    {
+      "id": "1l3wgyl",
+      "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "date": "2026-12-15T15:56:12.000Z",
+      "firstSeen": "2026-12-15T16:15:54.692Z",
       "image": "",
       "snippet": "",
-      "category": "business",
-      "score": 14.86
-    },
-    {
-      "id": "ylbpg9",
-      "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "source": "Spaceflight Now",
-      "sources": [
-        "Spaceflight Now"
-      ],
-      "date": "2026-12-14T01:15:02.000Z",
-      "firstSeen": "2026-12-14T10:15:43.281Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Southwest_Hill.jpg",
-      "snippet": "A SpaceX Falcon 9 rocket lifts off from Vandenberg Space Force Base on the USSF-321 mission on Dec. 13, 2026. Image: SpaceX SpaceX launched a Falcon 9 rocket from Vandenberg Space Force…",
-      "category": "space",
-      "score": 14.79
+      "category": "mobility",
+      "score": 14.91
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
+    "Starlink",
     "Starship",
-    "Cybercab",
     "FSD",
-    "Starlink"
+    "SatelliteInternet"
   ],
   "spark": [
-    {
-      "date": "2026-12-01",
-      "total": 71
-    },
     {
       "date": "2026-12-02",
       "total": 150
@@ -191,8 +186,12 @@
     {
       "date": "2026-12-14",
       "total": 69
+    },
+    {
+      "date": "2026-12-15",
+      "total": 150
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: SpaceX launches classified Space Force mission from California (photos).",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system.",
   "editor": null
 }

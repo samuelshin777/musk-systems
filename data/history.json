@@ -25,10 +25,6 @@
       "total": 2,
       "business": 2
     },
-    "2026-10-16": {
-      "total": 1,
-      "neuro": 1
-    },
     "2026-10-26": {
       "total": 142,
       "mobility": 29,
@@ -500,6 +496,15 @@
       "space": 22,
       "robotics": 2,
       "neuro": 1
+    },
+    "2026-12-15": {
+      "total": 150,
+      "connectivity": 37,
+      "mobility": 41,
+      "ai": 19,
+      "space": 33,
+      "business": 18,
+      "robotics": 2
     }
   }
 }
