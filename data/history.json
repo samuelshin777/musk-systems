@@ -505,6 +505,16 @@
       "space": 33,
       "business": 18,
       "robotics": 2
+    },
+    "2026-12-16": {
+      "total": 77,
+      "connectivity": 11,
+      "robotics": 7,
+      "mobility": 25,
+      "space": 19,
+      "ai": 7,
+      "business": 7,
+      "neuro": 1
     }
   }
 }

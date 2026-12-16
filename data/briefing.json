@@ -1,144 +1,141 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "connectivity": 37,
-    "mobility": 41,
-    "ai": 19,
-    "space": 33,
-    "business": 18,
-    "robotics": 2
+    "connectivity": 24,
+    "robotics": 10,
+    "mobility": 46,
+    "space": 38,
+    "ai": 17,
+    "business": 13,
+    "neuro": 2
   },
   "topStory": {
-    "id": "1t84jlx",
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
-    "source": "CNBC",
+    "id": "1behr9h",
+    "title": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+    "source": "Reuters",
     "sources": [
-      "CNBC",
-      "CNBC Africa",
-      "Yahoo News Singapore",
-      "RFI",
-      "CNBC Technology"
+      "Reuters",
+      "Global Banking & Finance Review",
+      "شبكة تواصل الإخبارية",
+      "www.marketscreener.com",
+      "CNA"
     ],
-    "date": "2026-12-15T11:20:30.000Z",
-    "firstSeen": "2026-12-15T16:15:54.692Z",
+    "date": "2026-12-16T06:03:23.000Z",
+    "firstSeen": "2026-12-16T09:58:27.999Z",
     "image": "",
-    "snippet": "Tesla said European Union countries had voted in favor of its assisted driving.",
-    "category": "mobility",
-    "score": 24.72
+    "snippet": "",
+    "category": "connectivity",
+    "score": 21.97
   },
   "topList": [
     {
-      "id": "6ftux6",
-      "title": "Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: ‘You Already Got Elon Musk’",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0ZqTXUxV2FQZG9OZ1RpeGJlMDd0OVF2Sm5OWnp4Zkx0bkNSdFRWMGxCbVNIWXhDbTU2bXZiRDVLUWFZZ2E3VEpxMEljTmtLTW9PMGRYNF9nM3htaXFTR1JoUW9Ib0ktLTQwQThPVnFHWVAzOXRHcTMwa3cyeTJFT3BkUGpLdXZCbUUtSmpSRVV4RHIwSXlfS2pOTHNjRll4dDF4eXJVN0lMb0NDX0ZGcXZTNnhYdWxfcVVkdEoweGlmUGdxM042UG9IVldabWZ4UG9oeC1VR1Njclg1MTJzcTloWXd6VVRmTVg0azdiU0VhZjQ?oc=5",
-      "source": "Benzinga",
+      "id": "1gulqwh",
+      "title": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0Z2SnllSFpNVTBUUWxDdXlzRkpDT1BQN3ZQb2kxelFURkt0QjBWZi1MdlppelA1TVM1RmN0SEkzZlhsRUFIVkV5aE1Od2dvRTlOWFBWXzlUSUdZXzJWZnUteGJqd3NTc3UwTEQwNWRhMS1TdFpRcFRMTV9JTU1TOFhQS0xJQnV0c2lkcDQzQjIxMEZUTVRwdA?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Benzinga",
-        "TradingView",
-        "NewsBreak: Local News & Alerts"
+        "Yahoo Finance",
+        "New York Post",
+        "AOL.com"
       ],
-      "date": "2026-12-15T10:26:08.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
+      "date": "2026-12-16T00:40:00.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 17.5
+      "score": 16.22
     },
     {
-      "id": "166sc41",
-      "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-      "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-      "source": "Electrek",
+      "id": "1k44mvp",
+      "title": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU09oeFNYdjV1OVdlSlBOMWdMVll3YlpPQTlxUG1meVgzWjQzSGtGblY2WEF3R19yOTFSSFMtSXlKODZnb2ZoYTZXdHhKVklzZG9CNTZvdGtvSDMxTXBSOUY3a3d5THduNkRTa3h1UWZKVUg1QWNWSkVoV3VwTDlMZHlDb1V4SkZkb2ZKTEZqMnI?oc=5",
+      "source": "Fortune",
       "sources": [
-        "Teslarati",
-        "Electrek"
+        "Fortune"
       ],
-      "date": "2026-12-15T12:42:00.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?quality=82&strip=all&w=1600",
-      "snippet": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval…",
-      "category": "mobility",
-      "score": 16.56
+      "date": "2026-12-16T08:53:00.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 16.2
     },
     {
-      "id": "a3krz5",
-      "title": "Tesla gets the green light for FSD rollout in Europe",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGF0ZFdSMnA4Qko2MjV3ei1QUkFyRzFHTnlmNE44WjZQSDZaOEw2TkY1M3NVdjFQLXBYUXJCWFJYa2xneDhVWUNrbl9QZy1oeDN1U3N5YzVDZWphQlJvWVZVX1JSdVRhQklGRDl1UERfd0lFcjNUUWMyUWs0c0R2YzVjZkh5STBzdEJxVDJiZGN0WmRNYzlaOHBn?oc=5",
-      "source": "The Verge",
+      "id": "1ysxqw2",
+      "title": "Elon Musk Reacts As Tesla Secures Major EU Driving Tech Boost With FSD Approval: 'Years Of Intense Effort",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNclExTGVqQmRqc0ljTlQyZmJzNUthbVJuXzBtTFhIbmNXUUN4WHo1MVZGNVFaWmVqOFVlVGt5ekNDNF96bHBPNDZpd1N3U3dkOGZ3Y1A0RlZnMk9xNHdjZVJfWWVwMTZaWm1seWhhWTlmNHFSOWFaYm11ZkM5cEFOOHl5RG5POE9Eck56TlFxeHlZelRpaWNDakxrMHgxM2hBTXV5VXFmQUlOTkx2UmZITmVxdWg1TmE3bVlQLWlXM1FsYlBhclhEdVZqZ3RLeWU5WG9LOENCWUE2YlRpYzFzQUpmQ0FpS05IREVrTA?oc=5",
+      "source": "Benzinga",
       "sources": [
-        "The Verge",
-        "Mezha"
+        "Benzinga",
+        "TradingView"
       ],
-      "date": "2026-12-15T12:50:00.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
+      "date": "2026-12-16T03:58:00.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 16.09
+      "score": 15.46
     },
     {
-      "id": "xbn59k",
-      "title": "EU countries approve assisted driving software for Tesla cars",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3lDVmdnaTZKMUlqUWpYU2JQTVh0VzlGTVBsa0lQZmVJQzVZSXBFcWlTYWxGYXpheWpDUVg0RktYUUItWUVMYVpPNDlKRWQ2MXZvcUtsRHZ6RjVXR1RoTllua0c4OGVINUV2bDBvT3hvSTY4aE51X1JxZi04dHZSSU9MSDc2Qklyemkyak1nOENlaknSAZMBQVVfeXFMUEFqaW1zc0E5Vk5zejloLTNtbFpZUGctUzh3d2ZXUFM3ZHQ4SU1taTNETUlGSTVPOEljajI2YzFtQTdOSnd0STFXTW52bjg3aGZtT1pKbUJENVd3eHN3c3VKbDNiUFRQVzhrczE3d3M5MlJ3MGEwU2tUejRxSnRFSnRqSk8zRGFUcW84VGJTU3hOWGdN?oc=5",
-      "source": "DW.com",
+      "id": "1qhc5gl",
+      "title": "'No danger to public': SpaceX after fire breaks out at Starship test site in Starbase; Ship 45 is safe",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5",
+      "source": "Starlust.org",
       "sources": [
-        "DW.com",
-        "Tesla North"
+        "Starlust.org",
+        "https://www.businesstimes-bd.com/",
+        "Türkiye Today"
       ],
-      "date": "2026-12-15T14:26:34.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
+      "date": "2026-12-16T05:46:14.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.9
+    },
+    {
+      "id": "9lfh83",
+      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+      "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+      "source": "Spaceflight Now",
+      "sources": [
+        "Spaceflight Now"
+      ],
+      "date": "2026-12-16T00:39:49.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+      "snippet": "File: A SpaceX Falcon 9 rocket is seen in the launch position at Space Launch Complex 4 East at Vandenberg Space Force Base on Jan. 16, 2026, ahead of the launch of the NROL-105 mission for…",
+      "category": "space",
+      "score": 14.72
+    },
+    {
+      "id": "cqstu0",
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekU2MXhCdHN2bEFKZW5nWXFNZnA5SDIycFhZYWdCb0FVZEczcjVJNV9HbWxiZzVzLU9oMHJmMG01Y1dUTVBMWjdNX181MWZvVlNvQlhGVnNCVGRCaGt0WGpzTGRzRGFpbWZzYlN5RC1IWXVxbkk2aEM3RF9ZU0ZDR1RJYkZ6Ym5YNU5jZi1PVlI1bHZiNUVqUkRMZTNRWHFuUTJjSzBBTkdBN3A1em15VWRMODk0el9s?oc=5",
+      "source": "AP News",
+      "sources": [
+        "AP News"
+      ],
+      "date": "2026-12-15T21:07:00.000Z",
+      "firstSeen": "2026-12-16T09:58:27.999Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 15.51
-    },
-    {
-      "id": "82h6z0",
-      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-      "source": "Electrek",
-      "sources": [
-        "Electrek"
-      ],
-      "date": "2026-12-15T15:10:00.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/09/Tesla-Self-Driving-FSD-Hero.png?w=1600",
-      "snippet": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators says…",
-      "category": "mobility",
-      "score": 15.2
-    },
-    {
-      "id": "1l3wgyl",
-      "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "date": "2026-12-15T15:56:12.000Z",
-      "firstSeen": "2026-12-15T16:15:54.692Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 14.91
+      "score": 14
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
     "Starlink",
-    "Starship",
     "FSD",
-    "SatelliteInternet"
+    "Starship",
+    "Robotics"
   ],
   "spark": [
-    {
-      "date": "2026-12-02",
-      "total": 150
-    },
     {
       "date": "2026-12-03",
       "total": 150
@@ -190,8 +187,12 @@
     {
       "date": "2026-12-15",
       "total": 150
+    },
+    {
+      "date": "2026-12-16",
+      "total": 77
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says.",
   "editor": null
 }
