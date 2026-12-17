@@ -507,14 +507,22 @@
       "robotics": 2
     },
     "2026-12-16": {
-      "total": 77,
-      "connectivity": 11,
-      "robotics": 7,
-      "mobility": 25,
+      "total": 132,
+      "business": 21,
+      "ai": 12,
+      "mobility": 48,
       "space": 19,
+      "connectivity": 25,
+      "neuro": 5,
+      "robotics": 2
+    },
+    "2026-12-17": {
+      "total": 18,
       "ai": 7,
-      "business": 7,
-      "neuro": 1
+      "space": 4,
+      "connectivity": 2,
+      "mobility": 4,
+      "business": 1
     }
   }
 }
