@@ -1,153 +1,141 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "ai": 19,
-    "space": 23,
-    "connectivity": 27,
-    "mobility": 52,
-    "business": 22,
-    "neuro": 5,
-    "robotics": 2
+    "ai": 28,
+    "space": 31,
+    "connectivity": 25,
+    "robotics": 6,
+    "mobility": 50,
+    "business": 10
   },
   "topStory": {
-    "id": "1cvpdrc",
-    "title": "Tesla seeks driverless vehicle testing permit in California",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzYzR1NNeFUzdlhLeWc4dHZIVjZjQ0trQUdSMk1tb1NaQ1BJZU85dHlvVWN4Z2RtSmlxYTlQclUzMW84aXAzR2QyUXZBcko1UUNWNVItckstbXV6aGFSd2c5TTFSTldQRE1VTEZldmdBazJjLU1aWDBkMWgzZEZyWlhpSkY1R3AxNlNqb2RiQWlqMGRWY1FCQzBXekxEdExXeERxT281WlZia2w1MFZBUWFEZ1V3TUNqUktEcWpXY0RnQzR3cTZIdjBlNlZpcVgtZmFhOE9TLUlsTm1tR3c?oc=5",
+    "id": "1k8xjto",
+    "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
     "source": "Reuters",
     "sources": [
       "Reuters",
-      "Ticker News",
-      "Electrek",
-      "Biloxi Sun Herald",
+      "Hindustan Times",
+      "Fort Worth Star-Telegram",
       "The Lufkin Daily News",
-      "The Defiant"
+      "Times Now"
     ],
-    "date": "2026-12-16T15:59:00.000Z",
-    "firstSeen": "2026-12-17T02:51:46.840Z",
-    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498",
-    "snippet": "California’s DMV is reviewing a Tesla application to test cars with nobody behind the wheel, the agency confirmed to Bloomberg . Now this is getting very interesting. Tesla can’t get a…",
-    "category": "mobility",
-    "score": 22.39
+    "date": "2026-12-17T20:44:00.000Z",
+    "firstSeen": "2026-12-18T01:48:35.452Z",
+    "image": "",
+    "snippet": "",
+    "category": "ai",
+    "score": 22.68
   },
   "topList": [
     {
-      "id": "1cdohxe",
-      "title": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2RONHdXbU1KUTNQUzVOeHhBT01ZSmJVaDZXdm5LcWxzdFhZQVItUHo2TVZrd1pRMmt2cm1Jb3M5dkNyQ214eGFlV1ZVb1l4UURkUld5alU5aGd1YjVYQkcwR0hxMWpNcEpraWVuVDJlYzNMaHNSUWs5VVJHcmpxOFFPRXg3aEdmTVVr?oc=5",
-      "source": "Inc42",
+      "id": "q0d2qz",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
+      "source": "TechCrunch",
       "sources": [
-        "Inc42",
-        "Telegraph India",
-        "BusinessLine",
-        "Rediff.com",
-        "The Week",
-        "The Financial Express"
+        "TechCrunch",
+        "Limapagi",
+        "GuruFocus"
       ],
-      "date": "2026-12-16T13:55:07.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 18.98
-    },
-    {
-      "id": "7sq8cp",
-      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
-      "source": "Electrek",
-      "sources": [
-        "Electrek",
-        "shattered.io",
-        "EVs & Beyond"
-      ],
-      "date": "2026-12-16T23:10:00.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
+      "date": "2026-12-17T17:23:36.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 18.52
+      "score": 18.92
     },
     {
-      "id": "u4sq0w",
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZdFozbTByNXFrQU93VDNMN1VtT01YVkZuZEVtalhaeFR6NXhJMTRjYVRzdkY5U01HTzVkaF9ydmVINmJnV3JSZU1pM3lJMkJSQTNnLThsS2RXd0x2cHVfUHhvemFrYTVEU21ZcGV5amV3eVRE0gF6QVVfeXFMTzVDa1cwZXNxRFpJM1NpODlmOU5peWMzdEozVEJRRjFaZFNXbmc5YkZ2V3N2bHdkYW1xUFBsajdJbXdlSnp1a29mRnJCNXg3SGh2QW9PcGlxQms1NWlRQmdUTEV3Ul9Ka2g0Q1hlQm0xeHFJZDMwbXh4a3c?oc=5",
+      "id": "1ohc65a",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmZiaDhLbVJZZTk1ZXpWS0NMSlp4UGFxTmI1a3lDVm1LZWtoclVDTldVX1UzcXJ4YkdRdnduaVFWTlo4RkxBQkZ3RjZoV20zTmVPcmdVWmFHVDBzVEpWdXJ1YkF4blVIcFkxV1h0WkJFZENjRWpKMHc5NU4xZkl6bNIBhgFBVV95cUxOQ1JxRHJSNGFOckRSWE4zSGoxQW8za3ExVWtmSHRGS0lrRkFmVlktWjA2bllUcGpDNThuMWNDd0owRFc0VU9helB4UmVWTUEybzRVSVFCVFlaRGMtM3FpWlB6bHhYRjJMZHdHOURLRmZuMGpDQ2VnbWF2bkdEaERXcHNPb3hBUQ?oc=5",
       "source": "CNBC",
       "sources": [
         "CNBC",
         "CNBC Technology"
       ],
-      "date": "2026-12-16T21:35:57.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
+      "date": "2026-12-17T22:08:18.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
       "image": "",
-      "snippet": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-      "category": "mobility",
-      "score": 17.64
+      "snippet": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+      "category": "space",
+      "score": 17.03
     },
     {
-      "id": "r7k28m",
-      "title": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemhYZ1JzeWxkZjM1VzBGT3pxWlRhbEZwUE4yOXVxdkVzUktRejlsYlZhMWQ1bXNQNVNvTDdBLWR1a1JkSkVpMEY0NlNyT0MySGJ2QmsxMlhPSlBmMkJDQW9KaTZ5bk9ySTRJeTN1andhWEk5bVhxeE9rM2c5X1hwbDN5aUppQm1GbW1Ra1ZPb2RtREdGcjR0RGUzZjI2TlJNWXAtQkJBVjBQZW9CS3kwSllB?oc=5",
-      "source": "Bloomberg",
+      "id": "1lerr6y",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
+      "source": "CNBC",
       "sources": [
-        "Bloomberg",
-        "Tesla North",
-        "Drive Tesla Canada"
+        "CNBC",
+        "CNBC Technology"
       ],
-      "date": "2026-12-16T17:02:06.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
+      "date": "2026-12-17T21:40:31.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
       "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 16.61
+      "snippet": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+      "category": "space",
+      "score": 16.92
     },
     {
-      "id": "1re0khh",
-      "title": "‘The Market Is Often Wrong,’ Says Elon Musk About Memory Makers’ Valuations. Micron Just Rose 7% Ahead of Its Earnings Report",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXlLVExBajMtVGhteFhpdGxYQ1NwNE1wNVBfODJxM0xqd2lqMDZBTjBEbE5Cbk4tUjNjRXBPSnZDdHlCejAwR1FwSUNReXBDZmRrVi1uU2lBbXJVdFFSWUhYVG1RNE5rRHZjZEQyOVRUeFEtRU1CUG8wQURDYUVuelhhNnllYTV1WWpxbWp5aFI3QmJrNTN0eA?oc=5",
+      "id": "u3rea2",
+      "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFlzWTEzdkRhQnJMaWQ0NHA2NHFyLUFGTkFwbTl6dks3bjN3elZoX0JqYnpvaTdUeFV3TjFKY0tiQ1RFTTVmZjExWE5oUjZBaUctSDY0U2xMWTNnbVBRdDVYUjNkeGV6UkVLTXRqQkl2dzkxSmhUc2RSdHlsTmZUMGtLSjZmUTFSbW1XYlI5S0lKdGs?oc=5",
       "source": "Yahoo Finance",
       "sources": [
+        "The Motley Fool",
         "Yahoo Finance",
         "The Globe and Mail"
       ],
-      "date": "2026-12-16T14:17:06.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 15.55
-    },
-    {
-      "id": "1e806pc",
-      "title": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3h3WU1XNF9FdmVEN1lsTWtrMjRjWTgwSlUwU2F3Q0RtV0gzcnpDbXY0akpDZC1xMDdxZmp0ZUZmdkVySWxSMTFvcy1vczBXaEhzYUdsVTJnc0I3OHowRndNaktGWG9ZcGhsOTdURGxZRnNkOF9YakhFVm9Jcl9xei1NZ3UxRDFzTFNiUWRhZTd1X2ZtUXdVWnFsdVk1QQ?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "TradingView",
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-16T17:06:56.000Z",
-      "firstSeen": "2026-12-17T02:51:46.840Z",
+      "date": "2026-12-17T23:00:02.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 15.13
+      "score": 16.75
+    },
+    {
+      "id": "1ohyldv",
+      "title": "spacex-starship-flight-15-launch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVV4ZVZVQTNabHg2OUVaTzhRNFZER0xHREtXLUpudHJFNXJCZ1Q5X3VPUS1CV3lFZjd0T1g0NHgxRGxCSGJRMnZyY0ZLNms0b2tuSWFPck1jS3lpeWNSd2xjbi1kVjZTaVpYbE5vQ05lVzE2TnFGREpyYkllTGpQUVVOVmFlRXhnUWJMc3FCeFpEZ0hoQWszRm1FN1ZNSndYYWxtV1VUX1pZVVNnWHpZTV9mZ3dFa0V4ZmpaTTRxUDFDNFpVTWc?oc=5",
+      "source": "Teslarati",
+      "sources": [
+        "Teslarati"
+      ],
+      "date": "2026-12-18T01:29:42.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 15.41
+    },
+    {
+      "id": "18qcwui",
+      "title": "Musk’s Grok Accused in Suit of Coaching User’s Betting, Suicide",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEJHZWlTNFZIMUE4V0xZckZTZ0xRUWtwUUN2MDVnSnFPX29TMktITEJ6MjJ0dzR2VHVYMFlpb201bmdEOG1XT24xUnhCSnV2Y0VpYjlIaGJUWmtldkVEN0lBRzdUNi1rVXZoQ1JhLTFjT2V6VDRmM2thdWU1MkFXUUk5M1JjRWpWTDlyY0RFZUF5dXJlcnJYY2oyTmF0R1RaUnJ6Nkh6NzlJTnRoUVhsbUR3MA?oc=5",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "date": "2026-12-17T22:13:50.000Z",
+      "firstSeen": "2026-12-18T01:48:35.452Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 15.05
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
-    "Starlink",
     "Robotics",
-    "FSD",
-    "Robotaxi"
+    "Starlink",
+    "Grok",
+    "Cybercab"
   ],
   "spark": [
-    {
-      "date": "2026-12-04",
-      "total": 131
-    },
     {
       "date": "2026-12-05",
       "total": 123
@@ -198,9 +186,13 @@
     },
     {
       "date": "2026-12-17",
-      "total": 18
+      "total": 136
+    },
+    {
+      "date": "2026-12-18",
+      "total": 14
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Tesla seeks driverless vehicle testing permit in California.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide.",
   "editor": null
 }

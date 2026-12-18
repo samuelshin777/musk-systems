@@ -1,64 +1,60 @@
 {
-  "updated": "2026-12-17T02:51:46.840Z",
+  "updated": "2026-12-18T01:48:35.452Z",
   "hashtags": [
     {
       "tag": "#Tesla",
-      "score": 58
-    },
-    {
-      "tag": "#ElonMusk",
-      "score": 41
+      "score": 60
     },
     {
       "tag": "#SpaceX",
-      "score": 37
+      "score": 49
     },
     {
-      "tag": "#Starlink",
-      "score": 27
-    },
-    {
-      "tag": "#Robotics",
-      "score": 20
-    },
-    {
-      "tag": "#SatelliteInternet",
-      "score": 17
+      "tag": "#ElonMusk",
+      "score": 39
     },
     {
       "tag": "#Grok",
-      "score": 15
+      "score": 29
     },
     {
-      "tag": "#FSD",
-      "score": 15
+      "tag": "#Robotics",
+      "score": 26
     },
     {
-      "tag": "#Cybercab",
-      "score": 13
+      "tag": "#Starlink",
+      "score": 19
     },
     {
       "tag": "#xAI",
-      "score": 10
+      "score": 18
+    },
+    {
+      "tag": "#Starship",
+      "score": 16
+    },
+    {
+      "tag": "#Cybercab",
+      "score": 15
+    },
+    {
+      "tag": "#Robotaxi",
+      "score": 14
     },
     {
       "tag": "#Neuralink",
       "score": 9
     },
     {
-      "tag": "#SpaceExploration",
+      "tag": "#SatelliteInternet",
       "score": 9
     },
     {
-      "tag": "#Starship",
-      "score": 8
+      "tag": "#FSD",
+      "score": 5
     },
     {
-      "tag": "#Robotaxi",
-      "score": 8
-    },
-    {
-      "tag": "#Falcon9",
+      "tag": "#SpaceExploration",
       "score": 5
     },
     {
@@ -66,7 +62,7 @@
       "score": 4
     },
     {
-      "tag": "#PayPal",
+      "tag": "#SPCX",
       "score": 4
     },
     {
@@ -74,11 +70,35 @@
       "score": 4
     },
     {
+      "tag": "#HumanoidRobot",
+      "score": 4
+    },
+    {
+      "tag": "#OrbitalDataCenters",
+      "score": 4
+    },
+    {
       "tag": "#SpaceXDragon",
       "score": 3
     },
     {
+      "tag": "#SuperHeavy",
+      "score": 3
+    },
+    {
       "tag": "#SpaceXIPO",
+      "score": 3
+    },
+    {
+      "tag": "#TSLA",
+      "score": 3
+    },
+    {
+      "tag": "#Megapack",
+      "score": 3
+    },
+    {
+      "tag": "#FutureTech",
       "score": 3
     },
     {
@@ -98,19 +118,19 @@
       "score": 3
     },
     {
-      "tag": "#SPCX",
+      "tag": "#PayPal",
+      "score": 2
+    },
+    {
+      "tag": "#Earnings",
+      "score": 2
+    },
+    {
+      "tag": "#Cybertruck",
       "score": 2
     },
     {
       "tag": "#ReusableRockets",
-      "score": 2
-    },
-    {
-      "tag": "#HumanoidRobot",
-      "score": 2
-    },
-    {
-      "tag": "#AutonomousDriving",
       "score": 2
     },
     {
@@ -122,11 +142,11 @@
       "score": 1
     },
     {
-      "tag": "#FalconHeavy",
+      "tag": "#Falcon9",
       "score": 1
     },
     {
-      "tag": "#SuperHeavy",
+      "tag": "#FalconHeavy",
       "score": 1
     },
     {
@@ -140,53 +160,33 @@
     {
       "tag": "#Zip2",
       "score": 1
-    },
-    {
-      "tag": "#TSLA",
-      "score": 1
-    },
-    {
-      "tag": "#Megapack",
-      "score": 1
-    },
-    {
-      "tag": "#ArtificialIntelligence",
-      "score": 1
-    },
-    {
-      "tag": "#ElectricVehicles",
-      "score": 1
-    },
-    {
-      "tag": "#Multiplanetary",
-      "score": 1
     }
   ],
   "keywords": [
     "Tesla",
-    "Elon Musk",
     "SpaceX",
-    "Starlink",
-    "Robotics",
-    "Satellite Internet",
+    "Elon Musk",
     "Grok",
-    "Full Self-Driving",
-    "Cybercab",
+    "Robotics",
+    "Starlink",
     "xAI",
-    "Neuralink",
-    "Space Exploration",
     "Starship",
+    "Cybercab",
     "Robotaxi",
-    "Falcon 9",
+    "Neuralink",
+    "Satellite Internet",
+    "Full Self-Driving",
+    "Space Exploration",
     "Optimus",
-    "PayPal",
+    "SPCX",
     "Nasdaq",
+    "Humanoid Robot",
+    "Orbital Data Centers",
     "Dragon",
+    "Super Heavy",
     "IPO",
-    "Tower Catch",
-    "Musk Systems",
-    "Future Technology",
-    "Systems Thinking",
-    "SPCX"
+    "TSLA",
+    "Megapack",
+    "Future Tech"
   ]
 }

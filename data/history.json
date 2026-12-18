@@ -517,11 +517,21 @@
       "robotics": 2
     },
     "2026-12-17": {
-      "total": 18,
-      "ai": 7,
+      "total": 136,
+      "space": 27,
+      "ai": 25,
+      "mobility": 47,
+      "connectivity": 23,
+      "business": 9,
+      "robotics": 5
+    },
+    "2026-12-18": {
+      "total": 14,
+      "ai": 3,
       "space": 4,
       "connectivity": 2,
-      "mobility": 4,
+      "robotics": 1,
+      "mobility": 3,
       "business": 1
     }
   }
