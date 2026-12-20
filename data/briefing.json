@@ -1,127 +1,129 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "space": 51,
-    "connectivity": 24,
+    "space": 53,
     "mobility": 39,
-    "business": 17,
-    "robotics": 2,
-    "ai": 16,
-    "neuro": 1
+    "neuro": 4,
+    "connectivity": 28,
+    "ai": 17,
+    "business": 9
   },
   "topStory": {
-    "id": "1gc0pmh",
-    "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+    "id": "u6l6sp",
+    "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
     "source": "Space.com",
     "sources": [
       "Space",
+      "Starlust.org",
       "Space.com"
     ],
-    "date": "2026-12-18T20:51:42.000Z",
-    "firstSeen": "2026-12-19T01:42:47.245Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1920-80.png",
-    "snippet": "SpaceX will launch its last Starship megarocket test flight of the year this weekend, and it could be the boldest yet as the company will again attempt to make history by landing both…",
+    "date": "2026-12-19T17:45:09.000Z",
+    "firstSeen": "2026-12-20T01:28:19.827Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
+    "snippet": "Starship has risen to its full, towering height ahead of its planned test flight tomorrow (Dec. 20). As these photos by Space.com's Josh Dinner show, SpaceX stacked the megarocket at Pad 2…",
     "category": "space",
-    "score": 17.74
+    "score": 19.07
   },
   "topList": [
     {
-      "id": "kaufl3",
-      "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWFfMDNUWnpUQkJKTmFhdXlvWkMzOF9LME43Q2kxMkZPbFdhOU9UTmdOdnEtTnJlTEZkYXJ5QWhFSm1qQWVIQW1pT3pjYWtmMTA2R3BOUldqUlk5NHJkSG54R1VjZHZVa0J3eE9zcjhkUmZxd3lueVN4WlE0VGZOMnVMWktIUWRkaDR3VlUzTEpnWGF2aE5BRzRwSTdEOG5jYkE?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "24/7 Wall St.",
-        "Yahoo Finance",
-        "The Globe and Mail"
-      ],
-      "date": "2026-12-18T15:38:00.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 17.06
-    },
-    {
-      "id": "12aluzi",
-      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+      "id": "m3xn5u",
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
       "source": "Space.com",
       "sources": [
         "Space",
+        "1News.az",
         "Space.com"
       ],
-      "date": "2026-12-18T15:00:00.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png",
-      "snippet": "SpaceX's Super Heavy Booster 24 arrived at NASA's Kennedy Space Center on Dec. 13, 2026 ahead of the first Starship launch in Florida. (Image credit: SpaceX) It's a bird! It's a plane! It's…",
+      "date": "2026-12-19T15:07:51.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+      "snippet": "SpaceX has once again given a competitor a lift to orbit. A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec. 19) at 6:18 a.m. EST (1118 GMT), carrying…",
       "category": "space",
-      "score": 16.43
+      "score": 18.5
     },
     {
-      "id": "1md5meh",
-      "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1k0aUxVazU1bm9LbnI4SFFRczlQN2o3WUozSVl1TFlHVThRdDdWeFV4dzNhMVFBeDFyU0VzRzdobFBSNzBnV2NLNW8wLUx3U3ZOc3F5UEEzUWdGeDVBRlZ0VHQ3d2JQMU00ZG5WQUZCYWpTUUV2NkRZTER4c0huZGpaZkJfR3IxYncyRXdQUkd3MHVmcEtF?oc=5",
+      "id": "mmusfq",
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "source": "Space.com",
+      "sources": [
+        "Space",
+        "Yahoo Tech",
+        "Space.com"
+      ],
+      "date": "2026-12-19T13:00:00.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
+      "snippet": "SpaceX plans to put on a show this weekend. The company aims to launch its Starship megarocket for the 16th time on Sunday afternoon (Dec. 20), sending the vehicle aloft from its Starbase…",
+      "category": "space",
+      "score": 18.07
+    },
+    {
+      "id": "1jwel96",
+      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOel9oYjM3OS1pWW9CX1NjVWNRbWN3LWVETU5GeTF4QXlKdEtpSmVOemo2eUk4WmROeFdScjllZEs5Y29SOW1QcVJHd1NXT2NNWmtjM1lvY0F2RHhKb21WSUdIak9VdDBucE5sNHdWMzVmNnpPenRORERFTzhaWkNmSzhLdjNlaTRzLVpTdDZ3Z1VHeWdIU2RrN1VBTQ?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "Yahoo Finance",
-        "Benzinga"
-      ],
-      "date": "2026-12-18T14:40:09.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 15.86
-    },
-    {
-      "id": "1bz6hrt",
-      "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzB3MWxNLU4xRWZDS0VrTS1xaHB0VERud05XOXRGeTFDS0dpaGh6cWJicWFLMnZYeEJ5bTI0N1NmWjNfOS12UllKb2thMk5oOWhYWWx5S3VuSkpqQ3JZOXM5X01UZEFuR3lqZFBMMGVXY2JUY3p5aGJMR2ZVMzR5TU1XMERubTJYSWFFanVxX0RaVnhhd2dKdl9ZdWtmY285eDVHenJka0ozTVlUM1E?oc=5",
-      "source": "Ars Technica",
-      "sources": [
-        "Ars Technica"
-      ],
-      "date": "2026-12-18T21:06:44.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.8
-    },
-    {
-      "id": "wwpzbi",
-      "title": "Elon Musk says the Treasury is likely fast-tracking SpaceX shares into kids' Trump Accounts — 6 months ahead of schedule",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmhrRjZwMDZweExCRjBoYWZqNEdMN2pZa0VsdkRxaWswbHBTbldZN0JmLURGMmlhS0Nvb0hrS0FOZHM0bTVoc0NJZTVyQ1owN2JhOWFBMHRTWVdjNnlxd0Vfb0JEc0ZuVXNNWkNub2VEWE9ELTJCWEJFUVl4RTc1VTdPNDdtUHpHb0RUaTVTWXE5eTR0blFTWTZPNA?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance",
-        "MoneyWise.com"
-      ],
-      "date": "2026-12-18T22:05:04.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.54
-    },
-    {
-      "id": "eryjbb",
-      "title": "Rocket Lab Soars 6% as Space Stocks Rally Into SpaceX’s Weekend Starship Launch",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUU9QX2FHSjFZZkFTVmMzd3hIaE5feF9JQXZNUGpkT240NWtZZjMtSXV4QXIxZE01X2NsSVltSDZaQ1BrTW5uVnh3bTBrbmlBM1A3ampkX0lQYVpJOUV5LVFVUFlzREZTbEFJMzA5emtCWWdfTjBvUlFPZ0ZZY0Ixd1E5MUNHeDg0dldxOUFzRUFzZ2M?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
+        "The Motley Fool",
         "Yahoo Finance"
       ],
-      "date": "2026-12-18T22:03:06.000Z",
-      "firstSeen": "2026-12-19T01:42:47.245Z",
+      "date": "2026-12-19T21:15:02.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 14.53
+      "score": 15.39
+    },
+    {
+      "id": "1hrw2pz",
+      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+      "source": "Space.com",
+      "sources": [
+        "Space.com"
+      ],
+      "date": "2026-12-19T15:41:30.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
+      "snippet": "SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec. 20, at 4 p.m. EST (2100 GMT) from Starbase, Texas. Starship Flight 16 will attempt landings of…",
+      "category": "space",
+      "score": 14.62
+    },
+    {
+      "id": "x71x4j",
+      "title": "Musk says Grok usage must break even or users must allow data training",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fMzF2SWU4U2xmMkl6TzZzNklVQXVhTU53ZlkyZ3lCai1aVVBETE9OalVFbXc5Y3dJQmp4cE96ZmVOUVZHY2hfSWREZWZkY3o2MmlnSF9zX09fMHh5N1dKSExmZ1UtYlh6SXY4VjBWRXZlNkpjd3Vz?oc=5",
+      "source": "Crypto Briefing",
+      "sources": [
+        "Crypto Briefing",
+        "Breakingthenews.net"
+      ],
+      "date": "2026-12-19T23:32:02.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 14.48
+    },
+    {
+      "id": "xeccw2",
+      "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "24/7 Wall St.",
+        "Yahoo Finance"
+      ],
+      "date": "2026-12-19T16:47:00.000Z",
+      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.36
     }
   ],
   "trending": [
@@ -130,13 +132,9 @@
     "Starship",
     "Starlink",
     "Grok",
-    "Cybercab"
+    "SatelliteInternet"
   ],
   "spark": [
-    {
-      "date": "2026-12-06",
-      "total": 128
-    },
     {
       "date": "2026-12-07",
       "total": 89
@@ -187,9 +185,13 @@
     },
     {
       "date": "2026-12-19",
-      "total": 12
+      "total": 142
+    },
+    {
+      "date": "2026-12-20",
+      "total": 8
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline).",
+  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos).",
   "editor": null
 }
