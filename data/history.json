@@ -537,11 +537,20 @@
       "business": 9
     },
     "2026-12-20": {
-      "total": 8,
-      "space": 4,
-      "mobility": 2,
-      "neuro": 1,
-      "connectivity": 1
+      "total": 140,
+      "space": 49,
+      "ai": 22,
+      "mobility": 32,
+      "business": 21,
+      "connectivity": 16
+    },
+    "2026-12-21": {
+      "total": 10,
+      "connectivity": 2,
+      "space": 3,
+      "business": 3,
+      "ai": 1,
+      "mobility": 1
     }
   }
 }

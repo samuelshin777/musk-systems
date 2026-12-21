@@ -1,144 +1,175 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "space": 53,
-    "mobility": 39,
-    "neuro": 4,
-    "connectivity": 28,
-    "ai": 17,
-    "business": 9
+    "connectivity": 18,
+    "space": 52,
+    "business": 24,
+    "ai": 23,
+    "mobility": 33
   },
   "topStory": {
-    "id": "u6l6sp",
-    "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-    "source": "Space.com",
+    "id": "q1itt4",
+    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+    "source": "AP News",
     "sources": [
-      "Space",
-      "Starlust.org",
-      "Space.com"
+      "WKMG",
+      "South China Morning Post",
+      "KWCH",
+      "Los Angeles Times",
+      "AP News",
+      "The Killeen Daily Herald",
+      "Audacy",
+      "Indiana Gazette Online",
+      "Idaho State Journal",
+      "WV News",
+      "Goshen News",
+      "couriernews.com",
+      "The Tribune-Democrat",
+      "Toronto Star",
+      "RiverBender.com",
+      "KSAT",
+      "The Hindu",
+      "PIX11",
+      "Jonesboro Sun",
+      "The Spec",
+      "Digg",
+      "KarloBag.eu",
+      "Howl.link"
     ],
-    "date": "2026-12-19T17:45:09.000Z",
-    "firstSeen": "2026-12-20T01:28:19.827Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-    "snippet": "Starship has risen to its full, towering height ahead of its planned test flight tomorrow (Dec. 20). As these photos by Space.com's Josh Dinner show, SpaceX stacked the megarocket at Pad 2…",
+    "date": "2026-12-20T21:17:31.000Z",
+    "firstSeen": "2026-12-21T01:34:54.335Z",
+    "image": "",
+    "snippet": "",
     "category": "space",
-    "score": 19.07
+    "score": 25.88
   },
   "topList": [
     {
-      "id": "m3xn5u",
-      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-      "source": "Space.com",
+      "id": "1rginb",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "source": "Reuters",
       "sources": [
-        "Space",
-        "1News.az",
-        "Space.com"
-      ],
-      "date": "2026-12-19T15:07:51.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-      "snippet": "SpaceX has once again given a competitor a lift to orbit. A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec. 19) at 6:18 a.m. EST (1118 GMT), carrying…",
-      "category": "space",
-      "score": 18.5
-    },
-    {
-      "id": "mmusfq",
-      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-      "source": "Space.com",
-      "sources": [
-        "Space",
+        "Reuters",
+        "WHBL News",
+        "Investing.com",
         "Yahoo Tech",
-        "Space.com"
+        "Forth.News",
+        "TradingView",
+        "UA.NEWS",
+        "CNA",
+        "Business Recorder"
       ],
-      "date": "2026-12-19T13:00:00.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
-      "snippet": "SpaceX plans to put on a show this weekend. The company aims to launch its Starship megarocket for the 16th time on Sunday afternoon (Dec. 20), sending the vehicle aloft from its Starbase…",
+      "date": "2026-12-20T21:06:45.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "image": "",
+      "snippet": "",
       "category": "space",
-      "score": 18.07
+      "score": 25.83
     },
     {
-      "id": "1jwel96",
-      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOel9oYjM3OS1pWW9CX1NjVWNRbWN3LWVETU5GeTF4QXlKdEtpSmVOemo2eUk4WmROeFdScjllZEs5Y29SOW1QcVJHd1NXT2NNWmtjM1lvY0F2RHhKb21WSUdIak9VdDBucE5sNHdWMzVmNnpPenRORERFTzhaWkNmSzhLdjNlaTRzLVpTdDZ3Z1VHeWdIU2RrN1VBTQ?oc=5",
+      "id": "n3vt3e",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTmdNeDIzYUhSRjVveHpkMEtrQXJzM2lKdXljek1pbHVSaW5OM0RjcVNiN1RNajBqM1I5UGd0MFFFOXQ5QzBMbGh4ZmtYZi1VOFI4clRKNTVjT3pSN051OG1wQ1FUVmJmQTB0c0dCNjFORWYtMlJkYTlJa1pReTTSAYQBQVVfeXFMUGRKVDNFUHI0cGtrSzd0b0FKWlRza2hxQ3dWRmhybFVpM3g0U0ctRTVkdWR1WnE0VUdIbGdublIyMEN6djhRYUxXdU5BWWh3U0RqOVJ6N2VBNFhRcU5PSExLSW5IUlRDNno4ZllmSFpZdmhIdzVvS0thRHNfSExwQjlUVUFp?oc=5",
+      "source": "CNBC",
+      "sources": [
+        "upi",
+        "CNBC",
+        "Briefs Finance",
+        "cwibc.co.id",
+        "Peradaban.id",
+        "www.suaralandak.co.id",
+        "CNBC Technology"
+      ],
+      "date": "2026-12-20T20:24:42.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "image": "",
+      "snippet": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "category": "space",
+      "score": 23.66
+    },
+    {
+      "id": "5cbs3m",
+      "title": "SpaceX Scrubs Starship’s Latest Launch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5",
+      "source": "Barron's",
+      "sources": [
+        "Barron's",
+        "ValleyCentral.com",
+        "Idaho State Journal",
+        "www.yoursun.com",
+        "WV News",
+        "dailyrecordnews.com"
+      ],
+      "date": "2026-12-20T17:02:01.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 23.39
+    },
+    {
+      "id": "1payak5",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "source": "Space.com",
+      "sources": [
+        "Space",
+        "Space.com"
+      ],
+      "date": "2026-12-20T21:29:41.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
+      "snippet": "We'll have to wait at least another day to watch SpaceX's Starship fly again. SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built,…",
+      "category": "space",
+      "score": 17.93
+    },
+    {
+      "id": "zubzof",
+      "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdFQwNlduNFl1R1BmMGt1Q3hYSXM0dVFfTFl4cnEteXd0ZTdtZUdLWm85RnVsRnlyMEs3dzdMMld5bE1sNFVoazhKN2h3TzBYcTNuZXdnVlBPYTFpNnA5Mk90aTJsNUlYY1dTUlh5NXdfLTVzTTAyOXdmR3NjOGNORzM2Nlo4akxmZTNGUmRzWHV1YVY3ODhyTEtVaWlsbV9aM1ltNlVaTEVoeDJ1ZjZOckRqUzh6NGdpUTNCckdoYXFUSUQ5WVNRNEVBQTQyR0NI?oc=5",
+      "source": "Investing.com",
+      "sources": [
+        "Investing.com",
+        "Space Coast Daily",
+        "astig.ph"
+      ],
+      "date": "2026-12-20T22:14:47.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 17.12
+    },
+    {
+      "id": "1adm633",
+      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmJNeTVPM0NQUGhCa1ZIRmVDb25WbFNGV0tBUXZGa2RnZmE2UDRzd0tVNHh4NzNsT3FJLTFvR0FtZ18zNXZ1djJnSjZlMk5nOXc4NDhmWVU5ZG9lQndFSGVOYjNIWVFMMHZNNTdSSTg3NDY4TDl4Wk9OdFFtNk53UG01RHRGMHRhSEJNRE5B?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "The Motley Fool",
         "Yahoo Finance"
       ],
-      "date": "2026-12-19T21:15:02.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
+      "date": "2026-12-20T14:18:02.000Z",
+      "firstSeen": "2026-12-21T01:34:54.335Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.39
-    },
-    {
-      "id": "1hrw2pz",
-      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
-      "source": "Space.com",
-      "sources": [
-        "Space.com"
-      ],
-      "date": "2026-12-19T15:41:30.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
-      "snippet": "SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec. 20, at 4 p.m. EST (2100 GMT) from Starbase, Texas. Starship Flight 16 will attempt landings of…",
-      "category": "space",
-      "score": 14.62
-    },
-    {
-      "id": "x71x4j",
-      "title": "Musk says Grok usage must break even or users must allow data training",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fMzF2SWU4U2xmMkl6TzZzNklVQXVhTU53ZlkyZ3lCai1aVVBETE9OalVFbXc5Y3dJQmp4cE96ZmVOUVZHY2hfSWREZWZkY3o2MmlnSF9zX09fMHh5N1dKSExmZ1UtYlh6SXY4VjBWRXZlNkpjd3Vz?oc=5",
-      "source": "Crypto Briefing",
-      "sources": [
-        "Crypto Briefing",
-        "Breakingthenews.net"
-      ],
-      "date": "2026-12-19T23:32:02.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
-      "image": "",
-      "snippet": "",
-      "category": "ai",
-      "score": 14.48
-    },
-    {
-      "id": "xeccw2",
-      "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "24/7 Wall St.",
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-19T16:47:00.000Z",
-      "firstSeen": "2026-12-20T01:28:19.827Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 14.36
+      "score": 15.81
     }
   ],
   "trending": [
     "SpaceX",
-    "Tesla",
     "Starship",
+    "Tesla",
     "Starlink",
     "Grok",
-    "SatelliteInternet"
+    "Cybercab"
   ],
   "spark": [
-    {
-      "date": "2026-12-07",
-      "total": 89
-    },
     {
       "date": "2026-12-08",
       "total": 110
@@ -189,9 +220,13 @@
     },
     {
       "date": "2026-12-20",
-      "total": 8
+      "total": 140
+    },
+    {
+      "date": "2026-12-21",
+      "total": 10
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos).",
+  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: Fuel leak halts launch countdown for SpaceX’s super-sized Starship.",
   "editor": null
 }
