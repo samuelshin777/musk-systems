@@ -1,105 +1,105 @@
 {
-  "updated": "2026-12-21T01:34:54.335Z",
+  "updated": "2026-12-22T03:33:09.301Z",
   "answers": [
     {
       "q": "What is the latest Elon Musk news today?",
-      "a": "As of 21 Dec 2026: 150 stories (last 24h). Most active frontier: Space. Top story: Fuel leak halts launch countdown for SpaceX’s super-sized Starship.",
+      "a": "As of 22 Dec 2026: 150 stories (last 24h). Most active frontier: Space. Top story: SpaceX launches Starship in bid for first full rocket recovery.",
       "links": [
         {
-          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
-          "source": "AP News",
-          "date": "2026-12-20T21:17:31.000Z"
-        },
-        {
-          "title": "SpaceX postpones Starship test flight over launchpad glitch",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-          "source": "Reuters",
-          "date": "2026-12-20T21:06:45.000Z"
-        },
-        {
-          "title": "SpaceX aborts Starship test flight due to fuel leak",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTmdNeDIzYUhSRjVveHpkMEtrQXJzM2lKdXljek1pbHVSaW5OM0RjcVNiN1RNajBqM1I5UGd0MFFFOXQ5QzBMbGh4ZmtYZi1VOFI4clRKNTVjT3pSN051OG1wQ1FUVmJmQTB0c0dCNjFORWYtMlJkYTlJa1pReTTSAYQBQVVfeXFMUGRKVDNFUHI0cGtrSzd0b0FKWlRza2hxQ3dWRmhybFVpM3g0U0ctRTVkdWR1WnE0VUdIbGdublIyMEN6djhRYUxXdU5BWWh3U0RqOVJ6N2VBNFhRcU5PSExLSW5IUlRDNno4ZllmSFpZdmhIdzVvS0thRHNfSExwQjlUVUFp?oc=5",
+          "title": "SpaceX launches Starship in bid for first full rocket recovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0JINUxhdzhXYU5nNnFlY3JMcXFoZmRQeEdxMUR3bUY3R3VoS29ONmJ5d01yeUdpTHdsZlE2RHhCaXZDVUFSNUJwbnh0SlA2QXJpNl9YNHNIQThNU1ViUFVpQno3R21jbk9wZG1mQk9pVkNIVW4yWDZYUmt1TW13S2l0djduQWNsSDhTNTViTzI0cWpXVGRYa1RMd2lDcHF10gGmAUFVX3lxTE03ZlFtTTl6LUFtUElSa2tqN3VTc2dZa1Fva0FRNERKVnFZNlZQNGs0b1hqOV9pZFRUTzhIQnZxeXZjX3pjQ1FkamVaY1pmZjk4a3kxSFpZd2NyWTQ0Q3hLam1lckJmT3ZtQ0NDVERYWlpvczlCdVNMcXV3aGdrdXFtRFZMQlB0TkV4QWx4RVVxOWNoandkc0JuYUx1TWJBOTRCYVZGcFE?oc=5",
           "source": "CNBC",
-          "date": "2026-12-20T20:24:42.000Z"
+          "date": "2026-12-21T21:20:00.000Z"
+        },
+        {
+          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5",
+          "source": "The New York Times",
+          "date": "2026-12-21T21:06:30.000Z"
+        },
+        {
+          "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+          "source": "AP News",
+          "date": "2026-12-21T21:15:28.000Z"
         }
       ]
     },
     {
       "q": "What is SpaceX working on right now?",
-      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: Starlink Near-Gigabit Speeds Start in 2027, Not 1,000 Mbps (shattered.io, 21 Dec 2026); EU Extends Russia Sanctions Through 2029, Targets Moscow’s Starlink Rival (International Business Times, 21 Dec 2026).",
+      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: World’s heaviest rocket Starship launches on key test flight, eyes full recovery (The Indian Express, 22 Dec 2026); SpaceX’s Starship boosters makes historic return to launch pad for first-ever catch attempt (13WMAZ, 22 Dec 2026).",
       "links": [
         {
-          "title": "Starlink Near-Gigabit Speeds Start in 2027, Not 1,000 Mbps",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkZ6Rjdwai1UUDB3TS0ybUdYZGx4X1hBa2I5LW5sM1NpN3E2UVpHaFBQcjloVFV4enVqYXRDZFFXT3FtTmpyS0ZXUGNKVUxiNXpMcWJZSUpEUXB2NlVQRUNrVS10cjhCd2tBbXNWODRtUllHWkhKMkpkQWJZNVFaUTFrMEhIT1ZkeFpUTXhn?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-21T01:31:08.000Z"
+          "title": "World’s heaviest rocket Starship launches on key test flight, eyes full recovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMndGT1pxUTlxZDVUX0d6cVVQY0V4dU5jTHNyVUN2MXZRT1RWc1BvTy1ySmVvOXRqOHRMaHZ2MnExM2lFbjdlVUpzRzRvYmlDRkpQcTJtZDRqOFRJZWdCWEVuS1p6MmNsRklKbnpvV05fWmdTRjdvaXdDZHRVZmx2RkRzNUNabWNrbUx6RWwwRXhtMVNJYXVrWWtqRnJxNVR5S3E0cGhkUXA0WXNPVHBOS3picTAyNW8?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-22T03:17:41.000Z"
         },
         {
-          "title": "EU Extends Russia Sanctions Through 2029, Targets Moscow’s Starlink Rival",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnVmMtQldZOE9UbkF0LW5weldVNDJvbGthOGlPeE5qRDJrY1daaE5NWl85Z3dUbUNtVUlsVFBIcnl4WHctemFDYjdKeHliYnFUX0NtQVZ1VlY5LWdHTk1vbW84d0hodFBuX0VWMw?oc=5",
-          "source": "International Business Times",
-          "date": "2026-12-21T01:27:14.000Z"
+          "title": "SpaceX’s Starship boosters makes historic return to launch pad for first-ever catch attempt",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbkVMNlUwaWVVZ0trd2RmejBSaHRQSWZZMTV3YXVhbDluYmphajNOaWs1QUp2NTJWdWNVV0hEZldiZ2NyVmRkRWItWkVQbkRPOU5WdGQyVjNPSkUxVE5Jekp3TmF1VmtKM1IzRU4xMlBUZ2twdzQzaHVZTHpZM2hIR1hhOTRzZ2pxekdNcFdJYWpEcjZ5OUlFQkpNbXdlY3J6SW9HM2xJQW5NWUhHbjFkMFhOLTdvRnVLRkk3SnViek1fZVNIZElPaHlQZHRZRnF3YUpZSVZfZG9LeTJEa1hMOUE4eDE2alZRRkI3bl9WRGdiNXpTQmR4bjUxcmZ2QkdtSXlJ?oc=5",
+          "source": "13WMAZ",
+          "date": "2026-12-22T03:15:00.000Z"
         },
         {
-          "title": "SpaceX aborts Starship’s first-ever ‘tower-catch’ attempt launch, Elon Musk blames ‘several issues’",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ0tmM01UUFJCanZTdE5SelE5c29hN1RkbWMyZWJReHVKQXU4Zm84eTZnaUtNbnhwbDZqUWdXckNROGo2MGJHc3U0QUVXc2FOY1VqR2s0Y0k0UFJIRGltMXZON2Z4R1Bwb2Y2Q0lKdXd6c3pzSy13N2lYYUVnSkdqbTBXTmhmNXFWTjFsZm9uREhTdlR3b2NaNmhzWUNiRU1CZFpGUGZUbmdIYWJEblVPMUlfQ3NEczNjQjl6RjU5ZDNoY3dSeU9RQ1ZINlhBbXYxZXhVU29NaGV3eDcwT1V5Q0dtOTdLUWxWVFHSAe8BQVVfeXFMT3lUNzRvOWhIajhpdjlwRkx0WEo5bmxZZjZ0RmhkRG1EN3VCaDhfXy1jM1hxbXp6dTZKWG8ydzlvNTF3S2wyNUw0X1lqdDVnYjYwblUxZGJQcGRuQlVxQ0hJdVh0bWlnbkdZYU10dXpod01IMEdJa2JtRlRsSEVhZmpLenlPc1ZlRUtKenpBRTVfUk1SM2ZHOXlSRHFBT0VpYzdJWFh0WXNZSGdMV05oSmtxLU01SlJBMVN2OWlTTkdmSHJZRER5UWR1bFh4MVFZT21MZjNzQkdyTlVSU0p5OHVtZnFzTGxqUGpibDd5MUU?oc=5",
-          "source": "Livemint",
-          "date": "2026-12-21T01:18:47.000Z"
+          "title": "Elon Musk Has Sprawling Ambitions for SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVFqdG1aZGdaT093S2JFczhuV29IZlZTNlJkU19BQU1aY05ZQXM1LVdZbVBMQTJZc25vVW5Ea1FiNmpPVldBYWVMOEY1VXlLbVI0ZHhfN0JfRTJTMTlsTGhwbFRCekpWVWFLUkRQNDBRdENKclhlVWhwTzNONVZObGJlRmttY2xWNzRtdTlfRFQwVXltU3hLYncteExKRVIyeHRvYXR3?oc=5",
+          "source": "Bloomberg.com",
+          "date": "2026-12-22T03:03:15.000Z"
         }
       ]
     },
     {
       "q": "What is Tesla working on right now?",
-      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Joe Rogan Tesla FSD: \"All the Time\" on Episode #2599 (shattered.io, 21 Dec 2026); Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For (Yahoo Finance, 20 Dec 2026).",
+      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla driver says FSD sees 'every lane line' in fog they can barely see through (The Cool Down, 22 Dec 2026); 🚨 The first Tesla Cybercab Police Car? The Maverick County Sheriff's Office in T — Tesla Telemetry (Howl.link, 22 Dec 2026).",
       "links": [
         {
-          "title": "Joe Rogan Tesla FSD: \"All the Time\" on Episode #2599",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlg1a0l1TUh2Z0JUa1ZtLV9HUUUxMzJpcS1GWHd5TWNaUmp4ZmVVVHlVNXd2cGE5LWVqb2ZIaGloMEZsRDc5N0VaY19hNXZZS3JIUi1Dam9keWVEZTVENWJCRnpaelN6M255OTh6OHpXeEE2V3YwWUxvQzBYTktFZW0zTUYzaTlpTmFwa2tqM1Vpd3Ft?oc=5",
+          "title": "Tesla driver says FSD sees 'every lane line' in fog they can barely see through",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wYzRKN3hrVGdRQnhCLXdKWFM4dGd3VzQ4bnlLX1BPMGxZLXZtRzl1LUVHcFBtaVBuQTJLaWhZSTViNDZoT28wazgtdzVkVk1mcnlUNTFiYml2TnFZb25BWHdKWmVTYXNmSS1ZaWlyODVRZmVpQ2FjYlZpMzA?oc=5",
+          "source": "The Cool Down",
+          "date": "2026-12-22T03:05:00.000Z"
+        },
+        {
+          "title": "🚨 The first Tesla Cybercab Police Car? The Maverick County Sheriff's Office in T — Tesla Telemetry",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MREFmWUZ0ZGZjX2tLRzk4WkdETWo2SWRBWGNZZFRuZHcyV1dQOXVGODA0SkowQ2tJS00w?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-22T02:54:36.000Z"
+        },
+        {
+          "title": "Tesla Robotaxi: 16.77M Miles Logged, 17M Unconfirmed",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEN1Z0h4dGZPdkY2UzYwaExPeWMxWUVWOWVMOGNULWNzc1A0WjNUV3NJOVZrczdPaDRCLTNJcV9EZUJlOE4tWE1tMFJKOGZPZkJzNlhNbHF3QnNId2IwR0dsY0otLVZlSFE1RkllWjBQYndZOHM4cUFnYjNfREZKUmNsVkQwWUQxZFdKc1pPRUs3UXZSYllNVW9R?oc=5",
           "source": "shattered.io",
-          "date": "2026-12-21T00:18:20.000Z"
-        },
-        {
-          "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2ZaN3ppc1kzOXVZWFpPM0M0Sm5sZXB0c1ZLbEllMDF2bGhSM1RLNW1aT1IyOG9jWktvYV9WRVFraUk5bTFaV0dYS3BKcEdlak5PMUNpd3c2UXk0TzR2cVBEdXNZbWktcC1xMl9fcmxtZDdXNW1wOURCQ2hDdjF2Mk5RVTc5aEF3ZXItUjFVeGhLM0hrRWZEWlVleEw2N0NN?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-20T22:52:04.000Z"
-        },
-        {
-          "title": "Tesla App Hints Your Cybercab Could Drop You Off and Park Itself",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Mb284ellEVklZcGhsUXE2eHdPWVAwZ25kUGV6N216QjZjbzIzTUljY1lPZHQ4a1JJUzZPM1dKaEI4WUlsLXgzMEdOdG0ydFVzNEpnWHVFMzlLZW4wQXVWOUd4SjJBX0t0RUQ1eVJrUVlEb3R4c3dyUDUxdHVYUQ?oc=5",
-          "source": "Tesla North",
-          "date": "2026-12-20T22:29:44.000Z"
+          "date": "2026-12-22T02:48:25.000Z"
         }
       ]
     },
     {
       "q": "What are xAI and Neuralink doing now?",
-      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: What did Elon Musk say about a US collapse? He told Tim Pool only AI and robots can fix the debt (Nacionale, 21 Dec 2026); Nvidia AI Account and Musk Join Backlash Against Anthropic's LLM-Pretraining Research Block (AI Weekly, 20 Dec 2026).",
+      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Four Months After $60 Billion Acquisition, Cursor Is Renamed Grok Build, Triggering Developer Exodus (BigGo Finance, 22 Dec 2026); Grok Connectors: Every App Grok Can Reach (2026 List) (Fello AI, 22 Dec 2026).",
       "links": [
         {
-          "title": "What did Elon Musk say about a US collapse? He told Tim Pool only AI and robots can fix the debt",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjFOdHBqOFhHdzdSQ3NEUDZmZWtXWnAxVmNXQVhmaEtEOFlqaDFmbDFkX3pvcldfa1RQWDBNcGdaam90YXlGWVB2SWU3MmFiYkpWN1pkRHQ1WXFtcENRYUMyZTRDeU1QY0RIV0RpSjkzNFlGOC16ZzFQODgtcWtRSS1rbk9jbkdHd1RmRFg0ek9SQ0R4RVBCQ1d3eVhmOThfdjVXQmVxWnV2X0pqbVA2VV91MA?oc=5",
-          "source": "Nacionale",
-          "date": "2026-12-21T00:31:57.000Z"
+          "title": "Four Months After $60 Billion Acquisition, Cursor Is Renamed Grok Build, Triggering Developer Exodus",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Jc0pxSjhUSzBZQVZUNUJCQTNueVAzNnBxelFmTnMzLU5VcWpuMEZSV3ZUUF9qNlZEa3V2ckh0SHhPUEt4T0NvS2x0TjVLbklDcm9QYmFBSlZleHh2TkpmRm93dGhTWUZNMmRoQm1sNEVpZkFELWc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-22T02:25:00.000Z"
         },
         {
-          "title": "Nvidia AI Account and Musk Join Backlash Against Anthropic's LLM-Pretraining Research Block",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXAyaFZuNXRsSDVzLWtnd3l0eTI0ZEFxNExISlVOMkRIRVU5eDlXdlBxZ1g1ZEFVWXk2OS1EZC03eDJsSXhYUFB1OFZzTEVxZ3FDbDlNZHZRNmlicjFHZF9BaUJkVkYwa2g4X0JyWldUMU5CNjRiZnU4Y3V3T2pQaXVodU1nUVRLMk9TRVNCVEExMlI5R1p0UVBWWkpoNVhyRTZYTg?oc=5",
-          "source": "AI Weekly",
-          "date": "2026-12-20T22:58:38.000Z"
+          "title": "Grok Connectors: Every App Grok Can Reach (2026 List)",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uRkRMenhWTEM1eGFHdHVLMzlhN3A4R2p3OS1CNWZYbDZfRHdQN0tKUzVGZ1F4YkV3ck1yWUdxM21NbWtpX2RhUG1WaFI?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-22T01:19:23.000Z"
         },
         {
-          "title": "Nvidia AI and Musk challenge Anthropic's pretraining block",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTlQaDB3RmtYZzlJeEJtd0ZJZDJ4aDNnZzBjU0NfUFNKNUhFaTYyWnJWbmxadENPa094VTR5dHpsRENDZkp6Ullzbm9DUTZJcTAxZ21VMzRqZVBpNEQ3R2ZQZVQ4djNxX1hwVW5EdWRqeGJaQkpMbEtkRmZDSklXNmk4ekRUcFZDTE45SA?oc=5",
-          "source": "AI Weekly",
-          "date": "2026-12-20T22:58:38.000Z"
+          "title": "Elon Musk’s Grok Releases Nuanced Assessment of Premium Times Allegations Against Peter Obi",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdEpfMTh5VHptN0JSd2FfaHJDRl9rWGNlakI5NnJrNEZZMFFIZTVqdkVOb3o2OWo2SXhFUDVoWl9UUTJnR0NPZXktcHYyY0NoSlpTVzg2WHI5aEQ2Q1pxMW5JaUZpa0h4ajJINUU1NTFIYk5zbEdPRUZacmZpZEthaVdFS191OHRxNFdETkJrb2hYTmh0dk9WTFNIVGRUY1hJaVhPanRTM1gzdEZmSEpWTFBUcUtWUzBRZnhCMF9aa0o0NHZoY1pVTFFIajJUNFMzMUZZQ1pLYlh4V2YwM29V?oc=5",
+          "source": "Nigeria Communications Week",
+          "date": "2026-12-21T23:03:46.000Z"
         }
       ]
     },
     {
       "q": "How often is Musk Systems updated?",
-      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 21 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
+      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 22 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
       "links": []
     },
     {

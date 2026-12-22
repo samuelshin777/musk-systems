@@ -1,179 +1,172 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "connectivity": 18,
-    "space": 52,
-    "business": 24,
-    "ai": 23,
-    "mobility": 33
+    "space": 74,
+    "mobility": 27,
+    "connectivity": 19,
+    "ai": 13,
+    "business": 17
   },
   "topStory": {
-    "id": "q1itt4",
-    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
-    "source": "AP News",
+    "id": "fca99z",
+    "title": "SpaceX launches Starship in bid for first full rocket recovery",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0JINUxhdzhXYU5nNnFlY3JMcXFoZmRQeEdxMUR3bUY3R3VoS29ONmJ5d01yeUdpTHdsZlE2RHhCaXZDVUFSNUJwbnh0SlA2QXJpNl9YNHNIQThNU1ViUFVpQno3R21jbk9wZG1mQk9pVkNIVW4yWDZYUmt1TW13S2l0djduQWNsSDhTNTViTzI0cWpXVGRYa1RMd2lDcHF10gGmAUFVX3lxTE03ZlFtTTl6LUFtUElSa2tqN3VTc2dZa1Fva0FRNERKVnFZNlZQNGs0b1hqOV9pZFRUTzhIQnZxeXZjX3pjQ1FkamVaY1pmZjk4a3kxSFpZd2NyWTQ0Q3hLam1lckJmT3ZtQ0NDVERYWlpvczlCdVNMcXV3aGdrdXFtRFZMQlB0TkV4QWx4RVVxOWNoandkc0JuYUx1TWJBOTRCYVZGcFE?oc=5",
+    "source": "CNBC",
     "sources": [
-      "WKMG",
-      "South China Morning Post",
-      "KWCH",
-      "Los Angeles Times",
-      "AP News",
-      "The Killeen Daily Herald",
-      "Audacy",
-      "Indiana Gazette Online",
-      "Idaho State Journal",
-      "WV News",
-      "Goshen News",
-      "couriernews.com",
-      "The Tribune-Democrat",
-      "Toronto Star",
-      "RiverBender.com",
-      "KSAT",
-      "The Hindu",
-      "PIX11",
-      "Jonesboro Sun",
-      "The Spec",
-      "Digg",
-      "KarloBag.eu",
-      "Howl.link"
+      "CNBC",
+      "Reuters",
+      "upi",
+      "Demokratis.co.id",
+      "Yahoo Tech",
+      "The Straits Times"
     ],
-    "date": "2026-12-20T21:17:31.000Z",
-    "firstSeen": "2026-12-21T01:34:54.335Z",
+    "date": "2026-12-21T21:20:00.000Z",
+    "firstSeen": "2026-12-22T03:33:09.301Z",
     "image": "",
     "snippet": "",
     "category": "space",
-    "score": 25.88
+    "score": 25.41
   },
   "topList": [
     {
-      "id": "1rginb",
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "id": "1yuyqxe",
+      "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times",
+        "The Guardian",
+        "Seeking Alpha",
+        "The Center Square",
+        "Anadolu Ajansı",
+        "The Korea Daily"
+      ],
+      "date": "2026-12-21T21:06:30.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 24.36
+    },
+    {
+      "id": "cc8bw2",
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+      "source": "AP News",
+      "sources": [
+        "PBS",
+        "Charleston Gazette-Mail",
+        "Bozeman Daily Chronicle",
+        "The News-Item",
+        "KRCG",
+        "WFTV",
+        "Castanet",
+        "niagara-gazette.com",
+        "Cherokee Tribune",
+        "Henry Herald",
+        "thedailystar.com",
+        "CTV News",
+        "East Renfrewshire News",
+        "The Senior",
+        "The Canberra Times",
+        "AP News"
+      ],
+      "date": "2026-12-21T21:15:28.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 23.4
+    },
+    {
+      "id": "10szkk9",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLeGE4SmF4TFpzNzZ0T1NJQmNkQlBkUHhVdDVmOVpUeGRoMnRNWXhORHdwYmNyM0QtZmY2d0lzRUdBeHBydVU5a2hpLTF6cmZrb0VwQ3hzR2E?oc=5",
+      "source": "BBC",
+      "sources": [
+        "BBC",
+        "Universe Today",
+        "Anadolu Ajansı",
+        "NBC News",
+        "News On AIR"
+      ],
+      "date": "2026-12-21T20:35:00.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 23.24
+    },
+    {
+      "id": "136ahna",
+      "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmQxWXlPSl9TSHNuVGdWQ0Q1TkY5Rk5IYTY2SU9NS2tiYnNtRVBoemtuajZJVEdOeFJaYlBDbzRRVzRGWXItcDRUM0tzRkNjTTVXeU5WLWZoZzR5dU4tdHlYNzFMS2lTUXlpalRFWjAyVmR4ZFNzMkRDZE9MckRyazc0eHEwSS1iSC1ISkpsbjlBNERlOGtMQTB6djVMSE5wSnhGd1JKRXJFS0JDcmk0YnhXR3NwWExhU0RRdTNzbkJYWFduTmJYai00Zw?oc=5",
+      "source": "France 24",
+      "sources": [
+        "France 24",
+        "South China Morning Post",
+        "Bloomberg.com",
+        "NDTV",
+        "Free Malaysia Today",
+        "NBC News",
+        "NST Online"
+      ],
+      "date": "2026-12-21T21:26:41.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 22.44
+    },
+    {
+      "id": "3fktph",
+      "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0Y1UTlVNFdSVmhDb3RzVU9Edk9ERVdiNE5CWTVmdWZzQnRMM2tsX1NzUFBmSndkeXFLaFpBOGN0MG1kU2hOUmw2TXpkNlNxMGhBLW52VzdsVDAzX05IOFU3VTFtX0RiMkdjQjVzVlo2Um44NW02VUFJbUpoS2twWDB6UGNQRlR0S1pTdWJHLTU5SzFETW05aEVpeC1qUDdfU0M00gGoAUFVX3lxTE9uQWNZLTFZb3FKUGFVZXJyMlhMX09vMlF1SXNSWEt3cC1kODRvRTJIQS1CQWc4OEFwN0o1QUd5aWJSeFc1bnVJajBoaHh5MWJEWVhoUGFMM2dPR0NiMThuNWdXd1Y1U0JTdFVUSG1IemtjeUtpMUVFVWZiNlBuRzQwSlZKT0M2ZFA1dG8wajBaWjZPRWlUMlBQNEh3UDZwX0pzYWFfWUVWaQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "News-Press NOW",
+        "Trentonian",
+        "Bozeman Daily Chronicle",
+        "KSAT",
+        "The Hindu"
+      ],
+      "date": "2026-12-21T21:15:28.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 22.4
+    },
+    {
+      "id": "4i24po",
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
       "source": "Reuters",
       "sources": [
         "Reuters",
-        "WHBL News",
-        "Investing.com",
-        "Yahoo Tech",
-        "Forth.News",
-        "TradingView",
-        "UA.NEWS",
-        "CNA",
-        "Business Recorder"
+        "Lexington Herald Leader",
+        "South China Morning Post"
       ],
-      "date": "2026-12-20T21:06:45.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
+      "date": "2026-12-21T21:33:00.000Z",
+      "firstSeen": "2026-12-22T03:33:09.301Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 25.83
-    },
-    {
-      "id": "n3vt3e",
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTmdNeDIzYUhSRjVveHpkMEtrQXJzM2lKdXljek1pbHVSaW5OM0RjcVNiN1RNajBqM1I5UGd0MFFFOXQ5QzBMbGh4ZmtYZi1VOFI4clRKNTVjT3pSN051OG1wQ1FUVmJmQTB0c0dCNjFORWYtMlJkYTlJa1pReTTSAYQBQVVfeXFMUGRKVDNFUHI0cGtrSzd0b0FKWlRza2hxQ3dWRmhybFVpM3g0U0ctRTVkdWR1WnE0VUdIbGdublIyMEN6djhRYUxXdU5BWWh3U0RqOVJ6N2VBNFhRcU5PSExLSW5IUlRDNno4ZllmSFpZdmhIdzVvS0thRHNfSExwQjlUVUFp?oc=5",
-      "source": "CNBC",
-      "sources": [
-        "upi",
-        "CNBC",
-        "Briefs Finance",
-        "cwibc.co.id",
-        "Peradaban.id",
-        "www.suaralandak.co.id",
-        "CNBC Technology"
-      ],
-      "date": "2026-12-20T20:24:42.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
-      "image": "",
-      "snippet": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-      "category": "space",
-      "score": 23.66
-    },
-    {
-      "id": "5cbs3m",
-      "title": "SpaceX Scrubs Starship’s Latest Launch",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5",
-      "source": "Barron's",
-      "sources": [
-        "Barron's",
-        "ValleyCentral.com",
-        "Idaho State Journal",
-        "www.yoursun.com",
-        "WV News",
-        "dailyrecordnews.com"
-      ],
-      "date": "2026-12-20T17:02:01.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 23.39
-    },
-    {
-      "id": "1payak5",
-      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-      "source": "Space.com",
-      "sources": [
-        "Space",
-        "Space.com"
-      ],
-      "date": "2026-12-20T21:29:41.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
-      "snippet": "We'll have to wait at least another day to watch SpaceX's Starship fly again. SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built,…",
-      "category": "space",
-      "score": 17.93
-    },
-    {
-      "id": "zubzof",
-      "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdFQwNlduNFl1R1BmMGt1Q3hYSXM0dVFfTFl4cnEteXd0ZTdtZUdLWm85RnVsRnlyMEs3dzdMMld5bE1sNFVoazhKN2h3TzBYcTNuZXdnVlBPYTFpNnA5Mk90aTJsNUlYY1dTUlh5NXdfLTVzTTAyOXdmR3NjOGNORzM2Nlo4akxmZTNGUmRzWHV1YVY3ODhyTEtVaWlsbV9aM1ltNlVaTEVoeDJ1ZjZOckRqUzh6NGdpUTNCckdoYXFUSUQ5WVNRNEVBQTQyR0NI?oc=5",
-      "source": "Investing.com",
-      "sources": [
-        "Investing.com",
-        "Space Coast Daily",
-        "astig.ph"
-      ],
-      "date": "2026-12-20T22:14:47.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 17.12
-    },
-    {
-      "id": "1adm633",
-      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmJNeTVPM0NQUGhCa1ZIRmVDb25WbFNGV0tBUXZGa2RnZmE2UDRzd0tVNHh4NzNsT3FJLTFvR0FtZ18zNXZ1djJnSjZlMk5nOXc4NDhmWVU5ZG9lQndFSGVOYjNIWVFMMHZNNTdSSTg3NDY4TDl4Wk9OdFFtNk53UG01RHRGMHRhSEJNRE5B?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-20T14:18:02.000Z",
-      "firstSeen": "2026-12-21T01:34:54.335Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.81
+      "score": 18.46
     }
   ],
   "trending": [
     "SpaceX",
     "Starship",
     "Tesla",
+    "TowerCatch",
     "Starlink",
-    "Grok",
-    "Cybercab"
+    "Grok"
   ],
   "spark": [
-    {
-      "date": "2026-12-08",
-      "total": 110
-    },
     {
       "date": "2026-12-09",
       "total": 71
@@ -224,9 +217,13 @@
     },
     {
       "date": "2026-12-21",
-      "total": 10
+      "total": 119
+    },
+    {
+      "date": "2026-12-22",
+      "total": 31
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: Fuel leak halts launch countdown for SpaceX’s super-sized Starship.",
+  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: SpaceX launches Starship in bid for first full rocket recovery.",
   "editor": null
 }
