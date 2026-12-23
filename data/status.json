@@ -1,17 +1,15 @@
 {
   "engine": "v2",
-  "lastRun": "2026-12-22T03:33:09.301Z",
+  "lastRun": "2026-12-23T02:57:18.263Z",
   "mode": "live",
   "ok": true,
   "editionKept": false,
-  "sourcesOk": 16,
+  "sourcesOk": 17,
   "sourcesTotal": 17,
-  "failed": [
-    "NASASpaceflight"
-  ],
+  "failed": [],
   "newItems": 150,
   "totalItems": 150,
-  "nextRun": "2026-12-22T22:47:00.000Z",
+  "nextRun": "2026-12-23T22:47:00.000Z",
   "scheduleLabel": "DAILY 07:47 KST",
   "staleAfterHours": 26
 }
