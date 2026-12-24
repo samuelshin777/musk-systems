@@ -1,171 +1,142 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "business": 11,
-    "mobility": 26,
-    "space": 78,
-    "ai": 14,
-    "connectivity": 12,
-    "neuro": 9
+    "space": 31,
+    "connectivity": 46,
+    "ai": 4,
+    "mobility": 45,
+    "business": 18,
+    "neuro": 5,
+    "robotics": 1
   },
   "topStory": {
-    "id": "1age6gy",
-    "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
-    "source": "AP News",
+    "id": "xpgzej",
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5",
+    "source": "CNBC",
     "sources": [
-      "Payload Space",
-      "NBC News",
-      "ABC7 Chicago",
-      "AP News",
-      "WAND",
-      "WUSF",
-      "WBAY",
-      "Broadband Breakfast",
-      "Scripps News",
-      "Indiana Gazette Online",
-      "News-Press NOW",
-      "NBC New York",
-      "JC Post",
-      "ABC15 Arizona",
-      "Japan Today",
-      "The Boston Globe",
-      "The Washington Post",
-      "The Killeen Daily Herald",
-      "Ottumwa Courier",
-      "ETV Bharat",
-      "Toronto Star"
+      "CNBC",
+      "The Kyiv Independent",
+      "Forbes",
+      "www.dukagjini.com",
+      "CNBC Technology"
     ],
-    "date": "2026-12-22T18:38:13.000Z",
-    "firstSeen": "2026-12-23T02:57:18.263Z",
+    "date": "2026-12-23T17:06:08.000Z",
+    "firstSeen": "2026-12-24T02:56:12.940Z",
     "image": "",
-    "snippet": "",
-    "category": "space",
-    "score": 25.94
+    "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+    "category": "connectivity",
+    "score": 20.61
   },
   "topList": [
     {
-      "id": "19zakie",
-      "title": "SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXhSU1BZQldMdXZvWWlXYWc4aEhNUHBuWTlvSDVacUp0clA5VzAtWndXTEZoV3JqSzh3UDZKaU5tM2JWbk9qUjM0bWVSR0xnbXZfY2M4V2FhaTd2SWpmbEp1ZkVxeU5kWmthMHZpa2V5Q1NJM1hVTzZsTnMyWjFaT2NxYXVwRjFaSm1HXw?oc=5",
-      "source": "Engadget",
+      "id": "1083nxh",
+      "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUJlUHlSanNnM19xNnd5SU4tZzFqbHBjT01CWVJpY3dVOUktSkRDTXhFd2VKSUl2Q2ZrTWR3TGtTOG1rbHdJS2xLOVRxXzlNcjJRcnZBbGN0RW8zaE1VRXd3R1paUDBCUWxqRlBKaHB1QjhkamdqQ3pnYlYtaE9rTGZMV0x6WFRPTkQzMi14M2xRWE5lOEhwNG5qVTR5S1pEV1FPNA?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Scientific American",
-        "Around Prague",
-        "The Washington Post",
-        "NBC Los Angeles",
-        "Engadget"
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
-      "date": "2026-12-22T19:46:00.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
+      "date": "2026-12-24T01:53:00.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 21.69
+      "score": 17.21
     },
     {
-      "id": "1wh0p6b",
-      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-      "source": "Spaceflight Now",
+      "id": "kz029o",
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3FGUmo0WHRSNGhoRDFNTUVkN2hnUnlDaEVZV0lyU2ZvdmJHWDVfY0VLUS03Rkp2VmxNeVVYWldMeVBEUkFoSmxfbE9BQkpMTHEtZ1RFZGpjRllkSElEcmVkNU1SU2JnVHdIaXhJVmVQX19ucUcteG5PNWlwdGlIUi1aQVRTLUstQUV6bnQyMjRGTHNwRkVUMQ?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Spaceflight Now",
-        "Axios",
-        "KWTX"
+        "Yahoo Finance",
+        "Stocktwits"
       ],
-      "date": "2026-12-22T20:23:34.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-      "snippet": "Starship Flight 16 accomplished what SpaceX refers to as the ‘Holy Grail’ of spaceflight, the recovery of both stages of an orbital launch vehicle. Images: SpaceX. What goes up must come…",
-      "category": "space",
-      "score": 19.33
-    },
-    {
-      "id": "5ojje9",
-      "title": "Watch: SpaceX makes historic double catch of Starship rocket",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VF9meVphY2lBOEs0UWdjYnE2NU9kUWJwTHlEYVhqSWFyQlB6TlVSaFJKS3cyblp4OHVBUzFacHo4Z0tka0FCTTh3dGtXNkJCZHZFTkJ3TjQ?oc=5",
-      "source": "BBC",
-      "sources": [
-        "BBC",
-        "NBC News",
-        "Business Insider"
-      ],
-      "date": "2026-12-22T20:12:38.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
+      "date": "2026-12-23T23:55:38.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 19.29
+      "score": 16.7
     },
     {
-      "id": "cf98y7",
-      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmEzM24tcGJMUXd6VXc1cFlnRV85LWxqWTREZTdyZmNrM3ZWZGxXOTZ1SWtNYnZwRS05TU9adzUxdzBzX2pfSUhVdWN1SEc3MGY0Z0JYMmtNd3lhTW15WXgyMlRDX3ZKSTFkQk16eXFiTUpnc3R1d1ozNW1DU3EtREVQREpzV3N6MnptZEwyS3Aybkc1OEQ2aDlHNUFjOHNQVExWWE14d0ROZ9IBrwFBVV95cUxOSlJSU3lPekJTbk9vazg2YmMxbExrNHdNcmg3RlNEbVR2UmlIbUdfNjlqTTF2d3oxQkthWHFETWVLMWRHOG9GQW5zWWFPOWRpSmFfS2F2THBVWjhsa2RNUmc1QzkxYnJpME9mc3BPaml2NUEtRXNKUEJfTkRTdW1hM2Q5VFozOFFoNVdORFI2eEhiMFZjRFduNEdTMEl5ZFpCbDVWWnZseEJrb3Fua2Fn?oc=5",
-      "source": "CNBC",
+      "id": "oubqkc",
+      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnM2Tm00TExVdVUxa3VTYVlkRUJ6QzUwS1MwS3MwUW9TWFdxWm1SM1lHVDUyNWkzaWozbnN3cE1zVFRuQUJMUTRRQVc3eGVFbTA3ZWRzUF9kT2Q3ZU5VSXNla1FlUVVPUGZYQWhwWENBbk9ndWJacENjcWk3ZWN5bWlCNHk4WHgyZVBMNzFWc1ZKZ3JBZW9MNG1WVVVKQUk?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "CNBC",
-        "Cryptopolitan",
-        "CNBC Technology"
+        "Yahoo Finance",
+        "Stocktwits"
       ],
-      "date": "2026-12-22T19:49:54.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
-      "image": "",
-      "snippet": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "category": "space",
-      "score": 19.2
-    },
-    {
-      "id": "zf416j",
-      "title": "Elon Musk Says Neuralink Blindsight Is Ready for Its First Human Implant",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTVYenh0MEJLemhidjBpelAwNXBNX3BwVV9fbGhlZWRzamlVcjQ5SWkzcGRxRENLNWdCQnZjR1dxamE4OUlqQVdfMDJ3d1BRc0VKSUt6Qm1zTmZyeUt1Nl9DSFRYcS1iUWFsRm1QV205SDJfTFRHNVJTeWRrYWV3ekI2ZlljczBEbWF4Tg?oc=5",
-      "source": "Tesla North",
-      "sources": [
-        "Tesla North",
-        "Crypto Briefing",
-        "Precision News",
-        "One America News Network"
-      ],
-      "date": "2026-12-22T19:10:28.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
+      "date": "2026-12-23T23:39:00.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
       "image": "",
       "snippet": "",
-      "category": "neuro",
-      "score": 19.06
+      "category": "mobility",
+      "score": 15.63
     },
     {
-      "id": "1okcuiu",
-      "title": "SpaceX Starship achieves ‘holy grail of rocketry’ before Florida launch",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGhhZTFlOW5EOEJKcWtHaVZZUldjR2tvS3d4dV9EemlJM082UVhXMjBTS2syblc4NFYzRVZ2bXg4ckV0LUs1MHVsVzNmQjl4Nk1lX0lVZl9SZ3M0YlFMY3ZWQXktTV9ic3hNQU80Z3FFSDllUzVLTE9idnFSemNhX1dZY2t5RzAtcmVSZ0xxUVFoMFBjU3lSWkdaREVkN1pUZ3AtM2JaNnAzSHRva2d6TGlrdmFuai1QS3Ntc2dpb2tCZEw1QUIwMWRSaGhFNmNBcnllc1JsQkw?oc=5",
-      "source": "Florida Today",
+      "id": "zujyux",
+      "title": "Head-shaving time? MKBHD posts photo of gold razor after first Cybercab delivered to customer",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQU9BR0xLSnl3T0JwNWtrUUpjTDBPVjduXzVzSFVlTmZGbDRwaTBmVDYwQWtKeVo4bzU2Q2Y0TFhtVVBheEQ0bk5kZmdINEhtTmxnR1pERjV3Wnk1Rlp2cEFHY09wSUdneXBqWFVMbWJxOFFyUTNBaURIN25Oc3BhLTlmNnVSOXc?oc=5",
+      "source": "Business Insider",
       "sources": [
-        "Florida Today",
-        "USA Today",
-        "Tallahassee Democrat",
-        "The Independent"
+        "Business Insider",
+        "AOL.com"
       ],
-      "date": "2026-12-22T19:52:00.000Z",
-      "firstSeen": "2026-12-23T02:57:18.263Z",
+      "date": "2026-12-23T19:11:00.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
       "image": "",
       "snippet": "",
-      "category": "space",
-      "score": 18.21
+      "category": "mobility",
+      "score": 15.56
+    },
+    {
+      "id": "1wfqdmp",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvc2NqS1JrRDVUS0tlcXYyTXJ4TUNWd255XzJnYmlWaVJpejdnTWVEaVlYQjJrZ1NrWXpfTklXNEtiaFpmU0ZheXVqTU84akZXM3diampjQzMxa3NIVm13VnlzdXA2T196TG1BaFVWV2tZam9CZDJfeHRB?oc=5",
+      "source": "The Verge",
+      "sources": [
+        "The Verge",
+        "The Defence Blog"
+      ],
+      "date": "2026-12-23T18:34:26.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
+      "image": "",
+      "snippet": "",
+      "category": "connectivity",
+      "score": 14.93
+    },
+    {
+      "id": "2lafkq",
+      "title": "Elon Musk Settles Ugly Custody Dispute with Ashley St. Clair, Mom of 13th Child, After Court Face-Off",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS2xvWlFqeTB1NXFqdTAxd211aXRKVTg4VEl1Vk5wTmxlMXRrem1zcHRHZFFCekZxVmlrcU1QNEE5aUU3TWhtV3hSTE5KNXFUQnpTRHdySmdldDRFTHZ5SWE3dEZObzVlaE1jTThzaVFrbHpRamtwR2liYmd1VUFlUERB?oc=5",
+      "source": "People.com",
+      "sources": [
+        "People.com",
+        "Yahoo News Canada"
+      ],
+      "date": "2026-12-24T01:40:00.000Z",
+      "firstSeen": "2026-12-24T02:56:12.940Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 14.65
     }
   ],
   "trending": [
     "SpaceX",
-    "Starship",
-    "TowerCatch",
+    "Starlink",
     "Tesla",
-    "Robotics",
-    "Starlink"
+    "Cybercab",
+    "Starship",
+    "Neuralink"
   ],
   "spark": [
-    {
-      "date": "2026-12-10",
-      "total": 79
-    },
     {
       "date": "2026-12-11",
       "total": 97
@@ -216,9 +187,13 @@
     },
     {
       "date": "2026-12-23",
+      "total": 129
+    },
+    {
+      "date": "2026-12-24",
       "total": 21
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Space. Top story: SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability.",
+  "summary": "150 stories (last 24h). Most active frontier: Starlink. Top story: SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits.",
   "editor": null
 }
