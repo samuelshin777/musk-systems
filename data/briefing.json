@@ -1,146 +1,137 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "space": 31,
-    "connectivity": 46,
-    "ai": 4,
-    "mobility": 45,
-    "business": 18,
-    "neuro": 5,
-    "robotics": 1
+    "business": 17,
+    "space": 33,
+    "mobility": 58,
+    "ai": 10,
+    "connectivity": 27,
+    "neuro": 5
   },
   "topStory": {
-    "id": "xpgzej",
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5",
-    "source": "CNBC",
+    "id": "h5os2h",
+    "title": "Elon Musk calls US lawmaker a 'traitor' after Congress seeks probe into Starlink restrictions in Ukraine",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdFVkdUpGYzZKRW15N0tQeVNSSEZTSmtTa0pwZ1R3SkNvemRvSGtJQjJhSG9SU21zYmhSakxtYkNWRmdoX00zajVIRDdIc2pyaUxYbUhGTFUyTzZDbWdUOV9NNXduR1MtWFY0ZVRqdzZwN2hoS2hNOUdaUk5UbmtTRWU2ZTVuTlk1VExlVktSelgyenoycmJnSUNlZ2pmN3FSR2lxTml4cG1LN2x3cjZBejIwb3J4a0k2cjJyVEdvdGhvSFJKbkwtZWhOWjFNdG1aY1pQZkJlXzJRS05FSTljakpR0gHnAUFVX3lxTE1pN05KOTB1SlBLc29IUE52elhLdWJvN2dwbWVUcThVVV9EeHc2YTluUzRJX3VXRkZ0bzJXTlFXclBvQmhzbENoMkQ1UnU1M2FPQ1ZTdUIwX2JqOFdKVWVDOXQ2MGUxZU1BbFlLMlFudGhEMi1nZjhSa2ZiYkhQd3JZUThxSnBBbjAtZFlQbHpENk5IVGVzYVZZMXpfLVZLT2VUeGZIOUNWQmhIYUFRUjdVMlNZQ3JNc3Rwd2Jrb1ZMMWhxclYxX0ZzR3NmOHRNQkNyVUwzaGZOTGdmX0dvRWVoZnZyNkV6NA?oc=5",
+    "source": "Firstpost",
     "sources": [
-      "CNBC",
-      "The Kyiv Independent",
-      "Forbes",
-      "www.dukagjini.com",
-      "CNBC Technology"
+      "Firstpost",
+      "News18",
+      "Moneycontrol.com"
     ],
-    "date": "2026-12-23T17:06:08.000Z",
-    "firstSeen": "2026-12-24T02:56:12.940Z",
+    "date": "2026-12-25T01:07:48.000Z",
+    "firstSeen": "2026-12-25T02:46:42.341Z",
     "image": "",
-    "snippet": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+    "snippet": "",
     "category": "connectivity",
-    "score": 20.61
+    "score": 16.55
   },
   "topList": [
     {
-      "id": "1083nxh",
-      "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUJlUHlSanNnM19xNnd5SU4tZzFqbHBjT01CWVJpY3dVOUktSkRDTXhFd2VKSUl2Q2ZrTWR3TGtTOG1rbHdJS2xLOVRxXzlNcjJRcnZBbGN0RW8zaE1VRXd3R1paUDBCUWxqRlBKaHB1QjhkamdqQ3pnYlYtaE9rTGZMV0x6WFRPTkQzMi14M2xRWE5lOEhwNG5qVTR5S1pEV1FPNA?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-24T01:53:00.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 17.21
-    },
-    {
-      "id": "kz029o",
-      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3FGUmo0WHRSNGhoRDFNTUVkN2hnUnlDaEVZV0lyU2ZvdmJHWDVfY0VLUS03Rkp2VmxNeVVYWldMeVBEUkFoSmxfbE9BQkpMTHEtZ1RFZGpjRllkSElEcmVkNU1SU2JnVHdIaXhJVmVQX19ucUcteG5PNWlwdGlIUi1aQVRTLUstQUV6bnQyMjRGTHNwRkVUMQ?oc=5",
+      "id": "ycy71o",
+      "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEZ2RVBRMHhjeEJSdTB6bUphUzdTdHVDZHdHS0NqX2l6ZFpjcm9OeTJaandMUzZjLVNJQXdTTVF2NW53VzJkS0c2UmlUUUFwaVE1S0hhRmFWaDZKNVV2RERlcHBEOTBQWENRbDJhVlB0a0F1eXFSWlA5eE9SSkI4UzczenpJOU44YnpsVko3aW9mRWJPbXl1d3VRZGgzbXFkT3ZzTmhEN28?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Yahoo Finance",
-        "Stocktwits"
+        "TradingView"
       ],
-      "date": "2026-12-23T23:55:38.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
+      "date": "2026-12-24T16:31:48.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 16.7
+      "score": 15.02
     },
     {
-      "id": "oubqkc",
-      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnM2Tm00TExVdVUxa3VTYVlkRUJ6QzUwS1MwS3MwUW9TWFdxWm1SM1lHVDUyNWkzaWozbnN3cE1zVFRuQUJMUTRRQVc3eGVFbTA3ZWRzUF9kT2Q3ZU5VSXNla1FlUVVPUGZYQWhwWENBbk9ndWJacENjcWk3ZWN5bWlCNHk4WHgyZVBMNzFWc1ZKZ3JBZW9MNG1WVVVKQUk?oc=5",
-      "source": "Yahoo Finance",
+      "id": "1bbl8g4",
+      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFhlQThHTXZRekVNWVF6OUxRYWlFTWtlZ3VzZG9EVlFBXy1MdnlzMENTWE5hQzdoM1NLaUZZX0Qzb3BlTEItVi1UZlhMR093Q3RjNGg2TWpOd3J6UzU5dXJkVDF1dWNCcWJCTVJtMEVxMy1rTDZYZjM0NEpJel9icVN4SnQxczFYTElRd2dOSDRQemw4RHJXcFBtQUhwVlp6Tmsw?oc=5",
+      "source": "Deadline",
       "sources": [
-        "Yahoo Finance",
-        "Stocktwits"
+        "Deadline",
+        "IMDb"
       ],
-      "date": "2026-12-23T23:39:00.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 15.63
-    },
-    {
-      "id": "zujyux",
-      "title": "Head-shaving time? MKBHD posts photo of gold razor after first Cybercab delivered to customer",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQU9BR0xLSnl3T0JwNWtrUUpjTDBPVjduXzVzSFVlTmZGbDRwaTBmVDYwQWtKeVo4bzU2Q2Y0TFhtVVBheEQ0bk5kZmdINEhtTmxnR1pERjV3Wnk1Rlp2cEFHY09wSUdneXBqWFVMbWJxOFFyUTNBaURIN25Oc3BhLTlmNnVSOXc?oc=5",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider",
-        "AOL.com"
-      ],
-      "date": "2026-12-23T19:11:00.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 15.56
-    },
-    {
-      "id": "1wfqdmp",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvc2NqS1JrRDVUS0tlcXYyTXJ4TUNWd255XzJnYmlWaVJpejdnTWVEaVlYQjJrZ1NrWXpfTklXNEtiaFpmU0ZheXVqTU84akZXM3diampjQzMxa3NIVm13VnlzdXA2T196TG1BaFVWV2tZam9CZDJfeHRB?oc=5",
-      "source": "The Verge",
-      "sources": [
-        "The Verge",
-        "The Defence Blog"
-      ],
-      "date": "2026-12-23T18:34:26.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 14.93
-    },
-    {
-      "id": "2lafkq",
-      "title": "Elon Musk Settles Ugly Custody Dispute with Ashley St. Clair, Mom of 13th Child, After Court Face-Off",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS2xvWlFqeTB1NXFqdTAxd211aXRKVTg4VEl1Vk5wTmxlMXRrem1zcHRHZFFCekZxVmlrcU1QNEE5aUU3TWhtV3hSTE5KNXFUQnpTRHdySmdldDRFTHZ5SWE3dEZObzVlaE1jTThzaVFrbHpRamtwR2liYmd1VUFlUERB?oc=5",
-      "source": "People.com",
-      "sources": [
-        "People.com",
-        "Yahoo News Canada"
-      ],
-      "date": "2026-12-24T01:40:00.000Z",
-      "firstSeen": "2026-12-24T02:56:12.940Z",
+      "date": "2026-12-25T01:08:00.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 14.65
+      "score": 14.55
+    },
+    {
+      "id": "1te47pr",
+      "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2ZFbTk3SVg4akYwVWRxcmh6ZU1FVFVWMDR0RlJhVXZsZjUtT2ttQ0ZRaEhMQkRuLTRRNnV2T3RCanlIRjFJMEtLRVhXSU5jZG9mT2tibmdTOWtrdFY3QzNrcmRnMllxZGt0UG9MaHRGOFBVUDVQRHMyNEF1WFIxQk5nS3N3ZTdWNDhSWHAtQlA5eThJeTN2b1c1Yw?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "date": "2026-12-25T01:30:00.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 14.15
+    },
+    {
+      "id": "nwgy5e",
+      "title": "DW News. . For the first time, Elon Musk’s SpaceX has acknowledged that it throttled Ukraine’s use of its satellite internet service. The company said it made the decision in response to Kyiv’s unauthorized use of the platform for drone warfare. Ukraine insists that its use of drones was permitted under SpaceX contracts and that Kyiv was never told it was misusing the company's services. #dwnews",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHMwSHNxNzZYSE10Qi1jSGtEVmV4WUs0UzlFa3FlRXRsQkkwb0N2cWo4S3JOUWlhRjFIZF9XVm4tMV94STlPU2ZndTJpLTVuN2FEQU0teVNuc0tibTJCdDgxQ2hPbEtUUVhiTW9zWnRNUU1DcTRya2JsNHpqeUx0MEZXVTFjVmJnQ2luVHNZZmYyblRMTlljOHdQblNvS1hLTnNiUjUwd1NjTWc0VERndW5IbGJvM0RmRURhdnVGbk51RHFsbGdMMDV4NVVtWkpid1JBLUFKYVRERlhoVzVnRFV3?oc=5",
+      "source": "Facebook",
+      "sources": [
+        "Facebook"
+      ],
+      "date": "2026-12-24T22:30:10.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "image": "",
+      "snippet": "",
+      "category": "connectivity",
+      "score": 13.88
+    },
+    {
+      "id": "1yehp2e",
+      "title": "The weird customer Cybercab detail I just can't get over",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1FqcW55X0pOUFRhOEp0ZU5YVmRUZVZsMmhOWW1adXlGZWVfSDhUTjJIZUVDMTBpY25wc0R1MklQLTRDbWV4R2JhQWVPeGJRQ1RjZWxQSGJmTnh2TjZTTlBvUUtOTVBobjRLdVBzZUpNOEotRnFFVEprak5oRURaWmlLeWtzZw?oc=5",
+      "source": "Business Insider",
+      "sources": [
+        "Business Insider",
+        "Yahoo Autos"
+      ],
+      "date": "2026-12-24T20:10:00.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.82
+    },
+    {
+      "id": "1teimfp",
+      "title": "Tesla’s First Customer Cybercab Delivered Itself, Musk Says",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkRqNERNQmNFQ1YtdklDREFmOElLak40UHlDMHVTUXA4eWZUSDFuZFF6TzVxQTE2b1VfNEhrQmhXVXp0YzQ1QXgzMERIODlQUERTZjBfT1hWdkh5NHc0QmVTSkl3Z0RDSW94al9tdEFCSnljN1A3ekc4NEFBZnZlcUJLMXNNMmVfUWR1VkhmODM?oc=5",
+      "source": "Autoblog",
+      "sources": [
+        "Autoblog",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "date": "2026-12-24T12:32:00.000Z",
+      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.73
     }
   ],
   "trending": [
-    "SpaceX",
-    "Starlink",
     "Tesla",
+    "SpaceX",
     "Cybercab",
+    "Starlink",
     "Starship",
-    "Neuralink"
+    "FSD"
   ],
   "spark": [
-    {
-      "date": "2026-12-11",
-      "total": 97
-    },
     {
       "date": "2026-12-12",
       "total": 111
@@ -191,9 +182,13 @@
     },
     {
       "date": "2026-12-24",
-      "total": 21
+      "total": 134
+    },
+    {
+      "date": "2026-12-25",
+      "total": 16
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Starlink. Top story: SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk calls US lawmaker a 'traitor' after Congress seeks probe into Starlink restrictions in Ukraine.",
   "editor": null
 }
