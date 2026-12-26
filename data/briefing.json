@@ -1,141 +1,137 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "windowLabel": "LAST 24H",
-  "total": 150,
+  "total": 143,
   "counts": {
-    "business": 17,
-    "space": 33,
-    "mobility": 58,
-    "ai": 10,
-    "connectivity": 27,
-    "neuro": 5
+    "mobility": 28,
+    "business": 25,
+    "ai": 18,
+    "neuro": 4,
+    "space": 26,
+    "connectivity": 39,
+    "robotics": 3
   },
   "topStory": {
-    "id": "h5os2h",
-    "title": "Elon Musk calls US lawmaker a 'traitor' after Congress seeks probe into Starlink restrictions in Ukraine",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdFVkdUpGYzZKRW15N0tQeVNSSEZTSmtTa0pwZ1R3SkNvemRvSGtJQjJhSG9SU21zYmhSakxtYkNWRmdoX00zajVIRDdIc2pyaUxYbUhGTFUyTzZDbWdUOV9NNXduR1MtWFY0ZVRqdzZwN2hoS2hNOUdaUk5UbmtTRWU2ZTVuTlk1VExlVktSelgyenoycmJnSUNlZ2pmN3FSR2lxTml4cG1LN2x3cjZBejIwb3J4a0k2cjJyVEdvdGhvSFJKbkwtZWhOWjFNdG1aY1pQZkJlXzJRS05FSTljakpR0gHnAUFVX3lxTE1pN05KOTB1SlBLc29IUE52elhLdWJvN2dwbWVUcThVVV9EeHc2YTluUzRJX3VXRkZ0bzJXTlFXclBvQmhzbENoMkQ1UnU1M2FPQ1ZTdUIwX2JqOFdKVWVDOXQ2MGUxZU1BbFlLMlFudGhEMi1nZjhSa2ZiYkhQd3JZUThxSnBBbjAtZFlQbHpENk5IVGVzYVZZMXpfLVZLT2VUeGZIOUNWQmhIYUFRUjdVMlNZQ3JNc3Rwd2Jrb1ZMMWhxclYxX0ZzR3NmOHRNQkNyVUwzaGZOTGdmX0dvRWVoZnZyNkV6NA?oc=5",
-    "source": "Firstpost",
+    "id": "1r03vn3",
+    "title": "Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWY1ZnFna0tYYmZKMk5LTGp5V1hMd2hWYXpqZktNc24wQkd5UmxLbnllXzJIYlk0OXlJYWhYRVpHN1FISGQ4YnVGdmVNZEVBZzZ0cHZUakZabUdQNEVLNnlrODBKbXRsazdHVnVpMG9BME5UU3JSandOb0JZeFdPWklDNlZfd3NxYzhqNVZMV05hdw?oc=5",
+    "source": "DroneXL",
     "sources": [
-      "Firstpost",
-      "News18",
-      "Moneycontrol.com"
+      "DroneXL",
+      "shattered.io",
+      "ClashReport",
+      "NewsCord"
     ],
-    "date": "2026-12-25T01:07:48.000Z",
-    "firstSeen": "2026-12-25T02:46:42.341Z",
+    "date": "2026-12-25T04:29:00.000Z",
+    "firstSeen": "2026-12-26T02:39:32.150Z",
     "image": "",
     "snippet": "",
     "category": "connectivity",
-    "score": 16.55
+    "score": 14.4
   },
   "topList": [
     {
-      "id": "ycy71o",
-      "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEZ2RVBRMHhjeEJSdTB6bUphUzdTdHVDZHdHS0NqX2l6ZFpjcm9OeTJaandMUzZjLVNJQXdTTVF2NW53VzJkS0c2UmlUUUFwaVE1S0hhRmFWaDZKNVV2RERlcHBEOTBQWENRbDJhVlB0a0F1eXFSWlA5eE9SSkI4UzczenpJOU44YnpsVko3aW9mRWJPbXl1d3VRZGgzbXFkT3ZzTmhEN28?oc=5",
+      "id": "1bisz00",
+      "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVG9OX21mdUwwaTktM25OTUhLaHZTYnJhcXZxWVFZSzJtVndXNFlnWFpmVElrMjg4ZXVrRFhBclBmUmlVMEdkV3VGcTVoZW4zSHZXemtZZGdzQU9LaTJJcnQtSzlkTUgwQTVncXI2M1pPT0pSczY3SDZNMWltVHU0MzZGOWFpVWxEa0I5bGNCQ3hHUERCQ2pOb0syVWw?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Yahoo Finance",
-        "TradingView"
+        "The Globe and Mail"
       ],
-      "date": "2026-12-24T16:31:48.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "date": "2026-12-25T17:07:17.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 14.17
+    },
+    {
+      "id": "rfqv12",
+      "title": "Lucid Ships First Robotaxi Fleet to Uber, Targeting 35,000 Vehicles as Tesla's Cybercab Hits the Road",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GbEpqU3Rzcm4yZ0JiMXljU0JsMUxRT1NMME10TlVUWHFNZE9nN3BReE9ELUJnd1BtVTQ3Mi1oaGNsYThsb2tDRzJwRXVVSDNfWnBzd2Z0MEJ2YjVPeW9Lb2dTU3VsSGlEbFI3azFKN0tEazBwRkE?oc=5",
+      "source": "BigGo Finance",
+      "sources": [
+        "BigGo Finance"
+      ],
+      "date": "2026-12-26T00:55:00.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.53
+    },
+    {
+      "id": "lldu57",
+      "title": "Neuralink’s LINK Study Implants First Pivotal Trial Participant",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXdickdjaTh0akVYSmVESjV2UUFyRUwwMXpQdDdWYjctbDJTNHRxb1hZeDYwRm1yOGliNGNfZW5lZWdDZHJjQmNFbkdBemJFN2s1UUhXSF9qVjN3WEFKWE1zRzBZWkYxek00c2hLZWlTWjRJd1BrRVZXcmFrTkZ4ZDcxNk95cTR0UVBhSA?oc=5",
+      "source": "findarticles.com",
+      "sources": [
+        "findarticles.com"
+      ],
+      "date": "2026-12-26T00:52:21.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
+      "image": "",
+      "snippet": "",
+      "category": "neuro",
+      "score": 13.52
+    },
+    {
+      "id": "bj7k2o",
+      "title": "SpaceX’s Starship successfully catches Super Heavy rocket in Mechazilla",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTg4S1B5SWZvYjdEMHVDNzY2N0pmQkIzTjlRVFgyT2ZEb0JBTEY5UHdrNTd1dGdmbXpyS09WVG80c0xuV1JBLWZoNl9EMjNLNFpDdmw5OWt5Y3JLSUdPQl9EclFyQlhtVUFyU1drVzRoLWtxVUhtdXNDUDNqU1lYendfT0dxTlBmRUdoSWNPU1JqbnlrR0Zfb2l4amI4NzM4VE9SaERITzhhQXJaODZIYXY4RWZoR1BmSXRIV2FmS2szWFY1Wmkw?oc=5",
+      "source": "News On AIR",
+      "sources": [
+        "News On AIR"
+      ],
+      "date": "2026-12-26T00:42:04.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.02
+      "score": 13.47
     },
     {
-      "id": "1bbl8g4",
-      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFhlQThHTXZRekVNWVF6OUxRYWlFTWtlZ3VzZG9EVlFBXy1MdnlzMENTWE5hQzdoM1NLaUZZX0Qzb3BlTEItVi1UZlhMR093Q3RjNGg2TWpOd3J6UzU5dXJkVDF1dWNCcWJCTVJtMEVxMy1rTDZYZjM0NEpJel9icVN4SnQxczFYTElRd2dOSDRQemw4RHJXcFBtQUhwVlp6Tmsw?oc=5",
-      "source": "Deadline",
+      "id": "1eix2t1",
+      "title": "Tesla’s new $29,990 car comes with an expensive catch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGRKTnluOEgyLVFUZWNhWUMwR2g2YXQ5ODNOZ2ltd2ZxeXFqcGs2aFpyd2RzbTI3NHBXWGxiLXI1cTlhX1BPUTF1M0plSHA2WHRMRk40N0RWaXJvTWJOSEo4ekFVVTBMd1VPd0hJZHhpNEFPY0xNbUFycWpaQmNYZ1VXbnF0YTUtX1NsbU0tNVhKWDExampyWGxzNnM2dlJkNUxyZGMwSzdhX1k?oc=5",
+      "source": "TheStreet",
       "sources": [
-        "Deadline",
-        "IMDb"
+        "TheStreet",
+        "AOL.com"
       ],
-      "date": "2026-12-25T01:08:00.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
-      "image": "",
-      "snippet": "",
-      "category": "business",
-      "score": 14.55
-    },
-    {
-      "id": "1te47pr",
-      "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2ZFbTk3SVg4akYwVWRxcmh6ZU1FVFVWMDR0RlJhVXZsZjUtT2ttQ0ZRaEhMQkRuLTRRNnV2T3RCanlIRjFJMEtLRVhXSU5jZG9mT2tibmdTOWtrdFY3QzNrcmRnMllxZGt0UG9MaHRGOFBVUDVQRHMyNEF1WFIxQk5nS3N3ZTdWNDhSWHAtQlA5eThJeTN2b1c1Yw?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-25T01:30:00.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "date": "2026-12-25T16:03:00.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 14.15
+      "score": 13.45
     },
     {
-      "id": "nwgy5e",
-      "title": "DW News. . For the first time, Elon Musk’s SpaceX has acknowledged that it throttled Ukraine’s use of its satellite internet service. The company said it made the decision in response to Kyiv’s unauthorized use of the platform for drone warfare. Ukraine insists that its use of drones was permitted under SpaceX contracts and that Kyiv was never told it was misusing the company's services. #dwnews",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHMwSHNxNzZYSE10Qi1jSGtEVmV4WUs0UzlFa3FlRXRsQkkwb0N2cWo4S3JOUWlhRjFIZF9XVm4tMV94STlPU2ZndTJpLTVuN2FEQU0teVNuc0tibTJCdDgxQ2hPbEtUUVhiTW9zWnRNUU1DcTRya2JsNHpqeUx0MEZXVTFjVmJnQ2luVHNZZmYyblRMTlljOHdQblNvS1hLTnNiUjUwd1NjTWc0VERndW5IbGJvM0RmRURhdnVGbk51RHFsbGdMMDV4NVVtWkpid1JBLUFKYVRERlhoVzVnRFV3?oc=5",
-      "source": "Facebook",
+      "id": "12w3zbx",
+      "title": "Starship Completes Round Trip to Orbit, Recovers Both Stages — Is the Era of Full Rocket Reuse Here?",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rbzl2cjR0SndNbHZZS19HbkRwMzdpSmNzR0c3dnJQM1pTbnNxTmxHcFJPNTBuYUoxRFlvYnd4aDM3cEtmb3ZsMlRmQzktNTMwM240UUh4ZkFGTnJwSFZramZRNEROMk9OWGN6OTFOekRORU1fa2c?oc=5",
+      "source": "BigGo Finance",
       "sources": [
-        "Facebook"
+        "BigGo Finance"
       ],
-      "date": "2026-12-24T22:30:10.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
+      "date": "2026-12-26T00:35:00.000Z",
+      "firstSeen": "2026-12-26T02:39:32.150Z",
       "image": "",
       "snippet": "",
-      "category": "connectivity",
-      "score": 13.88
-    },
-    {
-      "id": "1yehp2e",
-      "title": "The weird customer Cybercab detail I just can't get over",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1FqcW55X0pOUFRhOEp0ZU5YVmRUZVZsMmhOWW1adXlGZWVfSDhUTjJIZUVDMTBpY25wc0R1MklQLTRDbWV4R2JhQWVPeGJRQ1RjZWxQSGJmTnh2TjZTTlBvUUtOTVBobjRLdVBzZUpNOEotRnFFVEprak5oRURaWmlLeWtzZw?oc=5",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider",
-        "Yahoo Autos"
-      ],
-      "date": "2026-12-24T20:10:00.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 13.82
-    },
-    {
-      "id": "1teimfp",
-      "title": "Tesla’s First Customer Cybercab Delivered Itself, Musk Says",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkRqNERNQmNFQ1YtdklDREFmOElLak40UHlDMHVTUXA4eWZUSDFuZFF6TzVxQTE2b1VfNEhrQmhXVXp0YzQ1QXgzMERIODlQUERTZjBfT1hWdkh5NHc0QmVTSkl3Z0RDSW94al9tdEFCSnljN1A3ekc4NEFBZnZlcUJLMXNNMmVfUWR1VkhmODM?oc=5",
-      "source": "Autoblog",
-      "sources": [
-        "Autoblog",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "date": "2026-12-24T12:32:00.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 13.73
+      "category": "space",
+      "score": 13.44
     }
   ],
   "trending": [
-    "Tesla",
     "SpaceX",
-    "Cybercab",
     "Starlink",
+    "Tesla",
+    "Grok",
     "Starship",
-    "FSD"
+    "Cybercab"
   ],
   "spark": [
-    {
-      "date": "2026-12-12",
-      "total": 111
-    },
     {
       "date": "2026-12-13",
       "total": 81
@@ -186,9 +182,13 @@
     },
     {
       "date": "2026-12-25",
-      "total": 16
+      "total": 140
+    },
+    {
+      "date": "2026-12-26",
+      "total": 10
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Elon Musk calls US lawmaker a 'traitor' after Congress seeks probe into Starlink restrictions in Ukraine.",
+  "summary": "143 stories (last 24h). Most active frontier: Starlink. Top story: Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony.",
   "editor": null
 }
