@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-26T02:39:32.150Z",
+  "updated": "2026-12-27T01:56:57.068Z",
   "items": [
+    {
+      "id": "1rr5kn8",
+      "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+      "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+      "source": "Teslarati",
+      "sources": [
+        "Teslarati"
+      ],
+      "date": "2026-12-26T22:50:01.000Z",
+      "firstSeen": "2026-12-27T01:56:57.068Z",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+      "snippet": "Teslarati has shared a first look at Tesla Tap to Go being used to pick a Supercharger stall with Full Self-Driving (Supervised) v15.2. In a video posted on X on Saturday morning,…",
+      "category": "mobility",
+      "score": 14.67
+    },
+    {
+      "id": "1831zmt",
+      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+      "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+      "source": "Teslarati",
+      "sources": [
+        "Teslarati"
+      ],
+      "date": "2026-12-26T16:56:27.000Z",
+      "firstSeen": "2026-12-27T01:56:57.068Z",
+      "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-v15-2-start-self-driving-grok-release-notes.jpg",
+      "snippet": "Tesla has started rolling out Full Self-Driving (Supervised) v15.2, and the update lets drivers talk to Grok much like they would talk to a professional chauffeur. Elon Musk wrote on X…",
+      "category": "ai",
+      "score": 11.29
+    },
+    {
+      "id": "1wqsm5k",
+      "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "source": "Spaceflight Now",
+      "sources": [
+        "Spaceflight Now"
+      ],
+      "date": "2026-12-26T16:07:23.000Z",
+      "firstSeen": "2026-12-27T01:56:57.068Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
+      "snippet": "A SpaceX Falcon 9 rocket soars away from Vandenberg Space Force Base during the Starlink 15-21 mission on Dec. 26, 2026. Image: SpaceX Update Dec. 26, 7:57 p.m. EST (0057 UTC): SpaceX…",
+      "category": "connectivity",
+      "score": 14.61
+    },
+    {
+      "id": "z8xc62",
+      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+      "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "source": "Teslarati",
+      "sources": [
+        "Teslarati"
+      ],
+      "date": "2026-12-26T07:12:59.000Z",
+      "firstSeen": "2026-12-27T01:56:57.068Z",
+      "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-autonomous-vehicle-japan-standards.jpg",
+      "snippet": "Japan is removing one of the biggest hardware barriers standing in the way of vehicles like the Tesla Cybercab. On December 25, 2026, Japan’s Ministry of Land, Infrastructure, Transport and…",
+      "category": "mobility",
+      "score": 9.44
+    },
     {
       "id": "q6bt82",
       "title": "Tesla Teases FSD v15.2 Reality View Tap-to-Park With a Flip-to-Back-In Hologram — With No Release Date Yet",
@@ -14,7 +74,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 11.74
+      "score": 7.1
     },
     {
       "id": "4yw0wq",
@@ -29,7 +89,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 12.71
+      "score": 8.09
     },
     {
       "id": "glb2de",
@@ -44,7 +104,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.62
+      "score": 7.04
     },
     {
       "id": "1oczwmh",
@@ -59,7 +119,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 12.59
+      "score": 8.02
     },
     {
       "id": "rfqv12",
@@ -74,7 +134,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 13.53
+      "score": 8.99
     },
     {
       "id": "lldu57",
@@ -89,7 +149,7 @@
       "image": "",
       "snippet": "",
       "category": "neuro",
-      "score": 13.52
+      "score": 8.98
     },
     {
       "id": "bj7k2o",
@@ -104,7 +164,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 13.47
+      "score": 8.96
     },
     {
       "id": "12w3zbx",
@@ -119,7 +179,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 13.44
+      "score": 8.94
     },
     {
       "id": "gz65t",
@@ -134,7 +194,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 13.3
+      "score": 8.87
     },
     {
       "id": "ptkt1o",
@@ -149,7 +209,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 12.3
+      "score": 7.87
     },
     {
       "id": "avqrxp",
@@ -164,7 +224,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 13.13
+      "score": 8.78
     },
     {
       "id": "1m23qka",
@@ -179,7 +239,7 @@
       "image": "",
       "snippet": "",
       "category": "robotics",
-      "score": 12.96
+      "score": 8.69
     },
     {
       "id": "f8syu4",
@@ -194,7 +254,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 10.9
+      "score": 6.66
     },
     {
       "id": "q2kifc",
@@ -209,7 +269,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 10.89
+      "score": 6.66
     },
     {
       "id": "ss1rtb",
@@ -224,7 +284,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.87
+      "score": 6.65
     },
     {
       "id": "dpj027",
@@ -239,7 +299,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 11.85
+      "score": 7.64
     },
     {
       "id": "osgb9d",
@@ -254,7 +314,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.8
+      "score": 6.61
     },
     {
       "id": "3psch5",
@@ -269,7 +329,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.78
+      "score": 7.6
     },
     {
       "id": "di48s6",
@@ -284,7 +344,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 13.17
+      "score": 9.04
     },
     {
       "id": "cc6sq",
@@ -299,7 +359,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.64
+      "score": 6.52
     },
     {
       "id": "t6w7e0",
@@ -314,7 +374,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.5
+      "score": 6.45
     },
     {
       "id": "105pdgc",
@@ -329,7 +389,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 10.32
+      "score": 6.35
     },
     {
       "id": "12wcayt",
@@ -344,7 +404,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 12.3
+      "score": 8.34
     },
     {
       "id": "1j61vtb",
@@ -359,7 +419,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.25
+      "score": 7.32
     },
     {
       "id": "1qj2djv",
@@ -374,7 +434,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.23
+      "score": 6.31
     },
     {
       "id": "uaj7pn",
@@ -389,7 +449,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.16
+      "score": 6.27
     },
     {
       "id": "r4t7l8",
@@ -404,7 +464,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.14
+      "score": 6.26
     },
     {
       "id": "62f0j5",
@@ -419,7 +479,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 11.09
+      "score": 7.23
     },
     {
       "id": "gexm7v",
@@ -434,7 +494,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.06
+      "score": 7.22
     },
     {
       "id": "11t770f",
@@ -449,7 +509,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.05
+      "score": 6.22
     },
     {
       "id": "1y7q5m2",
@@ -464,7 +524,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.02
+      "score": 6.2
     },
     {
       "id": "1oprutp",
@@ -479,7 +539,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.95
+      "score": 8.16
     },
     {
       "id": "6x62jl",
@@ -494,7 +554,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.93
+      "score": 7.15
     },
     {
       "id": "1uye43i",
@@ -509,7 +569,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.88
+      "score": 6.12
     },
     {
       "id": "1mavo2g",
@@ -524,7 +584,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.86
+      "score": 8.12
     },
     {
       "id": "gdgbp8",
@@ -539,7 +599,7 @@
       "image": "",
       "snippet": "",
       "category": "robotics",
-      "score": 9.83
+      "score": 6.1
     },
     {
       "id": "y42odd",
@@ -554,7 +614,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.8
+      "score": 7.08
     },
     {
       "id": "1khojd7",
@@ -569,7 +629,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.77
+      "score": 8.07
     },
     {
       "id": "wnjqb0",
@@ -584,7 +644,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.75
+      "score": 7.06
     },
     {
       "id": "6ojfl9",
@@ -599,7 +659,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.73
+      "score": 7.05
     },
     {
       "id": "1qqjpdf",
@@ -614,7 +674,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 11.73
+      "score": 8.05
     },
     {
       "id": "1rysrvr",
@@ -629,7 +689,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.71
+      "score": 6.04
     },
     {
       "id": "ru887n",
@@ -644,7 +704,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 10.71
+      "score": 7.03
     },
     {
       "id": "1klizww",
@@ -659,7 +719,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.71
+      "score": 6.03
     },
     {
       "id": "1jtcalp",
@@ -674,7 +734,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 12.7
+      "score": 9.03
     },
     {
       "id": "1bisz00",
@@ -690,7 +750,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 14.17
+      "score": 10.52
     },
     {
       "id": "12xlimn",
@@ -705,7 +765,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.66
+      "score": 6.01
     },
     {
       "id": "1f9bdvw",
@@ -720,7 +780,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 12.65
+      "score": 9
     },
     {
       "id": "axvzhl",
@@ -735,7 +795,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.65
+      "score": 6
     },
     {
       "id": "1b0n6po",
@@ -750,7 +810,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.65
+      "score": 7
     },
     {
       "id": "1p9b37r",
@@ -765,7 +825,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.61
+      "score": 5.98
     },
     {
       "id": "16yifoe",
@@ -780,7 +840,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.52
+      "score": 6.94
     },
     {
       "id": "1udb4yx",
@@ -796,7 +856,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 11.5
+      "score": 7.93
     },
     {
       "id": "1gf5vrz",
@@ -812,7 +872,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 12.99
+      "score": 9.42
     },
     {
       "id": "tgnsdv",
@@ -827,7 +887,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.47
+      "score": 6.91
     },
     {
       "id": "bxia3w",
@@ -842,7 +902,7 @@
       "image": "",
       "snippet": "",
       "category": "neuro",
-      "score": 11.45
+      "score": 7.9
     },
     {
       "id": "1eix2t1",
@@ -858,7 +918,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 13.45
+      "score": 9.9
     },
     {
       "id": "1jj7tk3",
@@ -873,7 +933,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.43
+      "score": 5.89
     },
     {
       "id": "122ddnp",
@@ -888,7 +948,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 10.39
+      "score": 6.87
     },
     {
       "id": "hyylgn",
@@ -903,7 +963,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.38
+      "score": 5.86
     },
     {
       "id": "hf1dqf",
@@ -918,7 +978,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.36
+      "score": 5.86
     },
     {
       "id": "qcaxhb",
@@ -933,7 +993,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.26
+      "score": 5.8
     },
     {
       "id": "13laim",
@@ -949,7 +1009,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 12.23
+      "score": 8.79
     },
     {
       "id": "1me2198",
@@ -964,7 +1024,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.22
+      "score": 5.78
     },
     {
       "id": "1ep2z40",
@@ -979,7 +1039,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.19
+      "score": 5.77
     },
     {
       "id": "cxi2be",
@@ -994,7 +1054,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 9.15
+      "score": 5.75
     },
     {
       "id": "guloyq",
@@ -1009,7 +1069,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.15
+      "score": 6.74
     },
     {
       "id": "7dpm4t",
@@ -1024,7 +1084,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 9.13
+      "score": 5.73
     },
     {
       "id": "176v4fy",
@@ -1040,7 +1100,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.06
+      "score": 7.7
     },
     {
       "id": "gh9qvw",
@@ -1055,7 +1115,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.05
+      "score": 5.69
     },
     {
       "id": "14ckivd",
@@ -1070,7 +1130,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.04
+      "score": 6.68
     },
     {
       "id": "rwcoqc",
@@ -1085,7 +1145,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.04
+      "score": 5.68
     },
     {
       "id": "5ffi25",
@@ -1100,7 +1160,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.96
+      "score": 7.65
     },
     {
       "id": "1pyp713",
@@ -1115,7 +1175,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.95
+      "score": 6.64
     },
     {
       "id": "umwk94",
@@ -1130,7 +1190,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 8.82
+      "score": 5.57
     },
     {
       "id": "1m78mft",
@@ -1146,7 +1206,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.79
+      "score": 8.56
     },
     {
       "id": "6x93lz",
@@ -1161,7 +1221,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.78
+      "score": 6.55
     },
     {
       "id": "g2oc0w",
@@ -1176,7 +1236,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.77
+      "score": 6.55
     },
     {
       "id": "3hkbec",
@@ -1191,7 +1251,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.75
+      "score": 5.54
     },
     {
       "id": "1r25wh0",
@@ -1206,7 +1266,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.74
+      "score": 5.53
     },
     {
       "id": "ylf3fv",
@@ -1221,7 +1281,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 8.74
+      "score": 5.53
     },
     {
       "id": "1o3926e",
@@ -1236,7 +1296,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.74
+      "score": 6.53
     },
     {
       "id": "ckhz2f",
@@ -1251,7 +1311,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.7
+      "score": 6.51
     },
     {
       "id": "1aevt8p",
@@ -1266,7 +1326,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 8.67
+      "score": 5.49
     },
     {
       "id": "1m0ilk0",
@@ -1281,7 +1341,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.67
+      "score": 5.49
     },
     {
       "id": "1i0w2j2",
@@ -1296,7 +1356,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 11.66
+      "score": 8.49
     },
     {
       "id": "1pnp1sx",
@@ -1311,7 +1371,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.65
+      "score": 6.48
     },
     {
       "id": "1mhovtx",
@@ -1326,7 +1386,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.63
+      "score": 6.47
     },
     {
       "id": "1o7uh91",
@@ -1341,7 +1401,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 11.06
+      "score": 7.93
     },
     {
       "id": "1x0t5lq",
@@ -1356,7 +1416,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.42
+      "score": 5.36
     },
     {
       "id": "15ke6vy",
@@ -1371,7 +1431,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 10.42
+      "score": 7.36
     },
     {
       "id": "nxh9wy",
@@ -1387,7 +1447,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.35
+      "score": 8.32
     },
     {
       "id": "p4mzqt",
@@ -1402,7 +1462,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.32
+      "score": 6.31
     },
     {
       "id": "f30bnt",
@@ -1417,7 +1477,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.3
+      "score": 6.3
     },
     {
       "id": "ijv9ep",
@@ -1432,7 +1492,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.27
+      "score": 6.29
     },
     {
       "id": "1gptkw7",
@@ -1447,7 +1507,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.73
+      "score": 6.76
     },
     {
       "id": "15oswoy",
@@ -1463,7 +1523,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 11.21
+      "score": 8.25
     },
     {
       "id": "1xitezp",
@@ -1478,7 +1538,7 @@
       "image": "",
       "snippet": "",
       "category": "neuro",
-      "score": 10.19
+      "score": 7.24
     },
     {
       "id": "1smvlhp",
@@ -1493,7 +1553,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 8.19
+      "score": 5.24
     },
     {
       "id": "1wk4705",
@@ -1508,7 +1568,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 8.18
+      "score": 5.24
     },
     {
       "id": "jjvnaz",
@@ -1523,7 +1583,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.16
+      "score": 5.23
     },
     {
       "id": "rv3xqo",
@@ -1538,7 +1598,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 8.15
+      "score": 5.22
     },
     {
       "id": "etfxjj",
@@ -1553,7 +1613,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.12
+      "score": 6.21
     },
     {
       "id": "14ea2jm",
@@ -1568,7 +1628,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 8.11
+      "score": 5.2
     },
     {
       "id": "wawi9f",
@@ -1583,7 +1643,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.07
+      "score": 5.18
     },
     {
       "id": "1vmmgt",
@@ -1598,7 +1658,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.06
+      "score": 6.17
     },
     {
       "id": "j4ni8z",
@@ -1613,7 +1673,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 11.06
+      "score": 8.17
     },
     {
       "id": "1wiiock",
@@ -1629,7 +1689,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 11.03
+      "score": 8.16
     },
     {
       "id": "1jhepvp",
@@ -1644,7 +1704,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 11.03
+      "score": 8.16
     },
     {
       "id": "6ky5hf",
@@ -1659,7 +1719,7 @@
       "image": "",
       "snippet": "",
       "category": "robotics",
-      "score": 10.02
+      "score": 7.15
     },
     {
       "id": "j8jmgq",
@@ -1674,7 +1734,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9.01
+      "score": 6.15
     },
     {
       "id": "fga34j",
@@ -1689,7 +1749,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 9
+      "score": 6.14
     },
     {
       "id": "112e3rv",
@@ -1704,7 +1764,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 7.97
+      "score": 5.13
     },
     {
       "id": "1shruav",
@@ -1719,7 +1779,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.97
+      "score": 8.12
     },
     {
       "id": "vmqy69",
@@ -1734,7 +1794,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.96
+      "score": 7.12
     },
     {
       "id": "ixql2y",
@@ -1749,7 +1809,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.96
+      "score": 6.12
     },
     {
       "id": "e17dx4",
@@ -1764,7 +1824,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.96
+      "score": 7.12
     },
     {
       "id": "1qqaj6r",
@@ -1780,7 +1840,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 10.94
+      "score": 8.11
     },
     {
       "id": "yglfcf",
@@ -1795,7 +1855,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 7.89
+      "score": 5.08
     },
     {
       "id": "wfjyf6",
@@ -1810,7 +1870,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.83
+      "score": 7.05
     },
     {
       "id": "4p6zyx",
@@ -1825,7 +1885,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 7.8
+      "score": 5.04
     },
     {
       "id": "ekzyg1",
@@ -1840,7 +1900,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 7.79
+      "score": 5.03
     },
     {
       "id": "1d1lbka",
@@ -1855,7 +1915,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 7.73
+      "score": 5
     },
     {
       "id": "19qorf2",
@@ -1870,7 +1930,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 7.68
+      "score": 4.98
     },
     {
       "id": "1viphtt",
@@ -1885,7 +1945,7 @@
       "image": "",
       "snippet": "",
       "category": "neuro",
-      "score": 9.63
+      "score": 6.95
     },
     {
       "id": "a9ur93",
@@ -1900,7 +1960,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 9.6
+      "score": 6.93
     },
     {
       "id": "jvjy4l",
@@ -1915,7 +1975,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 7.58
+      "score": 4.92
     },
     {
       "id": "1ujz1me",
@@ -1930,7 +1990,7 @@
       "image": "",
       "snippet": "",
       "category": "ai",
-      "score": 9.58
+      "score": 6.92
     },
     {
       "id": "1urvjg8",
@@ -1945,7 +2005,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 7.47
+      "score": 4.87
     },
     {
       "id": "aqz322",
@@ -1960,7 +2020,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.46
+      "score": 6.86
     },
     {
       "id": "dxf9va",
@@ -1975,7 +2035,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 7.41
+      "score": 4.83
     },
     {
       "id": "1r03vn3",
@@ -1993,7 +2053,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 14.4
+      "score": 11.83
     },
     {
       "id": "kzxlmy",
@@ -2008,7 +2068,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 7.36
+      "score": 4.81
     },
     {
       "id": "1cteum5",
@@ -2023,7 +2083,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.35
+      "score": 5.8
     },
     {
       "id": "18lgr6j",
@@ -2038,7 +2098,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 7.35
+      "score": 4.8
     },
     {
       "id": "f3yu92",
@@ -2053,7 +2113,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 8.34
+      "score": 5.8
     },
     {
       "id": "ow1jwa",
@@ -2068,7 +2128,7 @@
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 9.28
+      "score": 6.76
     },
     {
       "id": "10nv47p",
@@ -2083,7 +2143,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 9.27
+      "score": 6.76
     },
     {
       "id": "1cmhttu",
@@ -2099,7 +2159,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 10.27
+      "score": 7.76
     },
     {
       "id": "1mu8ou3",
@@ -2114,7 +2174,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.25
+      "score": 5.75
     },
     {
       "id": "r9g28i",
@@ -2129,7 +2189,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 7.22
+      "score": 4.73
     },
     {
       "id": "icznnl",
@@ -2144,7 +2204,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 8.17
+      "score": 5.71
     },
     {
       "id": "1l7q2pr",
@@ -2159,7 +2219,7 @@
       "image": "",
       "snippet": "",
       "category": "connectivity",
-      "score": 7.14
+      "score": 4.69
     },
     {
       "id": "gskvaj",
@@ -2174,7 +2234,7 @@
       "image": "",
       "snippet": "",
       "category": "business",
-      "score": 8.13
+      "score": 5.68
     },
     {
       "id": "1w4clj8",
@@ -2189,7 +2249,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 8.62
+      "score": 6.18
     },
     {
       "id": "1uhpogr",
@@ -2204,67 +2264,7 @@
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 7.12
-    },
-    {
-      "id": "f90yod",
-      "title": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORV9qS2tha2prQWY5eEkzTzU1clY1MlhGek51VHRoalN2cF9PZWRISU5vbkU1eXBYNm1OVGM3NTc2MXdQSUJlM3hWdXExZXJnamhFbEEzS3pvakVXMGdJbUxYSFhsNFV6eERMOTdjX0Q3ZVhRUE0tWUhpeE16eVN0QlV3YVE4ZUJ6Y29SdHMtUE42cklETURNbFpCVExmWWdXM2dEQmZnazF2VVlKWUlHb19iRzhENmlsQlF3akNGMV9rdHFMMkdDb1BLRldKcU14aC1HWkR0Yw?oc=5",
-      "source": "WKMG",
-      "sources": [
-        "WKMG"
-      ],
-      "date": "2026-12-25T02:17:43.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 7.08
-    },
-    {
-      "id": "1gj1s3z",
-      "title": "Fuel Leak Halts Launch Countdown for SpaceX’s Super-Sized Starship",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkswcmRwclFOWjEyZ1ozYl80U05udWlhSXY3MGtDT3M1QS0zbzhWNjZjaWZUT2FrY0JVdWZwWHF5V0UyVHdhNXpHMFBIdG4yTWNHdllpYTdPcl9LdFkzRGlRQWx2LTZjU2JWYVNIbnpJN2ZybGxkWXRKaXhBU3g0VGNsdVhVNTl5eGtOLV9lQi1mdjc1VGtfeEdhbWFtR2RTMkVmSHphU19zdlhzb3hENDlmbXlJZw?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "sources": [
-        "ASHARQ AL-AWSAT English"
-      ],
-      "date": "2026-12-25T02:04:46.000Z",
-      "firstSeen": "2026-12-26T02:39:32.150Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 9.05
-    },
-    {
-      "id": "1bzpibr",
-      "title": "What Robotics Experts Think of Tesla’s Optimus Robot",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdW5uUnIxVjNDdFByVEhZWDFkUURPSUV0Qnl5aTE4aW1PNUloWlRKMXE3MGszUi1fclNkQXBvNlVtbGp5R1QtTjQtWm5CdVhpdWluWjZKT0g1S050QVpaalZfaEd2RC1NVU16RDk3eW1wcW8zX2doOF93SHoyeVVoVkhRSWFEN0lfdmMxUjJkdDZzc2lCZ3NQMjlOdlN3X3JjMmpLYThEakMxMWUwakVQRjNrLTdzRkxfMlFsR2hqcGVfZjFLbFhjNkNqc2ZGWmxWby1nM0Yxc1IxS1JMT2x4Z09iWmhJa1EzeDFva1Y1MnVGMkRKekNRdzVZM2t2LWJaZGpPb1c1bTFRM1VMMTFIZFpLa3hwUQ?oc=5",
-      "source": "IEEE Spectrum",
-      "sources": [
-        "IEEE Spectrum"
-      ],
-      "date": "2026-12-25T01:58:31.000Z",
-      "firstSeen": "2026-12-26T02:39:32.150Z",
-      "image": "",
-      "snippet": "",
-      "category": "robotics",
-      "score": 7.04
-    },
-    {
-      "id": "l0t315",
-      "title": "tesla-fsd-15-2-spot-selection",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVdQaDI0S0Q2eXRMbDZ2VEFNSHgxUnZFV0hhVDNSRVR0ME5TNkFncWsxeC1BMlA5Z0liMk5ROWJ2TUJ3SHR1NHlOVV9uVGNBWVF5YTZrWXhobmxjVVJnOUJjUzBDaVlCSGxVcHRPZkNxTkpLUnNhOW4tMTRvN0pkYk1qZmdCNzhLTXNkRVRrelJMTXBILWhUaDlmWjZESUpjRF9kR0RDVVg3Ymt2NVZYdDlYUG1KM09SUzIxLVQxbGtFeGZRTlU4?oc=5",
-      "source": "Teslarati",
-      "sources": [
-        "Teslarati"
-      ],
-      "date": "2026-12-25T01:58:27.000Z",
-      "firstSeen": "2026-12-25T02:46:42.341Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 8.54
+      "score": 4.68
     }
   ]
 }

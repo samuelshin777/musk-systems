@@ -1,9 +1,9 @@
 # Musk Systems — Elon Musk achievements, projects and daily news
 
-> Unofficial fan tribute that documents Elon Musk's achievements and tracks his current projects (SpaceX, Starship, Starlink, Tesla, Optimus, Cybercab, xAI/Grok, Neuralink, The Boring Company). A new daily edition is generated automatically (DAILY 07:47 KST). Last update: 2026-12-26T02:39:32.150Z.
+> Unofficial fan tribute that documents Elon Musk's achievements and tracks his current projects (SpaceX, Starship, Starlink, Tesla, Optimus, Cybercab, xAI/Grok, Neuralink, The Boring Company). A new daily edition is generated automatically (DAILY 07:47 KST). Last update: 2026-12-27T01:56:57.068Z.
 
 ## Today's briefing
-143 stories (last 24h). Most active frontier: Starlink. Top story: Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony.
+4 stories (last 24h). Most active frontier: Tesla. Top story: Tesla Tap to Go first look shows drivers picking a Supercharger stall.
 
 
 ## Main pages
@@ -17,6 +17,10 @@
 - Machine-readable data: https://elonmusksystem.com/data/news.json, https://elonmusksystem.com/data/briefing.json, https://elonmusksystem.com/data/projects.json, https://elonmusksystem.com/data/hashtags.json
 
 ## Latest headlines (links go to original publishers)
+- 2026-12-26 [Tesla] Tesla Tap to Go first look shows drivers picking a Supercharger stall — Teslarati: https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/
+- 2026-12-26 [xAI & Grok] Tesla FSD turns Grok into a professional chauffeur and adds garage orientation — Teslarati: https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/
+- 2026-12-26 [Starlink] SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays — Spaceflight Now: https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/
+- 2026-12-26 [Tesla] Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements — Teslarati: https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/
 - 2026-12-26 [Tesla] Tesla Teases FSD v15.2 Reality View Tap-to-Park With a Flip-to-Back-In Hologram — With No Release Date Yet — AutoSpies: https://news.google.com/rss/articles/CBMibkFVX3lxTE55ZkhqYXhJSVR0cG5BZVozYnBkbFRXMHVOUmZIU0lhZHZITGF1RTVKQnNFT0piVU1hRkhYazM5dWt4dXBnUHVzeVZ5SjFjbWNRMnZGOFhIdXFKVFYyN292U2syeERzZTNKTnRIdW9R?oc=5
 - 2026-12-26 [Business] Elon Musk’s $20 Billion Christmas Gift: Giving America’s Children a Stake in the Future — Hoosier Enquirer: https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVdBYnd4TUJweGpjeGhIRHlUMWh4VWFhQVUxX3U3Tm5CY2FmaHd5eDQ2MzBlWXlncWNyN2pQQWgxZUxNYmk5STVGWHdJYWRVbjItTDZYa2FnUHpRcnpLMU9zbUpDZE01TllEUVFFQU41LS1WTUNpbndHRTR4MWJENGhCNXdqbC00NFFBY09XVWpTeWFrbU5aRW5lVlRTbmMwUXRPMjlyMmNJdGlxZnU3dGF5cmZmcUlzTGc4dkVfZw?oc=5
 - 2026-12-26 [xAI & Grok] SpaceX says new AI software can train a model twice Grok 4.8’s size in about 20 days — Crypto Briefing: https://news.google.com/rss/articles/CBMidEFVX3lxTFBPRGhtZ2dKbGNJeXBpQUZVcnpRUEU1Znk3b0VfYkd5alRGd3U5N05oRmJ4ZFJiX1VUTEJDQ0NpV19pVUtMMHRPTjZLSjNIeXJPZTM4TFU2VURZMDVqMWsyLURRcjkwcnVpenlqdEg4LUFyOEdN?oc=5
@@ -33,10 +37,6 @@
 - 2026-12-25 [Tesla] Tesla Robotaxi vs Waymo: A Waymo Week Is 2.3x Tesla’s Miles — FourWeekMBA: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNMUDhaaVUwcXE0TXVCZ2ZJM2ZRMHVZQ1VTM2c2RjJZYWk3dkxOVkFCTEtFX2R3SWlJUThCRGk5ZnBpVjVtekFKQ2owRC1qcWhPT3pzMV9XUVlwQVZYMTBjb005ejlCY1l6bTR3VnhmLW5QbTkzRXFFVHRwNkVQaGNuVXhSWTRRT1pv?oc=5
 - 2026-12-25 [Starlink] SoftBank Partners with SpaceX for Starlink Mobile V2: 20x Performance Boost Brings High-Speed Internet and Voice Calls to Dead Zones — mashdigi.com: https://news.google.com/rss/articles/CBMickFVX3lxTE10UUpsQWZxQXhmaVYyUmI5SjRwekhyaXM5TkVBZVZ6Z3RxSmoxazBoU29OamxULWJ6NTZQMjZsYXNBTGo4Y2M1RHFCaTVBN3Z4MHlBNlpzRUFyck00WjZfRnQtZVNfMTlWWUJOR2lRU3F3UQ?oc=5
 - 2026-12-25 [Business] Musk Says Implant To Help The Blind See Is Ready, But One Hurdle Remains — The Daily Wire: https://news.google.com/rss/articles/CBMipAFBVV95cUxOSGdTVG1ZV0JGaVpUVGVzUTVHOEJzOTJTcHhra0doeWFlX0hMUFN1eThaM1YwWUl3c3IxWlpSLUN0cVVZX2FvdU1fbmZwbUlNVUdqR3JMVHJod0tBa1JZRkxhMDlFZjZEdHJndWwyRjBVZ3JBc0liSUdjaFdGTnpyY0todzUyQmpEQ1hYNzBublFCZl83NW1qTktIZTBFZW1TMTVTRA?oc=5
-- 2026-12-25 [Starlink] Starlink Takes 176 Kazakh Villages, 5.5x OneWeb in 2026 — FourWeekMBA: https://news.google.com/rss/articles/CBMigwFBVV95cUxPejFKZjBJY2pCelNEcTZneW1hQWdObkI1eFpvSU9ndVNTWm5HV0RkRXR2WlU2Y2gzUFkySGhUbFdvRTJhU1RsNy1IZ01ZZHlnQjVfdG93bUoxRUFxX05rOUljV3piY2JtX3VISy1rLXd0UVJIelVMTHJHQUJUQUQ4VUpERQ?oc=5
-- 2026-12-25 [xAI & Grok] Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run — CEO Economy: https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5
-- 2026-12-25 [Business] Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas — Yahoo Finance: https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDkyV0VNbFR1clNwRkExZklkNHRjbk1iejJ0aHJfcy0zcExaVGptMUJFSk5xOE5XM21NNWhlbWJ3RWNJWFlpVlJNdENYY0VKWkx1a1Y1dGVNZlFSc1I4bzdTQjZDdjZLUVUteDg2NWtVV0RqRmlsc19fdHpvVV81cTBRYkFtdjd0ZERBS1luX3RyS2MwM2t4RWpvcGFYWGo1SkxF?oc=5
-- 2026-12-25 [Starlink] SpaceX Wins Starlink Mobile Patent: What It Means for Phones — Tesla North: https://news.google.com/rss/articles/CBMieEFVX3lxTE1sbU9CZm1PblVnQmRIa0FhaDJwM1dYaVlnNFpEQmpoT0pacmtiNy1jR0RzNlNQR3JuMFJlUDZzdDRvaGxnemw4RmwwVE5XNkk0WVVEZVhrQmQyZkV3Y2lEd05OZk5GejRydVp2QldiZDJFODVYWDhTNA?oc=5
 
 ## Projects in motion
 - Starship (SpaceX) — TESTING: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate
@@ -47,7 +47,7 @@
 - Grok & orbital compute (SpaceX · xAI) — SHIPPING: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series
 
 ## Topics and hashtags (auto-generated from site text and headlines)
-#SpaceX #Tesla #ElonMusk #Starlink #Starship #Robotics #Neuralink #Grok #xAI #SatelliteInternet #TowerCatch #Robotaxi #Cybercab #FSD #SpaceExploration #Optimus #SpaceXIPO #SuperHeavy #Nasdaq #HumanoidRobot #BrainComputerInterface #SpaceXDragon #TSLA #FutureTech #MuskSystems
+#SpaceX #Tesla #ElonMusk #Starlink #Starship #Grok #FSD #Robotics #Neuralink #Cybercab #SatelliteInternet #xAI #SpaceExploration #TowerCatch #Optimus #Robotaxi #SpaceXIPO #Falcon9 #SuperHeavy #Nasdaq #HumanoidRobot #BrainComputerInterface #SpaceXDragon #TSLA #FutureTech
 
 ## Editorial note
 Independent, unofficial fan site. Not affiliated with or endorsed by Elon Musk, SpaceX, Tesla, xAI, X, Neuralink or The Boring Company. Not investment advice.
