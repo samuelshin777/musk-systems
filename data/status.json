@@ -1,26 +1,15 @@
 {
   "engine": "v2",
-  "lastRun": "2026-12-27T01:56:57.068Z",
+  "lastRun": "2026-12-28T02:25:18.135Z",
   "mode": "live",
   "ok": true,
   "editionKept": false,
-  "sourcesOk": 7,
+  "sourcesOk": 17,
   "sourcesTotal": 17,
-  "failed": [
-    "Google News · SpaceX Starship",
-    "Google News · Elon Musk",
-    "Google News · Starlink",
-    "Google News · SpaceX Falcon launch",
-    "Google News · Tesla Optimus",
-    "Google News · xAI Grok",
-    "Google News · Tesla Robotaxi OR Cybercab OR FSD",
-    "Google News · Neuralink",
-    "NASASpaceflight",
-    "Google News · The Boring Company"
-  ],
-  "newItems": 4,
+  "failed": [],
+  "newItems": 150,
   "totalItems": 150,
-  "nextRun": "2026-12-27T22:47:00.000Z",
+  "nextRun": "2026-12-28T22:47:00.000Z",
   "scheduleLabel": "DAILY 07:47 KST",
   "staleAfterHours": 26
 }

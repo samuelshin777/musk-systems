@@ -1,122 +1,127 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "windowLabel": "LAST 24H",
-  "total": 4,
+  "total": 150,
   "counts": {
-    "mobility": 2,
-    "ai": 1,
-    "connectivity": 1
+    "mobility": 47,
+    "ai": 31,
+    "space": 28,
+    "connectivity": 30,
+    "business": 12,
+    "robotics": 2
   },
   "topStory": {
-    "id": "1rr5kn8",
-    "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
-    "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
-    "source": "Teslarati",
+    "id": "y3k8w5",
+    "title": "SpaceX Advances Starship as Investors Weigh Its 2.11 Trillion Valuation",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WeFhhN3Zmdy1OYUxQN3U5TTB5eVZZTnF4QzE1U3NrY2syVHR3clNta2lTMUlJbUJWNEVhX3ZsQnQyc195bGVWX1Q5WUJKYWtaYWVXN19VaE05empCMjBiV3J1T1c0Y012RlNZbzdzNDZGQ0pQT1E?oc=5",
+    "source": "BeritaJejaring.co.id",
     "sources": [
-      "Teslarati"
+      "BeritaJejaring.co.id",
+      "cwibc.co.id",
+      "Peradaban.id",
+      "bsinews.id",
+      "Demokratis.co.id"
     ],
-    "date": "2026-12-26T22:50:01.000Z",
-    "firstSeen": "2026-12-27T01:56:57.068Z",
-    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-    "snippet": "Teslarati has shared a first look at Tesla Tap to Go being used to pick a Supercharger stall with Full Self-Driving (Supervised) v15.2. In a video posted on X on Saturday morning,…",
-    "category": "mobility",
-    "score": 14.67
+    "date": "2026-12-27T22:25:00.000Z",
+    "firstSeen": "2026-12-28T02:25:18.135Z",
+    "image": "",
+    "snippet": "",
+    "category": "space",
+    "score": 18.95
   },
   "topList": [
     {
-      "id": "1wqsm5k",
-      "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-      "source": "Spaceflight Now",
+      "id": "amsacj",
+      "title": "SpaceX Advances Starship as Capital Spending Risks Grow",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbmMwMU5lOXAyQVlKSDN6Tk9VYXpEZUtRd2pDQ1M3VTA4VWhvYU42bE00VG5YWHpndEg5eWZaeThJUmdLcGtnYnlFUHpfMmdDQjA3UUlYSVFkdXRyRDM5eGJfeVZVUGo1WmNDa211aVBOZVNxd3EtZ2tn?oc=5",
+      "source": "BeritaJejaring.co.id",
       "sources": [
-        "Spaceflight Now"
+        "BeritaJejaring.co.id",
+        "Peradaban.id",
+        "Limapagi"
       ],
-      "date": "2026-12-26T16:07:23.000Z",
-      "firstSeen": "2026-12-27T01:56:57.068Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
-      "snippet": "A SpaceX Falcon 9 rocket soars away from Vandenberg Space Force Base during the Starlink 15-21 mission on Dec. 26, 2026. Image: SpaceX Update Dec. 26, 7:57 p.m. EST (0057 UTC): SpaceX…",
-      "category": "connectivity",
-      "score": 14.61
-    },
-    {
-      "id": "1r03vn3",
-      "title": "Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWY1ZnFna0tYYmZKMk5LTGp5V1hMd2hWYXpqZktNc24wQkd5UmxLbnllXzJIYlk0OXlJYWhYRVpHN1FISGQ4YnVGdmVNZEVBZzZ0cHZUakZabUdQNEVLNnlrODBKbXRsazdHVnVpMG9BME5UU3JSandOb0JZeFdPWklDNlZfd3NxYzhqNVZMV05hdw?oc=5",
-      "source": "DroneXL",
-      "sources": [
-        "DroneXL",
-        "shattered.io",
-        "ClashReport",
-        "NewsCord"
-      ],
-      "date": "2026-12-25T04:29:00.000Z",
-      "firstSeen": "2026-12-26T02:39:32.150Z",
+      "date": "2026-12-28T00:47:01.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
       "image": "",
       "snippet": "",
-      "category": "connectivity",
-      "score": 11.83
+      "category": "space",
+      "score": 15.56
     },
     {
-      "id": "1831zmt",
-      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
-      "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+      "id": "1w6ulcv",
+      "title": "Tesla Delivers First Cybercab and Demonstrates Driverless Operation",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbVBGNlR5SVhCbFU2S2dVclZXbTBwUnIteF83Wl96WFpjZUhXQVB0MnVSa1lvRHFOTUtuTVZjRVNFVS1zZlFxLWxLcEhtbHk1OWxtVHduaTNaQTJ3UW5SeHU3QnJLbElmeEZOVVRlNkJBUQ?oc=5",
+      "source": "Peradaban.id",
+      "sources": [
+        "Peradaban.id"
+      ],
+      "date": "2026-12-28T02:12:41.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.94
+    },
+    {
+      "id": "1b7yyav",
+      "title": "SpaceX Advances Starship Reuse as Analysts Flag Funding Risks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNOUpHWXBXWC1Wb3JVVDA5X3ZINko4RUs3SG1RdzhuWWs1Nm40bjZrVEpjbjNwUFMxcEZJcXFiSVlMbmVBakNpdldrdDAyalNZVDkzdjZRVVV4cGRVcUhXQVZnMThxSFVXVVQ0Yk1yLWM?oc=5",
+      "source": "Demokratis.co.id",
+      "sources": [
+        "Demokratis.co.id",
+        "cwibc.co.id"
+      ],
+      "date": "2026-12-28T00:48:19.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 13.56
+    },
+    {
+      "id": "fzexrj",
+      "title": "Tesla Model 3 Design Studio expected in June, \"Founders Series\" will go to employees first",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VmVjQmZZOV9OTHNpbE4zLTBNaXdEWjBkcDZLN0hhNUZIUEFZcGdkbEk4a2dKZEpldk9rYVFJUWhXTjByTUtpZ2t3bVNodXUyay1Id2lfaWRDOWRmWFdfSFpHU1dKYkxKcDE1cUdDSmtHNkd6Vnc?oc=5",
       "source": "Teslarati",
       "sources": [
         "Teslarati"
       ],
-      "date": "2026-12-26T16:56:27.000Z",
-      "firstSeen": "2026-12-27T01:56:57.068Z",
-      "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-v15-2-start-self-driving-grok-release-notes.jpg",
-      "snippet": "Tesla has started rolling out Full Self-Driving (Supervised) v15.2, and the update lets drivers talk to Grok much like they would talk to a professional chauffeur. Elon Musk wrote on X…",
-      "category": "ai",
-      "score": 11.29
+      "date": "2026-12-27T18:38:48.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.56
     },
     {
-      "id": "1bisz00",
-      "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVG9OX21mdUwwaTktM25OTUhLaHZTYnJhcXZxWVFZSzJtVndXNFlnWFpmVElrMjg4ZXVrRFhBclBmUmlVMEdkV3VGcTVoZW4zSHZXemtZZGdzQU9LaTJJcnQtSzlkTUgwQTVncXI2M1pPT0pSczY3SDZNMWltVHU0MzZGOWFpVWxEa0I5bGNCQ3hHUERCQ2pOb0syVWw?oc=5",
+      "id": "htxma2",
+      "title": "Tesla FSD approval status in Japan",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uZC1rRXZic0JLbDdmd2locDhpZ1RWYmlkZG5Mc2ZxYUt2OURLNzRKOW5laXE0a2N0S0dxNWlJWW14VWI2MTFmc19VQVdEV3FMNTZnUkQ4R0E0NVVZSmtHUjQwZDRQdUFmRlFTei1rTk1fUVVY?oc=5",
+      "source": "Startup Fortune",
+      "sources": [
+        "Startup Fortune"
+      ],
+      "date": "2026-12-28T00:17:41.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.43
+    },
+    {
+      "id": "e4cmq1",
+      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "Yahoo Finance",
-        "The Globe and Mail"
+        "Yahoo Finance"
       ],
-      "date": "2026-12-25T17:07:17.000Z",
-      "firstSeen": "2026-12-26T02:39:32.150Z",
+      "date": "2026-12-27T22:20:36.000Z",
+      "firstSeen": "2026-12-28T02:25:18.135Z",
       "image": "",
       "snippet": "",
-      "category": "mobility",
-      "score": 10.52
-    },
-    {
-      "id": "1eix2t1",
-      "title": "Tesla’s new $29,990 car comes with an expensive catch",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGRKTnluOEgyLVFUZWNhWUMwR2g2YXQ5ODNOZ2ltd2ZxeXFqcGs2aFpyd2RzbTI3NHBXWGxiLXI1cTlhX1BPUTF1M0plSHA2WHRMRk40N0RWaXJvTWJOSEo4ekFVVTBMd1VPd0hJZHhpNEFPY0xNbUFycWpaQmNYZ1VXbnF0YTUtX1NsbU0tNVhKWDExampyWGxzNnM2dlJkNUxyZGMwSzdhX1k?oc=5",
-      "source": "TheStreet",
-      "sources": [
-        "TheStreet",
-        "AOL.com"
-      ],
-      "date": "2026-12-25T16:03:00.000Z",
-      "firstSeen": "2026-12-26T02:39:32.150Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 9.9
-    },
-    {
-      "id": "z8xc62",
-      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
-      "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
-      "source": "Teslarati",
-      "sources": [
-        "Teslarati"
-      ],
-      "date": "2026-12-26T07:12:59.000Z",
-      "firstSeen": "2026-12-27T01:56:57.068Z",
-      "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-autonomous-vehicle-japan-standards.jpg",
-      "snippet": "Japan is removing one of the biggest hardware barriers standing in the way of vehicles like the Tesla Cybercab. On December 25, 2026, Japan’s Ministry of Land, Infrastructure, Transport and…",
-      "category": "mobility",
-      "score": 9.44
+      "category": "ai",
+      "score": 13.43
     }
   ],
   "trending": [
@@ -124,14 +129,10 @@
     "SpaceX",
     "Starlink",
     "Grok",
-    "Cybercab",
-    "FSD"
+    "FSD",
+    "Cybercab"
   ],
   "spark": [
-    {
-      "date": "2026-12-14",
-      "total": 69
-    },
     {
       "date": "2026-12-15",
       "total": 150
@@ -182,9 +183,13 @@
     },
     {
       "date": "2026-12-27",
-      "total": 0
+      "total": 136
+    },
+    {
+      "date": "2026-12-28",
+      "total": 14
     }
   ],
-  "summary": "4 stories (last 24h). Most active frontier: Tesla. Top story: Tesla Tap to Go first look shows drivers picking a Supercharger stall.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: SpaceX Advances Starship as Investors Weigh Its 2.11 Trillion Valuation.",
   "editor": null
 }
