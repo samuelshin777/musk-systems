@@ -1,142 +1,136 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
+    "space": 33,
+    "connectivity": 34,
+    "ai": 20,
     "mobility": 47,
-    "ai": 31,
-    "space": 28,
-    "connectivity": 30,
     "business": 12,
-    "robotics": 2
+    "robotics": 3,
+    "neuro": 1
   },
   "topStory": {
-    "id": "y3k8w5",
-    "title": "SpaceX Advances Starship as Investors Weigh Its 2.11 Trillion Valuation",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WeFhhN3Zmdy1OYUxQN3U5TTB5eVZZTnF4QzE1U3NrY2syVHR3clNta2lTMUlJbUJWNEVhX3ZsQnQyc195bGVWX1Q5WUJKYWtaYWVXN19VaE05empCMjBiV3J1T1c0Y012RlNZbzdzNDZGQ0pQT1E?oc=5",
-    "source": "BeritaJejaring.co.id",
+    "id": "6usw3r",
+    "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+    "url": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
+    "source": "Teslarati",
     "sources": [
-      "BeritaJejaring.co.id",
-      "cwibc.co.id",
-      "Peradaban.id",
-      "bsinews.id",
-      "Demokratis.co.id"
+      "Teslarati",
+      "BASENOR"
     ],
-    "date": "2026-12-27T22:25:00.000Z",
-    "firstSeen": "2026-12-28T02:25:18.135Z",
-    "image": "",
-    "snippet": "",
-    "category": "space",
-    "score": 18.95
+    "date": "2026-12-29T01:50:03.000Z",
+    "firstSeen": "2026-12-29T04:25:45.549Z",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
+    "snippet": "The completed police report on the Dec. 15 Round Rock Cybercab crash in Texas, which involved an unoccupied vehicle, lists “changed lane when unsafe” as the only contributing factor,…",
+    "category": "mobility",
+    "score": 16.8
   },
   "topList": [
     {
-      "id": "amsacj",
-      "title": "SpaceX Advances Starship as Capital Spending Risks Grow",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbmMwMU5lOXAyQVlKSDN6Tk9VYXpEZUtRd2pDQ1M3VTA4VWhvYU42bE00VG5YWHpndEg5eWZaeThJUmdLcGtnYnlFUHpfMmdDQjA3UUlYSVFkdXRyRDM5eGJfeVZVUGo1WmNDa211aVBOZVNxd3EtZ2tn?oc=5",
-      "source": "BeritaJejaring.co.id",
+      "id": "1by34cs",
+      "title": "SpaceX Achieves 'Double Catch' of Starship",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTdKN2YyR1pub3BHTVBEUF9VSnBuM3c5VGRUYW51eHNRdFFXTGdWSUpTVU5iM3hHT1BTcTM5WU04Zk5KX3BzUlZUc3NaV1hDYTdqdnZIdFNiSXUycWZIOTRVUHBNY1daTkdxd1FyVG1Rc0xVVHduSzd1ZWxrbTV0Mm4wRFZhdGNxMVlkUmZmaVRPdw?oc=5",
+      "source": "BBC",
       "sources": [
-        "BeritaJejaring.co.id",
-        "Peradaban.id",
-        "Limapagi"
+        "BBC"
       ],
-      "date": "2026-12-28T00:47:01.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "date": "2026-12-29T01:14:07.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.56
+      "score": 16.15
     },
     {
-      "id": "1w6ulcv",
-      "title": "Tesla Delivers First Cybercab and Demonstrates Driverless Operation",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbVBGNlR5SVhCbFU2S2dVclZXbTBwUnIteF83Wl96WFpjZUhXQVB0MnVSa1lvRHFOTUtuTVZjRVNFVS1zZlFxLWxLcEhtbHk1OWxtVHduaTNaQTJ3UW5SeHU3QnJLbElmeEZOVVRlNkJBUQ?oc=5",
-      "source": "Peradaban.id",
+      "id": "1o8pdqh",
+      "title": "US judge closes Musk, Tesla fund created through SEC settlement",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGIzNDcwd3hETnFiY0tBMW5Mb0p2VWk3V251QzBocTVIRS05N1Rlb1VXOWdNSWR1Qzl6bVFWODRleFJTbHFDbXBtWHVuSVFlcG4wQXVyVzQ0MFdvV253dnd1aGJ5RGhTVlFUMjRMdWZrNW9l?oc=5",
+      "source": "Idaho Statesman",
       "sources": [
-        "Peradaban.id"
+        "Idaho Statesman",
+        "The Lufkin Daily News",
+        "Investing.com"
       ],
-      "date": "2026-12-28T02:12:41.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "date": "2026-12-28T23:32:53.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 13.94
+      "score": 15.73
     },
     {
-      "id": "1b7yyav",
-      "title": "SpaceX Advances Starship Reuse as Analysts Flag Funding Risks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNOUpHWXBXWC1Wb3JVVDA5X3ZINko4RUs3SG1RdzhuWWs1Nm40bjZrVEpjbjNwUFMxcEZJcXFiSVlMbmVBakNpdldrdDAyalNZVDkzdjZRVVV4cGRVcUhXQVZnMThxSFVXVVQ0Yk1yLWM?oc=5",
-      "source": "Demokratis.co.id",
+      "id": "9lihhq",
+      "title": "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNd0xiejNlM0xtQy1SZDl5LVd6RlEyeXBfUW9WbW9UU2drX1RSZzk0Tk1ta3I1b0Z0NGFFLVowcjQ4TmxtaFJ2RC1BYVBfN0lNMlBBMTRKX1VMekNjN20xU2dRSElTQ3Z2dHkyYXFib2VtdVVJVkhVZFZiajRqWXpzT2d2TW1nVVZ1SzFoc0tKd2laaW5wUEJGX1pnQ043aVZwVjN1X1oxRi1salhXajRPSFpSRUVlenhxdWd3VkhXY3BySGNzbmJTY1MzTU1WYTdlUHlJUmotRGRGYnNHMmdIZ0prUkZrbHdMSDdkT2I4dURGbjQ0QkMwdVdHSUthOThYZDZVU2QyQ3JzWFIwdGhhenhaRlBSWTJ3Y2EtNdIBogJBVV95cUxOUzdPUmh4MkJkb04xNGMycjFoVzE3V0xfaVhTTllibXdBYTNBdEs2NHdaeU54dUNveHZ3WWJ1UFg4d1dNMHpLRHFoZXYzVHE3MGVyTFBnbFNaN1dRaUpsVVp5ZEUtVUlNX09JVjNBNnhleWh1U0ZEemtnQXNsY3VScDBvSGlaWFpSR1N3Q1JOR2d4UERrUzJqY3JWeV8zd2ZqSG54VlBlYjBWLWs4N1UwR0s3YVZQMEthQWM2eVQzZnB0SVl1REZzY0VQejc0NTRuZm9mdHZOUVl0cmRtcjZvOFF1eXRDaUxRajd2Qk9zRTg2d3lNNHpzTHFVd2trZ2JiSUpVZzhNaDdxUmlIWS1hOUlKZ3FIS0x0NGhZQjNYX2pZUQ?oc=5",
+      "source": "Asianet Newsable",
       "sources": [
-        "Demokratis.co.id",
-        "cwibc.co.id"
+        "Asianet Newsable",
+        "Stocktwits"
       ],
-      "date": "2026-12-28T00:48:19.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "date": "2026-12-28T21:37:00.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 13.56
+      "score": 15.28
     },
     {
-      "id": "fzexrj",
-      "title": "Tesla Model 3 Design Studio expected in June, \"Founders Series\" will go to employees first",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VmVjQmZZOV9OTHNpbE4zLTBNaXdEWjBkcDZLN0hhNUZIUEFZcGdkbEk4a2dKZEpldk9rYVFJUWhXTjByTUtpZ2t3bVNodXUyay1Id2lfaWRDOWRmWFdfSFpHU1dKYkxKcDE1cUdDSmtHNkd6Vnc?oc=5",
-      "source": "Teslarati",
-      "sources": [
-        "Teslarati"
-      ],
-      "date": "2026-12-27T18:38:48.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 13.56
-    },
-    {
-      "id": "htxma2",
-      "title": "Tesla FSD approval status in Japan",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uZC1rRXZic0JLbDdmd2locDhpZ1RWYmlkZG5Mc2ZxYUt2OURLNzRKOW5laXE0a2N0S0dxNWlJWW14VWI2MTFmc19VQVdEV3FMNTZnUkQ4R0E0NVVZSmtHUjQwZDRQdUFmRlFTei1rTk1fUVVY?oc=5",
-      "source": "Startup Fortune",
-      "sources": [
-        "Startup Fortune"
-      ],
-      "date": "2026-12-28T00:17:41.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 13.43
-    },
-    {
-      "id": "e4cmq1",
-      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWQwVnlOZUNoaWI1ckw5ZVlNR08yckN3LW9zZ0hfajNSU29YWGkxWEtyc1c2NlliSFpPOTZZbktvX2lLbVpXRGRTWTE4SGZ5N3NFZW5MQVFaWmZ3QlI2b25JeEJ4WHBoYzE0OHozQTRmZVNrWHNLQXc5TG1OaTBMQ3Vlc2FpWTFm?oc=5",
+      "id": "lu7her",
+      "title": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlYTWF6SzFWWmxUdC03Sl9iTWtvV2hRcVVXZTRMdHF2RWd6WVVrS0FlaUdxSWdORGhQaXdobDRZcXhSeFpwNHB2ZmFka2FQR0J6UnRWcHZoTnpzN0Zzbl9ieTA3dGtHNjFLQTM5ZTAyeHp2LUZhcHMxQWtxcnZnS3pVYVVXczdocnJwWA?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Yahoo Finance"
       ],
-      "date": "2026-12-27T22:20:36.000Z",
-      "firstSeen": "2026-12-28T02:25:18.135Z",
+      "date": "2026-12-28T21:26:23.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 13.43
+      "category": "mobility",
+      "score": 14.74
+    },
+    {
+      "id": "1yyvzxv",
+      "title": "Musk: Starship Will Outlaunch All of Earth's Rockets Combined in 3-4 Years",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUo0Q1JoYWZSZjNXUEpSUlczQ0NUeXFRaGlBQklScmxGU1pnZ3c1SVZOdldKUXJuTXVCTUNpaUZMcWIyVU91RmFhVE1fd3VJUC1CTDlQN3NDdUlhTUNwZWU0WUszNnVDdzdRYVl0T20tZHVsOTdySXFsRnJZYzRJSTBDSVpJdU5qZlppakpVanVnNDV6TkFPeVZJU0VtUWRIMG4tT0MwUUdTemc?oc=5",
+      "source": "BASENOR",
+      "sources": [
+        "BASENOR"
+      ],
+      "date": "2026-12-29T02:27:51.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 14.47
+    },
+    {
+      "id": "q2nbbl",
+      "title": "Tesla (NASDAQ: TSLA) Cybercab Hits Austin Streets As FSD Subscribers Double And Q4 Delivery Test Looms",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTc3ZlB3TWlEQ1dBc21SUjFZd1ZidGlsYVhZTHVDaHNPTHE2YUtFWGVNVFBUdVFZWUJhZjRNR0xTUVFLbTZJOFpYUmE2MlZqOUg4MXFsczR6NGVGaE5YYWVhUVFobUlhNVZWSnFPcTROZFZGRjVOU19HUWZnYWpvQUhJVGVJRklkZVJBOU5LSFBLZm44aW05TG1sN3JhWmdaRDlhQUE3TDhrYmZHM3ppWVZZYk5za1FHRGpkdEJUUWxDamRIMWRhLVhNdk91a1FPUW9JQ3cwWGNHb3dxRlh2c1d3?oc=5",
+      "source": "Foreign Policy Journal",
+      "sources": [
+        "Foreign Policy Journal"
+      ],
+      "date": "2026-12-29T03:35:00.000Z",
+      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "image": "",
+      "snippet": "",
+      "category": "mobility",
+      "score": 13.77
     }
   ],
   "trending": [
     "Tesla",
-    "SpaceX",
     "Starlink",
-    "Grok",
+    "SpaceX",
+    "Starship",
     "FSD",
-    "Cybercab"
+    "Grok"
   ],
   "spark": [
-    {
-      "date": "2026-12-15",
-      "total": 150
-    },
     {
       "date": "2026-12-16",
       "total": 132
@@ -187,9 +181,13 @@
     },
     {
       "date": "2026-12-28",
-      "total": 14
+      "total": 110
+    },
+    {
+      "date": "2026-12-29",
+      "total": 40
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: SpaceX Advances Starship as Investors Weigh Its 2.11 Trillion Valuation.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: What the Round Rock Cybercab police report reveals about the barrier crash.",
   "editor": null
 }
