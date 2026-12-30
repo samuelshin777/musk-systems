@@ -1,140 +1,142 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "space": 33,
-    "connectivity": 34,
-    "ai": 20,
-    "mobility": 47,
-    "business": 12,
-    "robotics": 3,
-    "neuro": 1
+    "mobility": 46,
+    "ai": 23,
+    "space": 32,
+    "business": 15,
+    "connectivity": 27,
+    "neuro": 4,
+    "robotics": 3
   },
   "topStory": {
-    "id": "6usw3r",
-    "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
-    "url": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
-    "source": "Teslarati",
+    "id": "1d4v7zs",
+    "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
+    "source": "The New York Times",
     "sources": [
-      "Teslarati",
-      "BASENOR"
+      "The New York Times",
+      "Engadget",
+      "Axios",
+      "South China Morning Post",
+      "Law Commentary"
     ],
-    "date": "2026-12-29T01:50:03.000Z",
-    "firstSeen": "2026-12-29T04:25:45.549Z",
-    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
-    "snippet": "The completed police report on the Dec. 15 Round Rock Cybercab crash in Texas, which involved an unoccupied vehicle, lists “changed lane when unsafe” as the only contributing factor,…",
-    "category": "mobility",
-    "score": 16.8
+    "date": "2026-12-29T16:22:15.000Z",
+    "firstSeen": "2026-12-30T03:02:43.007Z",
+    "image": "",
+    "snippet": "",
+    "category": "business",
+    "score": 21.43
   },
   "topList": [
     {
-      "id": "1by34cs",
-      "title": "SpaceX Achieves 'Double Catch' of Starship",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTdKN2YyR1pub3BHTVBEUF9VSnBuM3c5VGRUYW51eHNRdFFXTGdWSUpTVU5iM3hHT1BTcTM5WU04Zk5KX3BzUlZUc3NaV1hDYTdqdnZIdFNiSXUycWZIOTRVUHBNY1daTkdxd1FyVG1Rc0xVVHduSzd1ZWxrbTV0Mm4wRFZhdGNxMVlkUmZmaVRPdw?oc=5",
-      "source": "BBC",
+      "id": "46ovhz",
+      "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "BBC"
+        "The Motley Fool",
+        "Yahoo Finance",
+        "AOL.com"
       ],
-      "date": "2026-12-29T01:14:07.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "date": "2026-12-29T18:36:51.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 16.15
+      "score": 18.41
     },
     {
-      "id": "1o8pdqh",
-      "title": "US judge closes Musk, Tesla fund created through SEC settlement",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGIzNDcwd3hETnFiY0tBMW5Mb0p2VWk3V251QzBocTVIRS05N1Rlb1VXOWdNSWR1Qzl6bVFWODRleFJTbHFDbXBtWHVuSVFlcG4wQXVyVzQ0MFdvV253dnd1aGJ5RGhTVlFUMjRMdWZrNW9l?oc=5",
-      "source": "Idaho Statesman",
+      "id": "11w0vlb",
+      "title": "SpaceX seeks FCC approval for 605 Lunarlink satellites",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVFl2R0lqN3FqUHNIUWc0emJ5Q3VydE5Wd3Vhek9SRk14TUZVVUVGSzJmOUJ6WDd6MmlTd0lQZEdLZDk5Uy1FcHlNaE1xeVpTeUsyRHI3ZUtzaGYzWWcwTDREMXpQNHVUUU11ajhBMlNOMW1lRjBIV0VTbw?oc=5",
+      "source": "Cryptopolitan",
       "sources": [
-        "Idaho Statesman",
-        "The Lufkin Daily News",
-        "Investing.com"
+        "Cryptopolitan",
+        "Lynnwood Times",
+        "Drive Tesla Canada"
       ],
-      "date": "2026-12-28T23:32:53.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "date": "2026-12-29T22:41:53.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
+      "image": "",
+      "snippet": "",
+      "category": "space",
+      "score": 16.86
+    },
+    {
+      "id": "sc2iyh",
+      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+      "source": "NASASpaceflight",
+      "sources": [
+        "NASASpaceflight"
+      ],
+      "date": "2026-12-29T22:41:56.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
+      "snippet": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed connectivity to the lunar surface and to crews traveling between Earth and the Moon, a…",
+      "category": "space",
+      "score": 15.86
+    },
+    {
+      "id": "4k8zjp",
+      "title": "Tesla Cybercab Takes 18 Minutes for 7-Minute Trip, First Owner Says",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWVoMWhJaEdSbjNfTWVFckJPQnRIUmt4TlptRnRKVGVqbmcyaDc2ZE9JbXhZc214ajRqcjg2ZF9kblUwRU9Td09udEVJLTc2by1VWWFrY0p0cFpHeTlVVEV0czc0aTd0Z04xajNJNFBYTkEzU1I0V0ZiWk96M1hDNmdkc3A3Zl9RZXhCb2dqUFRHOUY1OUlSWUlUb1I5RGZGR293Ug?oc=5",
+      "source": "Electric Vehicles",
+      "sources": [
+        "Electric Vehicles",
+        "shattered.io"
+      ],
+      "date": "2026-12-30T01:03:40.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 15.73
+      "score": 15.46
     },
     {
-      "id": "9lihhq",
-      "title": "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNd0xiejNlM0xtQy1SZDl5LVd6RlEyeXBfUW9WbW9UU2drX1RSZzk0Tk1ta3I1b0Z0NGFFLVowcjQ4TmxtaFJ2RC1BYVBfN0lNMlBBMTRKX1VMekNjN20xU2dRSElTQ3Z2dHkyYXFib2VtdVVJVkhVZFZiajRqWXpzT2d2TW1nVVZ1SzFoc0tKd2laaW5wUEJGX1pnQ043aVZwVjN1X1oxRi1salhXajRPSFpSRUVlenhxdWd3VkhXY3BySGNzbmJTY1MzTU1WYTdlUHlJUmotRGRGYnNHMmdIZ0prUkZrbHdMSDdkT2I4dURGbjQ0QkMwdVdHSUthOThYZDZVU2QyQ3JzWFIwdGhhenhaRlBSWTJ3Y2EtNdIBogJBVV95cUxOUzdPUmh4MkJkb04xNGMycjFoVzE3V0xfaVhTTllibXdBYTNBdEs2NHdaeU54dUNveHZ3WWJ1UFg4d1dNMHpLRHFoZXYzVHE3MGVyTFBnbFNaN1dRaUpsVVp5ZEUtVUlNX09JVjNBNnhleWh1U0ZEemtnQXNsY3VScDBvSGlaWFpSR1N3Q1JOR2d4UERrUzJqY3JWeV8zd2ZqSG54VlBlYjBWLWs4N1UwR0s3YVZQMEthQWM2eVQzZnB0SVl1REZzY0VQejc0NTRuZm9mdHZOUVl0cmRtcjZvOFF1eXRDaUxRajd2Qk9zRTg2d3lNNHpzTHFVd2trZ2JiSUpVZzhNaDdxUmlIWS1hOUlKZ3FIS0x0NGhZQjNYX2pZUQ?oc=5",
-      "source": "Asianet Newsable",
+      "id": "1x99gf2",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
+      "source": "CNBC",
       "sources": [
-        "Asianet Newsable",
-        "Stocktwits"
+        "CNBC",
+        "CNBC Technology"
       ],
-      "date": "2026-12-28T21:37:00.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "date": "2026-12-29T16:12:58.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
       "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 15.28
+      "snippet": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "category": "business",
+      "score": 15.4
     },
     {
-      "id": "lu7her",
-      "title": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlYTWF6SzFWWmxUdC03Sl9iTWtvV2hRcVVXZTRMdHF2RWd6WVVrS0FlaUdxSWdORGhQaXdobDRZcXhSeFpwNHB2ZmFka2FQR0J6UnRWcHZoTnpzN0Zzbl9ieTA3dGtHNjFLQTM5ZTAyeHp2LUZhcHMxQWtxcnZnS3pVYVVXczdocnJwWA?oc=5",
+      "id": "g2b79q",
+      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXlZcGhOLVdHY0FhTi1kWWdTVmdrNzNhZ1pDWXVuVmxxTmRKOE15aGhJekpFNjFwcGF2d0JGU3JFWVh0RHY4V21Oa3RvTHBiYjVRV19nUU5QZW5vZmdBVDJxM1JfRkFhQm9DTkNTMG1oVGhvVzJrN3lXWmNBQm5WeVV4cFVzNjFEQmVORTZKVUNQaFBUekgxdy1MUmlBUQ?oc=5",
       "source": "Yahoo Finance",
       "sources": [
         "Yahoo Finance"
       ],
-      "date": "2026-12-28T21:26:23.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
+      "date": "2026-12-29T21:30:09.000Z",
+      "firstSeen": "2026-12-30T03:02:43.007Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 14.74
-    },
-    {
-      "id": "1yyvzxv",
-      "title": "Musk: Starship Will Outlaunch All of Earth's Rockets Combined in 3-4 Years",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUo0Q1JoYWZSZjNXUEpSUlczQ0NUeXFRaGlBQklScmxGU1pnZ3c1SVZOdldKUXJuTXVCTUNpaUZMcWIyVU91RmFhVE1fd3VJUC1CTDlQN3NDdUlhTUNwZWU0WUszNnVDdzdRYVl0T20tZHVsOTdySXFsRnJZYzRJSTBDSVpJdU5qZlppakpVanVnNDV6TkFPeVZJU0VtUWRIMG4tT0MwUUdTemc?oc=5",
-      "source": "BASENOR",
-      "sources": [
-        "BASENOR"
-      ],
-      "date": "2026-12-29T02:27:51.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 14.47
-    },
-    {
-      "id": "q2nbbl",
-      "title": "Tesla (NASDAQ: TSLA) Cybercab Hits Austin Streets As FSD Subscribers Double And Q4 Delivery Test Looms",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTc3ZlB3TWlEQ1dBc21SUjFZd1ZidGlsYVhZTHVDaHNPTHE2YUtFWGVNVFBUdVFZWUJhZjRNR0xTUVFLbTZJOFpYUmE2MlZqOUg4MXFsczR6NGVGaE5YYWVhUVFobUlhNVZWSnFPcTROZFZGRjVOU19HUWZnYWpvQUhJVGVJRklkZVJBOU5LSFBLZm44aW05TG1sN3JhWmdaRDlhQUE3TDhrYmZHM3ppWVZZYk5za1FHRGpkdEJUUWxDamRIMWRhLVhNdk91a1FPUW9JQ3cwWGNHb3dxRlh2c1d3?oc=5",
-      "source": "Foreign Policy Journal",
-      "sources": [
-        "Foreign Policy Journal"
-      ],
-      "date": "2026-12-29T03:35:00.000Z",
-      "firstSeen": "2026-12-29T04:25:45.549Z",
-      "image": "",
-      "snippet": "",
-      "category": "mobility",
-      "score": 13.77
+      "score": 15.07
     }
   ],
   "trending": [
     "Tesla",
-    "Starlink",
     "SpaceX",
-    "Starship",
-    "FSD",
-    "Grok"
+    "Starlink",
+    "Cybercab",
+    "SatelliteInternet",
+    "Moon"
   ],
   "spark": [
-    {
-      "date": "2026-12-16",
-      "total": 132
-    },
     {
       "date": "2026-12-17",
       "total": 136
@@ -185,9 +187,13 @@
     },
     {
       "date": "2026-12-29",
-      "total": 40
+      "total": 138
+    },
+    {
+      "date": "2026-12-30",
+      "total": 12
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: What the Round Rock Cybercab police report reveals about the barrier crash.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety.",
   "editor": null
 }

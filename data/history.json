@@ -1,15 +1,5 @@
 {
   "days": {
-    "2026-10-31": {
-      "total": 139,
-      "space": 23,
-      "business": 24,
-      "connectivity": 41,
-      "ai": 16,
-      "mobility": 23,
-      "robotics": 4,
-      "neuro": 8
-    },
     "2026-11-01": {
       "total": 139,
       "space": 28,
@@ -554,12 +544,22 @@
       "robotics": 2
     },
     "2026-12-29": {
-      "total": 40,
-      "space": 8,
-      "connectivity": 11,
-      "ai": 8,
-      "mobility": 11,
-      "business": 2
+      "total": 138,
+      "business": 14,
+      "mobility": 42,
+      "space": 28,
+      "connectivity": 26,
+      "neuro": 4,
+      "ai": 21,
+      "robotics": 3
+    },
+    "2026-12-30": {
+      "total": 12,
+      "mobility": 4,
+      "ai": 2,
+      "space": 4,
+      "business": 1,
+      "connectivity": 1
     }
   }
 }
