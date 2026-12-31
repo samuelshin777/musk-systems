@@ -1,146 +1,151 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "mobility": 46,
-    "ai": 23,
-    "space": 32,
-    "business": 15,
-    "connectivity": 27,
-    "neuro": 4,
-    "robotics": 3
+    "ai": 45,
+    "mobility": 49,
+    "robotics": 1,
+    "space": 22,
+    "business": 17,
+    "connectivity": 14,
+    "neuro": 2
   },
   "topStory": {
-    "id": "1d4v7zs",
-    "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
-    "source": "The New York Times",
+    "id": "6y62e7",
+    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+    "source": "Reuters",
     "sources": [
-      "The New York Times",
-      "Engadget",
-      "Axios",
-      "South China Morning Post",
-      "Law Commentary"
+      "Reuters",
+      "Benzinga",
+      "Yahoo Finance",
+      "CEO Economy",
+      "The Lufkin Daily News",
+      "TradingView",
+      "Newsmax"
     ],
-    "date": "2026-12-29T16:22:15.000Z",
-    "firstSeen": "2026-12-30T03:02:43.007Z",
+    "date": "2026-12-30T19:46:26.000Z",
+    "firstSeen": "2026-12-31T03:07:35.282Z",
     "image": "",
     "snippet": "",
-    "category": "business",
-    "score": 21.43
+    "category": "space",
+    "score": 24.15
   },
   "topList": [
     {
-      "id": "46ovhz",
-      "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5",
-      "source": "Yahoo Finance",
+      "id": "kv2ivg",
+      "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
+      "source": "Business Insider",
       "sources": [
-        "The Motley Fool",
-        "Yahoo Finance",
+        "Business Insider",
+        "Business Insider Africa",
+        "LinkedIn"
+      ],
+      "date": "2026-12-30T18:48:25.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 16.44
+    },
+    {
+      "id": "k7lw0i",
+      "title": "\"Outright Lies\": Elon Musk Downplays Use Of Anthropic's AI To Train Grok",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDcwaFE5N1N1cnFHTEFOcC0xNnpvOEg2MFpreENNREZKemo0Q0dpd0QtcnBDR0VlUkF4TTdyX1Z6bW43Rl9sRk5HbTNET200OU1tOFFiM09EVlo3WGNVWXZMbE5LcTBINzVRaFRoM3Rja2dhTmo2MUlacHFVTVEzVWM2VzVlWFFzWlJVYl8xRHJCWFl1aEpFNHNua9IBowFBVV95cUxNN3FxeEFJdG5UcmZrZmRkZzBDYWxkMUJQcDBtNmFXaWstM0ljWmc2STlvVm1lNmpIZWlTQ1BIMVNWTGRJRGpIQ1NMbVRLdURfQ1lENUk5X0JDWDUzWlRBcGxfVklTS3RjQXhlcmhVX184Y3NTcWVQLXZ2bXlrTDllMUZjTjVQYVRZS25vY0FwRHJCdjVfQXlRbE9ZWU8tRE5MNHNj?oc=5",
+      "source": "NDTV",
+      "sources": [
+        "NDTV",
+        "The Economic Times",
+        "The Manila Times"
+      ],
+      "date": "2026-12-31T00:00:36.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 16.17
+    },
+    {
+      "id": "mhj0xo",
+      "title": "SpaceX reportedly used Anthropic’s models to train Grok for more than a year",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjlGVFhTTk1DLVZIenowRTN4a083U3NTRnVnbFdzSDIxek5nbGFNdW1HMGpEbUhzd1ZET2hBblJVcWx4MTZ1ODNXV2FFdUNVMjNUNTV3VDBuREkycUZEYkxWaW82WjIxZktzczNOcVpSTnk4SEVQYUhnMDJnemJqamRrQnNOa1I2dzBWVg?oc=5",
+      "source": "dukagjini.com",
+      "sources": [
+        "dukagjini.com",
+        "Arageek",
+        "International Business Times UK",
+        "JournalArta"
+      ],
+      "date": "2026-12-30T16:51:27.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 15.52
+    },
+    {
+      "id": "18kyyap",
+      "title": "SpaceX regains Anthropic AI access after Musk dispute",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qSTJ2U3NwVnhEVEhBMEJkU0hsWGZrdGphNlM4RmVTZEdPaVludzhHdUNUUmVVQWVYdkRBLW9BMWMzajhhcTRMalpRNG5qLW00c0RjNVh6QlI3MFVieUZsWWpSLThCWkxncXRmcE1pRUdlQTk1cndmeg?oc=5",
+      "source": "Rolling Out",
+      "sources": [
+        "Rolling Out",
+        "The Hill",
+        "Bloomberg.com"
+      ],
+      "date": "2026-12-30T20:49:05.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 15.39
+    },
+    {
+      "id": "upnzt8",
+      "title": "Elon Musk Says 'Tesla Owners Are the Happiest' After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQlViNjl4R3N2Sl9lZjhqMHowbkFZWFlmMGh6NkFWUWs2N0ZaVWtPMUQydGhvcTFpa2xjSlNMV09OYUdaZm1oQW9IQ2w4bEVFclRoQ2JZbFptdjhjX2ZWV1hIRTkwTjRDbkJVMXNDdWFKRWROMEZmcHJLOGpBY09RNzBTWWp3MWx1Wk1tMkZwdFh0QjZGTmYxbnMzemIzX3hlbVdWSzRBSm9nVXZpWURHRTVDLVdpeGk2SnpJd2VYMmRKeGV1dVN1cWNlbmlNVmxfODVmY0U3dXF4SXZSVHZ2NmRnN3M2cUI5RWFYVkh6a2xNa2tZZlNWZ3l4REF1bXZ0eEVCeTVmYW1VU2pOYVFkZTl3?oc=5",
+      "source": "24/7 Wall St.",
+      "sources": [
+        "24/7 Wall St.",
+        "The Globe and Mail",
         "AOL.com"
       ],
-      "date": "2026-12-29T18:36:51.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 18.41
-    },
-    {
-      "id": "11w0vlb",
-      "title": "SpaceX seeks FCC approval for 605 Lunarlink satellites",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVFl2R0lqN3FqUHNIUWc0emJ5Q3VydE5Wd3Vhek9SRk14TUZVVUVGSzJmOUJ6WDd6MmlTd0lQZEdLZDk5Uy1FcHlNaE1xeVpTeUsyRHI3ZUtzaGYzWWcwTDREMXpQNHVUUU11ajhBMlNOMW1lRjBIV0VTbw?oc=5",
-      "source": "Cryptopolitan",
-      "sources": [
-        "Cryptopolitan",
-        "Lynnwood Times",
-        "Drive Tesla Canada"
-      ],
-      "date": "2026-12-29T22:41:53.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 16.86
-    },
-    {
-      "id": "sc2iyh",
-      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-      "source": "NASASpaceflight",
-      "sources": [
-        "NASASpaceflight"
-      ],
-      "date": "2026-12-29T22:41:56.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
-      "snippet": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed connectivity to the lunar surface and to crews traveling between Earth and the Moon, a…",
-      "category": "space",
-      "score": 15.86
-    },
-    {
-      "id": "4k8zjp",
-      "title": "Tesla Cybercab Takes 18 Minutes for 7-Minute Trip, First Owner Says",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWVoMWhJaEdSbjNfTWVFckJPQnRIUmt4TlptRnRKVGVqbmcyaDc2ZE9JbXhZc214ajRqcjg2ZF9kblUwRU9Td09udEVJLTc2by1VWWFrY0p0cFpHeTlVVEV0czc0aTd0Z04xajNJNFBYTkEzU1I0V0ZiWk96M1hDNmdkc3A3Zl9RZXhCb2dqUFRHOUY1OUlSWUlUb1I5RGZGR293Ug?oc=5",
-      "source": "Electric Vehicles",
-      "sources": [
-        "Electric Vehicles",
-        "shattered.io"
-      ],
-      "date": "2026-12-30T01:03:40.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
+      "date": "2026-12-30T19:52:00.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
       "image": "",
       "snippet": "",
       "category": "mobility",
-      "score": 15.46
+      "score": 15.17
     },
     {
-      "id": "1x99gf2",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
-      "source": "CNBC",
+      "id": "1o5czyz",
+      "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
+      "source": "Engadget",
       "sources": [
-        "CNBC",
-        "CNBC Technology"
+        "Virginia Business",
+        "Engadget",
+        "CNA"
       ],
-      "date": "2026-12-29T16:12:58.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
-      "image": "",
-      "snippet": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "category": "business",
-      "score": 15.4
-    },
-    {
-      "id": "g2b79q",
-      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYXlZcGhOLVdHY0FhTi1kWWdTVmdrNzNhZ1pDWXVuVmxxTmRKOE15aGhJekpFNjFwcGF2d0JGU3JFWVh0RHY4V21Oa3RvTHBiYjVRV19nUU5QZW5vZmdBVDJxM1JfRkFhQm9DTkNTMG1oVGhvVzJrN3lXWmNBQm5WeVV4cFVzNjFEQmVORTZKVUNQaFBUekgxdy1MUmlBUQ?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-29T21:30:09.000Z",
-      "firstSeen": "2026-12-30T03:02:43.007Z",
+      "date": "2026-12-30T16:54:00.000Z",
+      "firstSeen": "2026-12-31T03:07:35.282Z",
       "image": "",
       "snippet": "",
-      "category": "mobility",
-      "score": 15.07
+      "category": "ai",
+      "score": 15.03
     }
   ],
   "trending": [
     "Tesla",
     "SpaceX",
-    "Starlink",
+    "Grok",
     "Cybercab",
-    "SatelliteInternet",
-    "Moon"
+    "Starlink",
+    "Robotics"
   ],
   "spark": [
-    {
-      "date": "2026-12-17",
-      "total": 136
-    },
     {
       "date": "2026-12-18",
       "total": 138
@@ -191,9 +196,13 @@
     },
     {
       "date": "2026-12-30",
-      "total": 12
+      "total": 122
+    },
+    {
+      "date": "2026-12-31",
+      "total": 28
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety.",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute.",
   "editor": null
 }

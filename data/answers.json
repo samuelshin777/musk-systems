@@ -1,105 +1,105 @@
 {
-  "updated": "2026-12-30T03:02:43.007Z",
+  "updated": "2026-12-31T03:07:35.282Z",
   "answers": [
     {
       "q": "What is the latest Elon Musk news today?",
-      "a": "As of 30 Dec 2026: 150 stories (last 24h). Most active frontier: Tesla. Top story: Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety.",
+      "a": "As of 31 Dec 2026: 150 stories (last 24h). Most active frontier: Tesla. Top story: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute.",
       "links": [
         {
-          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
-          "source": "The New York Times",
-          "date": "2026-12-29T16:22:15.000Z"
+          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+          "source": "Reuters",
+          "date": "2026-12-30T19:46:26.000Z"
         },
         {
-          "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtvVEFsZkN0ZExQeHZ5VlU5N1VWS1RGSElfeDVaWVF3SVk4dFBva0J1NVZrckdycEM3NDNTV20zRW4yUm9RdVREVUpnZmUwV3F5c0FxWVpBaXVyMGItS3RIazlUM0J6aUxaWndhamxEQnV1WUlucEFHY3pncC1ra3Bxb1ItNkQwNE9DUFJBX1ZJNkhY?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-29T18:36:51.000Z"
+          "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
+          "source": "Business Insider",
+          "date": "2026-12-30T18:48:25.000Z"
         },
         {
-          "title": "SpaceX seeks FCC approval for 605 Lunarlink satellites",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVFl2R0lqN3FqUHNIUWc0emJ5Q3VydE5Wd3Vhek9SRk14TUZVVUVGSzJmOUJ6WDd6MmlTd0lQZEdLZDk5Uy1FcHlNaE1xeVpTeUsyRHI3ZUtzaGYzWWcwTDREMXpQNHVUUU11ajhBMlNOMW1lRjBIV0VTbw?oc=5",
-          "source": "Cryptopolitan",
-          "date": "2026-12-29T22:41:53.000Z"
+          "title": "\"Outright Lies\": Elon Musk Downplays Use Of Anthropic's AI To Train Grok",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDcwaFE5N1N1cnFHTEFOcC0xNnpvOEg2MFpreENNREZKemo0Q0dpd0QtcnBDR0VlUkF4TTdyX1Z6bW43Rl9sRk5HbTNET200OU1tOFFiM09EVlo3WGNVWXZMbE5LcTBINzVRaFRoM3Rja2dhTmo2MUlacHFVTVEzVWM2VzVlWFFzWlJVYl8xRHJCWFl1aEpFNHNua9IBowFBVV95cUxNN3FxeEFJdG5UcmZrZmRkZzBDYWxkMUJQcDBtNmFXaWstM0ljWmc2STlvVm1lNmpIZWlTQ1BIMVNWTGRJRGpIQ1NMbVRLdURfQ1lENUk5X0JDWDUzWlRBcGxfVklTS3RjQXhlcmhVX184Y3NTcWVQLXZ2bXlrTDllMUZjTjVQYVRZS25vY0FwRHJCdjVfQXlRbE9ZWU8tRE5MNHNj?oc=5",
+          "source": "NDTV",
+          "date": "2026-12-31T00:00:36.000Z"
         }
       ]
     },
     {
       "q": "What is SpaceX working on right now?",
-      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: Amazon sends a surprising signal to SpaceX stock investors (TheStreet, 30 Dec 2026); Starship Payload to Orbit: 5.5 Tons a Day vs 100 Listed (shattered.io, 30 Dec 2026).",
+      "a": "Starship: Flight 15 to attempt the first ship catch, targeted for about late November; FAA reviewing a higher Texas launch rate. Starlink: 10,000+ satellites; V3 satellites now flying on Starship. Latest: US-NEWS-MUSKS-SPACEX-PLANS-MOON-INTERNET-1-DPA.jpg (Bryan College Station Eagle, 31 Dec 2026); SpaceX aims to complete historic Starship double-catch (AFP.com, 31 Dec 2026).",
       "links": [
         {
-          "title": "Amazon sends a surprising signal to SpaceX stock investors",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT0tJaXM3MWFnY2xZcnpocjhacTlzS09iUWxJMFkwRE1YLWJnYlR0WHpWZXU4OWNqTVdwQkF0Z0k4NEN0Mm1xWGhHUnhRN282NGZmRHZrVnE3cEY2X0tYTjJkVG9fM0NLRjcwUGlSbUl3dE9mamNKc3Jfa1JDMXRLcXFR?oc=5",
-          "source": "TheStreet",
-          "date": "2026-12-30T02:03:00.000Z"
+          "title": "US-NEWS-MUSKS-SPACEX-PLANS-MOON-INTERNET-1-DPA.jpg",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15UXFqRkEtTFZYdnFYaUU1RmxnM25wN0RkTkVSbWNqM20xZnlydUFvZU44b2hhSUQ3S2h0aXNoYU9xTU1kS0VpZ3RUVkdpcEY0dm5CSkV0a09hMVl3RUpPOTJ2TUt1ZU5YZmY2cnZsZGVYZEtPQ2FB?oc=5",
+          "source": "Bryan College Station Eagle",
+          "date": "2026-12-31T02:15:40.000Z"
         },
         {
-          "title": "Starship Payload to Orbit: 5.5 Tons a Day vs 100 Listed",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3J4ZnVnVEgyT05MZm1iaXo3Q21WWUplNHNCY2dHb0VjV05HUnZ0R0pIX2JDLWJBdGpRSnBHYWVCdUZmZUE5OHNtTm9SWkQ2Q09RcmtXc2ROdllaMTFsWnhkSUJjWThtUVl0QVozRC16YlE1am5pTTNmdHdnNVJQOUVNRkhxME45MDg3Y1R5YUxxLU5zMlQyLXN3?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-30T01:45:41.000Z"
+          "title": "SpaceX aims to complete historic Starship double-catch",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPcng1ZTJmTnZEdUZGZDI1Ulc1NlMybXhjeXRxSlZBeGZoWnRvOFhpVVl3SHFvUVg5MG1lZTB3OWl3MGlvLXFaVXpnVQ?oc=5",
+          "source": "AFP.com",
+          "date": "2026-12-31T01:59:41.000Z"
         },
         {
-          "title": "Did Elon Musk Buy Spectrum? No, SpaceX Is Buying Airwaves",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbVliUW1WZUtYWllnM0xpTU5SdFFkSjJMNUJlRGRXNldybThCYTF4QWIzSWdITXdwcVY5MUNDMjJWd0g4UVBBSTdLb00xd0hMWHNpM1BnSzllYV9Hal93ZA?oc=5",
-          "source": "FourWeekMBA",
-          "date": "2026-12-30T00:46:32.000Z"
+          "title": "Internet in space: Elon Musk’s ambitious plan to bring Starlink to the moon",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDF3cUdmRVdfaGVnS0VjaDQyOEZLMnVHa2VwSGVvTDNGdUw2RnJtNjZHVHpjLUt4Z1lRMkRzWF9RdUE2dzIxTjl1VGNjNS11a3FlV3AyUkU4bkxGVmtiVmVZNXRUcG53S2dnQXBRTkhBODNwZWU5T253cmpqSVR6LUNQdHBQUmptR2Yyc0ZTMGZneUhwT195UFR2UzVvaG5oY2h5TlllVG5UaWli?oc=5",
+          "source": "El Cronista",
+          "date": "2026-12-31T01:23:18.000Z"
         }
       ]
     },
     {
       "q": "What is Tesla working on right now?",
-      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Tesla critic reverses stance on stock over Cybercab but not on Musk (FlipItMoney, 30 Dec 2026); Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi (TradingView, 30 Dec 2026).",
+      "a": "Cybercab and Robotaxi: First Cybercab rides reported alongside Q3 2026 results. Optimus: Output targeted toward the end of 2026. Latest: Regulatory reform official suggests delaying Tesla FSD to buy Hyundai time (Korea JoongAng Daily, 31 Dec 2026); Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline? (Coinpaper, 31 Dec 2026).",
       "links": [
         {
-          "title": "Tesla critic reverses stance on stock over Cybercab but not on Musk",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmR0SW80NlVmMzdlaGJfbmlDUlh0aGc2RlRucHVqQWJXMlZzVFBfaGVOd2xQbmpSckVneF9SaVFKZGxvQWhlLUJXRmFoSlpoZTFSWWVQQ1lMU2ZWcE5tSDZPOG1YUmhjODMtek40VVpoQlFmVFJoMUItZWxIZ0F5djFEbzVKaGdfc28yc0JDUV9lVFYtR3RMQzRB?oc=5",
-          "source": "FlipItMoney",
-          "date": "2026-12-30T02:52:13.000Z"
+          "title": "Regulatory reform official suggests delaying Tesla FSD to buy Hyundai time",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnE3VmRXNnRtWVVvdHpidEZqRmtVSjBRX2FnU0d3V29wTmROOWxRRng3Y04tYS1uQUVZYkFwZFRiNm1ZcXJlN3JWZndOMzE3OTFvX2tfT3VRSTlycGxYT1AwejZRZG9sa0dPV3plSTRibDNCVmNXRW5oVW5rMWM2d2IwelN3RUZRSFhOa3hNWFl2Y25RWW90anlkY1hsbXZhT0pmUHNYSW8tTldaRmY1SW5YS01iNWh0d1puWFg4LXNmUmtzdGc?oc=5",
+          "source": "Korea JoongAng Daily",
+          "date": "2026-12-31T02:22:25.000Z"
         },
         {
-          "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWU3cTFaWVNscXVDTGc2eDRkM3oyM1lxcFl5OVdCVFI0aVQ4LUQwZ0JrcXNmaFVyNm9aRElEN25TNU4xVzBZSEptSU9rNGRsMnVXRnRWbWdNRTdkTHB2OXdpbUFGUFFTYzNxZjNINE5KX1ltZ01teDEtR2JYai1fUl9mR2F2bi1MTXBqMTlpemI1RVdnMGN5X3hhNzFmbjRPdjI1UVljYVBwSmdTY0V3bk4yNXllazZnVG44SWFiZWZKcTFEajV0cWFjNWNrX3RCbndTVVA5RFJaSkl5aGtLZmg2OFNBUVpYVmRMSFhYczFsLUUtZlNEUVE3MmM?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-30T02:26:00.000Z"
+          "title": "Tesla Stock Forecast: Can Robotaxi and Optimus Reverse Its Annual Decline?",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVrSU9VVkJKb3FnRWVCRnY2bS1WR2c0NU5hWVNTUmJJdFl3TFBvaGctazJvcU5OWG5CV3hrcmZlSHdfN2prbTBWSERRajc3T0g5MjAydW13b2hsTnFpU1hfNHF1ODBvTXRCbzJyR19JQXRsSU9wWUQwNlkzcWNwR2xtVWhwYXNIbzlIY3JuMVlsYzJudkVGR3hSVF9rVlN2UEE?oc=5",
+          "source": "Coinpaper",
+          "date": "2026-12-31T02:21:09.000Z"
         },
         {
-          "title": "Tesla Cybercab Takes 18 Minutes for 7-Minute Trip, First Owner Says",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWVoMWhJaEdSbjNfTWVFckJPQnRIUmt4TlptRnRKVGVqbmcyaDc2ZE9JbXhZc214ajRqcjg2ZF9kblUwRU9Td09udEVJLTc2by1VWWFrY0p0cFpHeTlVVEV0czc0aTd0Z04xajNJNFBYTkEzU1I0V0ZiWk96M1hDNmdkc3A3Zl9RZXhCb2dqUFRHOUY1OUlSWUlUb1I5RGZGR293Ug?oc=5",
-          "source": "Electric Vehicles",
-          "date": "2026-12-30T01:03:40.000Z"
+          "title": "Regulatory Rationalization Committee Vice Chair Park Yong-jin Says Tesla FSD Should Be Allowed in South Korea if Safety Is Ensured",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ia0hIbGNVSTRwT0t3cUh3YVktWXBjZmJyQ0N6X19yaXBQMnpxdC1UQWs5T0Fnc2xQWHN5RTZNQVRzUnpENEMydmJSSXZrX1Fvd0hN?oc=5",
+          "source": "매일경제",
+          "date": "2026-12-31T01:48:24.000Z"
         }
       ]
     },
     {
       "q": "What are xAI and Neuralink doing now?",
-      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand (Newsweek, 30 Dec 2026); Tech CEOs, including Elon Musk, agree to testify at congressional AI hearing (Yahoo, 30 Dec 2026).",
+      "a": "xAI and Grok: $40B in debt closed for GPUs arriving in 2027; Grok releasing an AI-generated video series. Neuralink: Next-generation implant with more channels unveiled in October. Latest: Grok 5 Beta: Release Date, Access and What Happened to 4.8 (Tesla North, 31 Dec 2026); Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks (BigGo Finance, 31 Dec 2026).",
       "links": [
         {
-          "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc01KTzVuQUY4cDEtSGJhWXRLWV8xZEhmQ2dFd0x5QVBONllhejRMNkRuaWU5NWh6bWh5YmhMaEQ5SjlHNHN2XzRLbk1GMHZtZDFrdE4yWmpVZ3pkenhYUnJJamxJWDNXV2drZ2hIdC12b1MxSWtUNVY2RDk1NVphbVFnOVptTUpGNFJJYVlPTmprMFVmcHQ2U0hMa1k0U0VDSERrYnVHRE9CTVF1UnNFcXhwNGd3UQ?oc=5",
-          "source": "Newsweek",
-          "date": "2026-12-30T02:47:00.000Z"
+          "title": "Grok 5 Beta: Release Date, Access and What Happened to 4.8",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RRXdoZEtxR0JiTjZFXzgyaG9YdEZ0YTFUV2tJck8zMzNOdFNVcnpyV2d6LVp2STZfTTdQLTk5Z1VFdXpPaDlqcFVET0d5R1QzTzNOZ3Z6dDZtUHJoeS1jeUhRZ3ZSd3c3ZEJraVRlV25Idw?oc=5",
+          "source": "Tesla North",
+          "date": "2026-12-31T02:47:58.000Z"
         },
         {
-          "title": "Tech CEOs, including Elon Musk, agree to testify at congressional AI hearing",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc29aUWU3aXlCSm5wdmhYMlhKcDczTFJUTUJqbzlXa1FDQXBXRThZUnFETHJlSVVVYzZoWWNicDZ5NzZYUTJTQVVsWmtEbFdnRkVVSml3UjhPVWRUSnZINC1RSzlCTEVxTWxCQWk3VWFRQjk1VkNENk5RYVRJQzBoem9Dazg?oc=5",
-          "source": "Yahoo",
-          "date": "2026-12-30T01:32:00.000Z"
+          "title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtbk4wb2g5Q0xYc1Rta1ZFRDVNM3laV0IxaDNhaTZyWkUxbVRhYWo3WEZlazI3TjV6dF9zN202cmlTaXZsMjlDc0x4WlA4Nlg4aktSWXRxWkd0b2hldURYME1seFlRX3NhRkxvanNIRWNVZ0dGNHc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-31T02:04:35.000Z"
         },
         {
-          "title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0ZZcmRISFdQX0RJMVNDYTBTckFhWjBjUHdtRFVmS3RBd2h5c3lpX0tDbzlXUTJMVkZRRndjYTE2a1hmdEtseEdxMDlRUUJjUk1xQ1JpdUVtdVhXVHNYTy0tMXNScFpRYkZnUU9aZ1h2V2t1ZzMzQVFMc2JEcnJ4RzVOWlJJTGhQZmN0Nk1IY3QzbGZ4T1d2NnQyYnJTczVfUmVMZUhGWE01b0o1T19F?oc=5",
-          "source": "Global News",
-          "date": "2026-12-29T22:49:23.000Z"
+          "title": "Elon Musk speaks out about allegations of using rival AI to train his AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWtiNWRkOXpyUVJHemNKTjZiNWRIZFZoUGlYZ2VGS0JSX3h1cnh5MHFISC1ZbUVTUVRtRFNObV95QTRBeDhzdFBuOTZnY0lDYXhZazRPUVNUbU13UE9iWGVLLWUzUGtYZFpoR2FFMmRrWGZpZWlybWQybGRWTWZ4U3JHdGNfVkEwUzFkQUpDMVhvdFd6Ymdad3o1TXlscUQ1bm1zdWxBQ20yQmNFSm1ONlVvNjVEQQ?oc=5",
+          "source": "Laodong.vn",
+          "date": "2026-12-31T01:53:28.000Z"
         }
       ]
     },
     {
       "q": "How often is Musk Systems updated?",
-      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 30 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
+      "a": "A new edition is built automatically every day at 07:47 KST (22:47 UTC). This edition was built on 31 Dec 2026 from 17 sources and holds 150 stories, each linked to its original publisher.",
       "links": []
     },
     {

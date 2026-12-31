@@ -1,6 +1,6 @@
 {
   "engine": "v2",
-  "lastRun": "2026-12-30T03:02:43.007Z",
+  "lastRun": "2026-12-31T03:07:35.282Z",
   "mode": "live",
   "ok": true,
   "editionKept": false,
@@ -9,7 +9,7 @@
   "failed": [],
   "newItems": 150,
   "totalItems": 150,
-  "nextRun": "2026-12-30T22:47:00.000Z",
+  "nextRun": "2026-12-31T22:47:00.000Z",
   "scheduleLabel": "DAILY 07:47 KST",
   "staleAfterHours": 26
 }
