@@ -1,155 +1,138 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "ai": 45,
-    "mobility": 49,
-    "robotics": 1,
-    "space": 22,
-    "business": 17,
-    "connectivity": 14,
-    "neuro": 2
+    "ai": 31,
+    "robotics": 42,
+    "mobility": 34,
+    "connectivity": 12,
+    "business": 9,
+    "space": 22
   },
   "topStory": {
-    "id": "6y62e7",
-    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-    "source": "Reuters",
+    "id": "94qrya",
+    "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3ZnN1AxYThxZFpLbkZHSGRVRmVGcDl4bVR3bkZ2NnB2MTJiVVZQbTRRcElCQlI2ZDZibF82WDhHa2VULUt3eUFJVlpWZm8zd01pUUhpZWViUkdNcTU1MjVod2tiZVhROVljT0M5YlN0dGRaQTdNT3BpSlFSalhPMTVQZmYyemE4MUd5b0FNS29BZlZ3MXB0REdn?oc=5",
+    "source": "Not a Tesla App",
     "sources": [
-      "Reuters",
-      "Benzinga",
-      "Yahoo Finance",
-      "CEO Economy",
-      "The Lufkin Daily News",
-      "TradingView",
-      "Newsmax"
+      "Not a Tesla App",
+      "Tesla North",
+      "Inven Global"
     ],
-    "date": "2026-12-30T19:46:26.000Z",
-    "firstSeen": "2026-12-31T03:07:35.282Z",
+    "date": "2026-12-31T17:52:12.000Z",
+    "firstSeen": "2027-01-01T03:17:31.111Z",
     "image": "",
     "snippet": "",
-    "category": "space",
-    "score": 24.15
+    "category": "robotics",
+    "score": 15.7
   },
   "topList": [
     {
-      "id": "kv2ivg",
-      "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
-      "source": "Business Insider",
+      "id": "1f7ydp1",
+      "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEExSHBFRjMtMTEyVU1YQVoxdG5fczZwZURnTmFRZld4eGNETDZ1ZUZqOHFxQy1hMHBUNG5Fa2YyU1ZfN2haWWNTMUxNbnU2eTZITVhCeVFzN2Q5dWJHdTM5TS0weWZuV0toVUZTVmUtTW80Yl9wUkhEb2pKY0puQWJpclo0UHRxUWFwNlFDRHF5RTJ5QnA2TU1JTQ?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Business Insider",
-        "Business Insider Africa",
-        "LinkedIn"
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
-      "date": "2026-12-30T18:48:25.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "date": "2026-12-31T19:00:02.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 16.44
+      "category": "space",
+      "score": 15.44
     },
     {
-      "id": "k7lw0i",
-      "title": "\"Outright Lies\": Elon Musk Downplays Use Of Anthropic's AI To Train Grok",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDcwaFE5N1N1cnFHTEFOcC0xNnpvOEg2MFpreENNREZKemo0Q0dpd0QtcnBDR0VlUkF4TTdyX1Z6bW43Rl9sRk5HbTNET200OU1tOFFiM09EVlo3WGNVWXZMbE5LcTBINzVRaFRoM3Rja2dhTmo2MUlacHFVTVEzVWM2VzVlWFFzWlJVYl8xRHJCWFl1aEpFNHNua9IBowFBVV95cUxNN3FxeEFJdG5UcmZrZmRkZzBDYWxkMUJQcDBtNmFXaWstM0ljWmc2STlvVm1lNmpIZWlTQ1BIMVNWTGRJRGpIQ1NMbVRLdURfQ1lENUk5X0JDWDUzWlRBcGxfVklTS3RjQXhlcmhVX184Y3NTcWVQLXZ2bXlrTDllMUZjTjVQYVRZS25vY0FwRHJCdjVfQXlRbE9ZWU8tRE5MNHNj?oc=5",
-      "source": "NDTV",
+      "id": "14ol0nh",
+      "title": "Tesla unveils Optimus Gen 3 robots playing football and moving a sofa, without teleoperation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFp4YldvRnBTRDdSYlNubmh5dVQ4WXVtb0FwdVlzWG8ySVp3cVM1Z3NEcjM4eEwxRFYzb1FwNExOdENlb01BUUdGRUx4WkhpU2dDZGtybzZjNEN6VEMtdmFpamNocEhoVXZGSmxBaWk0d0JQREpfREZ3ZHVkRVJjLVdPNUE4aDZVdUY1U2V1N1pJMHVBMk1PUGVKMnpwVjRLdG0ydXMyMUgzMXpvMGg2V04tUEdFRlY3cFE?oc=5",
+      "source": "Arageek",
       "sources": [
-        "NDTV",
-        "The Economic Times",
-        "The Manila Times"
-      ],
-      "date": "2026-12-31T00:00:36.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
-      "image": "",
-      "snippet": "",
-      "category": "ai",
-      "score": 16.17
-    },
-    {
-      "id": "mhj0xo",
-      "title": "SpaceX reportedly used Anthropic’s models to train Grok for more than a year",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjlGVFhTTk1DLVZIenowRTN4a083U3NTRnVnbFdzSDIxek5nbGFNdW1HMGpEbUhzd1ZET2hBblJVcWx4MTZ1ODNXV2FFdUNVMjNUNTV3VDBuREkycUZEYkxWaW82WjIxZktzczNOcVpSTnk4SEVQYUhnMDJnemJqamRrQnNOa1I2dzBWVg?oc=5",
-      "source": "dukagjini.com",
-      "sources": [
-        "dukagjini.com",
         "Arageek",
-        "International Business Times UK",
-        "JournalArta"
+        "DKNews.kz"
       ],
-      "date": "2026-12-30T16:51:27.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "date": "2027-01-01T00:26:44.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 15.52
+      "category": "robotics",
+      "score": 15.24
     },
     {
-      "id": "18kyyap",
-      "title": "SpaceX regains Anthropic AI access after Musk dispute",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qSTJ2U3NwVnhEVEhBMEJkU0hsWGZrdGphNlM4RmVTZEdPaVludzhHdUNUUmVVQWVYdkRBLW9BMWMzajhhcTRMalpRNG5qLW00c0RjNVh6QlI3MFVieUZsWWpSLThCWkxncXRmcE1pRUdlQTk1cndmeg?oc=5",
-      "source": "Rolling Out",
+      "id": "7c4usj",
+      "title": "Tesla Unveils Optimus Gen 3 in Video, Says Robots Are Fully Autonomous",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU42TzFfRzZtYkhpcXJXWkxHemdOc1BMQjd0UF9aMUNkd29IQ1BzYmRMempxd3dkRTZuTnIyTlU5WmJiVlhJSWdzMklSaUFhN25WV2MxTXdOWFdZd0I3d0ZyYzBFb2J6dnduMVFKODBjWUNtTFNKVmZ5OUtXR25ZZTdDb1h0ZVA5bWpxSUYyTHlFV2FQc08zZHl5ekhHTzgzMER5YWsxX2o?oc=5",
+      "source": "eletric-vehicles.com",
       "sources": [
-        "Rolling Out",
-        "The Hill",
-        "Bloomberg.com"
+        "eletric-vehicles.com",
+        "BigGo Finance",
+        "Drive Tesla Canada"
       ],
-      "date": "2026-12-30T20:49:05.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "date": "2026-12-31T14:58:48.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 15.39
+      "category": "robotics",
+      "score": 15.1
     },
     {
-      "id": "upnzt8",
-      "title": "Elon Musk Says 'Tesla Owners Are the Happiest' After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQlViNjl4R3N2Sl9lZjhqMHowbkFZWFlmMGh6NkFWUWs2N0ZaVWtPMUQydGhvcTFpa2xjSlNMV09OYUdaZm1oQW9IQ2w4bEVFclRoQ2JZbFptdjhjX2ZWV1hIRTkwTjRDbkJVMXNDdWFKRWROMEZmcHJLOGpBY09RNzBTWWp3MWx1Wk1tMkZwdFh0QjZGTmYxbnMzemIzX3hlbVdWSzRBSm9nVXZpWURHRTVDLVdpeGk2SnpJd2VYMmRKeGV1dVN1cWNlbmlNVmxfODVmY0U3dXF4SXZSVHZ2NmRnN3M2cUI5RWFYVkh6a2xNa2tZZlNWZ3l4REF1bXZ0eEVCeTVmYW1VU2pOYVFkZTl3?oc=5",
-      "source": "24/7 Wall St.",
+      "id": "1qgxugb",
+      "title": "Tesla unveils Optimus Gen 3 humanoid robot playing football with no human control",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXpLMFZ2clhobWEzQURkLWFwbTBvNHNCMUtHSDZ2bDQ5RVg0d29PWGVKbGpzSlFwY3I0eUk3SUtiWmNsNHZBX3dsRUptbHJjZnBoallfM0VQbHZxSTZWaEIxa1lJbzVqekVYeWRiOGJ4eThmdnh2VGVHVThWcUtjRnFkWUs1Yl9iS0hZWGhLODBaSkhWRFhoLXJGclRuam14blJheTlZN090eUJh?oc=5",
+      "source": "Arageek",
       "sources": [
-        "24/7 Wall St.",
-        "The Globe and Mail",
-        "AOL.com"
+        "Arageek",
+        "GuruFocus"
       ],
-      "date": "2026-12-30T19:52:00.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "date": "2026-12-31T21:29:35.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
       "image": "",
       "snippet": "",
-      "category": "mobility",
-      "score": 15.17
+      "category": "robotics",
+      "score": 14.51
     },
     {
-      "id": "1o5czyz",
-      "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
-      "source": "Engadget",
+      "id": "1579reu",
+      "title": "Elon Musk Says SpaceX’s Starship Could Outlaunch the Entire World in Just One Day by 2030",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFB3WmJpVGQyTnNDRG5mamRZOVBZTkhaRXlKU2NyU1pOa2w3U2FLUjhzNDFPZ3BlcmRiVTF4WnJKWmZKRzJNWkc1Nkg5ZENXSVZsVlBtS3g3N0ktQ1lWVnRmS0tNVmJrTTNwN2haTXgydUZRSEQwR1dOaVp5ZjZmeGNSVEE5Nk1LMDh5Wm14NXI5Y2xwUGc?oc=5",
+      "source": "Yahoo Finance",
       "sources": [
-        "Virginia Business",
-        "Engadget",
-        "CNA"
+        "Yahoo Finance"
       ],
-      "date": "2026-12-30T16:54:00.000Z",
-      "firstSeen": "2026-12-31T03:07:35.282Z",
+      "date": "2026-12-31T19:00:04.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
       "image": "",
       "snippet": "",
-      "category": "ai",
-      "score": 15.03
+      "category": "space",
+      "score": 14.44
+    },
+    {
+      "id": "bn00m3",
+      "title": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWFLWFRsM2NselJKbDVWRnBYUUhLOElIVi1MSUxZN3pzcGlDenNrNERJc2FZZW5YVTU1LU1PZ3RJVGJfOC1TbHNjR2h2bldkSXFlU1pQMHVlZ19EV0NyQUhaT25FeDVra1gtWDdxTm93cmtMQUVDTDFDNTZDclRvY2s5Ti0wQWxRdkZIMHVobXQzYjRvMVE?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "date": "2027-01-01T01:38:13.000Z",
+      "firstSeen": "2027-01-01T03:17:31.111Z",
+      "image": "",
+      "snippet": "",
+      "category": "connectivity",
+      "score": 14.05
     }
   ],
   "trending": [
     "Tesla",
+    "Optimus",
     "SpaceX",
+    "Robotics",
     "Grok",
-    "Cybercab",
-    "Starlink",
-    "Robotics"
+    "Starlink"
   ],
   "spark": [
-    {
-      "date": "2026-12-18",
-      "total": 138
-    },
     {
       "date": "2026-12-19",
       "total": 142
@@ -200,9 +183,13 @@
     },
     {
       "date": "2026-12-31",
-      "total": 28
+      "total": 121
+    },
+    {
+      "date": "2027-01-01",
+      "total": 29
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute.",
+  "summary": "150 stories (last 24h). Most active frontier: Optimus. Top story: Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO].",
   "editor": null
 }
