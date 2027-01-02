@@ -1,142 +1,139 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "windowLabel": "LAST 24H",
   "total": 150,
   "counts": {
-    "ai": 31,
-    "robotics": 42,
-    "mobility": 34,
-    "connectivity": 12,
-    "business": 9,
-    "space": 22
+    "ai": 27,
+    "mobility": 47,
+    "neuro": 4,
+    "business": 10,
+    "connectivity": 17,
+    "space": 19,
+    "robotics": 26
   },
   "topStory": {
-    "id": "94qrya",
-    "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3ZnN1AxYThxZFpLbkZHSGRVRmVGcDl4bVR3bkZ2NnB2MTJiVVZQbTRRcElCQlI2ZDZibF82WDhHa2VULUt3eUFJVlpWZm8zd01pUUhpZWViUkdNcTU1MjVod2tiZVhROVljT0M5YlN0dGRaQTdNT3BpSlFSalhPMTVQZmYyemE4MUd5b0FNS29BZlZ3MXB0REdn?oc=5",
-    "source": "Not a Tesla App",
+    "id": "r9z1i2",
+    "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+    "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+    "source": "Space.com",
     "sources": [
-      "Not a Tesla App",
-      "Tesla North",
-      "Inven Global"
+      "Space",
+      "KarloBag.eu",
+      "SSBCrack",
+      "Space.com"
     ],
-    "date": "2026-12-31T17:52:12.000Z",
-    "firstSeen": "2027-01-01T03:17:31.111Z",
-    "image": "",
-    "snippet": "",
-    "category": "robotics",
-    "score": 15.7
+    "date": "2027-01-01T16:00:00.000Z",
+    "firstSeen": "2027-01-02T02:56:40.022Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+    "snippet": "The coming year could bring some major milestones in space exploration, with new spacecraft heading to the moon and Mars, ambitious commercial spaceflight demonstrations and next-generation…",
+    "category": "space",
+    "score": 18.38
   },
   "topList": [
     {
-      "id": "1f7ydp1",
-      "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEExSHBFRjMtMTEyVU1YQVoxdG5fczZwZURnTmFRZld4eGNETDZ1ZUZqOHFxQy1hMHBUNG5Fa2YyU1ZfN2haWWNTMUxNbnU2eTZITVhCeVFzN2Q5dWJHdTM5TS0weWZuV0toVUZTVmUtTW80Yl9wUkhEb2pKY0puQWJpclo0UHRxUWFwNlFDRHF5RTJ5QnA2TU1JTQ?oc=5",
+      "id": "1dzrxq8",
+      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmtjeHpad2RaRVdUS0o4M1ctclFUUzM0bF9JbmVZcVhiVWp1WHM0Z01BOE1VVjllVW81RVZkT0VVUkhFTXFuZm5wVXduekctdDZ1aXRLZlJ5WUNpTzlFMkp1eW80R24xYzRrVUc3czZILVNCVmpHS0U2dTJSUzM4T1czbjdaNktwem9MaFJTOW9PQnF4WE5yU2ltWVE4Nlhp?oc=5",
       "source": "Yahoo Finance",
       "sources": [
-        "The Motley Fool",
+        "Yahoo Finance",
+        "WEEX",
+        "AOL.com"
+      ],
+      "date": "2027-01-01T16:20:03.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
+      "image": "",
+      "snippet": "",
+      "category": "business",
+      "score": 17.95
+    },
+    {
+      "id": "1gj1or8",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn?oc=5",
+      "source": "Fortune",
+      "sources": [
+        "Fortune"
+      ],
+      "date": "2027-01-01T22:37:00.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 15.37
+    },
+    {
+      "id": "3gcqht",
+      "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0RINHpWVXB3MWlxWkFodVRGSGd5Z2xScTRnWC1xUHJwYXBnMHlUbHptZ2JCQjJsbS1vQi1zdl9ucUtEQ2wyU3JnS1p0WWRPdDZ1Qll3c1ZJRTJWQjVPRWVnYXhOV3ZJNUd1X1JqOVBoQU9ZUGtqeGxFUzFEcFp5YnNabzZ2bk5za21NcHZWeGhmdlhFSGhRb1lfVkhkdw?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "24/7 Wall St.",
         "Yahoo Finance"
       ],
-      "date": "2026-12-31T19:00:02.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
+      "date": "2027-01-01T22:02:00.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
+      "image": "",
+      "snippet": "",
+      "category": "ai",
+      "score": 15.22
+    },
+    {
+      "id": "ecpfo1",
+      "title": "Tesla Unveils Optimus Gen 3 Robot: What the Viral Video Means for the Stock",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMW8yeTZsUkRLVU9qUkpKU1ZiWlRiczJZUHJwb3RiaXhaVDNzZ2dOX2tUcldxSWJjRGNjazJMamF4bllUM1BQNTZNZzkxZ2JnWmFPZXZGdktBelJDZDU2WmFFaFFQT1QzT0xpdjBRZEVmS2ZFZE9YTU1B?oc=5",
+      "source": "Barron's",
+      "sources": [
+        "Barron's"
+      ],
+      "date": "2027-01-01T22:10:00.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
+      "image": "",
+      "snippet": "",
+      "category": "robotics",
+      "score": 14.26
+    },
+    {
+      "id": "1k2xnl0",
+      "title": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeC1DVDZMNWNDWVk3RklFYkQ1LTdNb0JLNlhodTMtWUJWV1ZRZWJINXlCa2JBa0hpQ2VOc3YxOWRNWmJ0MGt4Q29CM241ZVBEM1FXUDdLMUozTnZ3aER1UnBuelZaLTJidG8tWHdvcWFUMlpRRHNLNDZGV0xPS0Fkdkl2elNjbDlzRTVBQVpn?oc=5",
+      "source": "Yahoo Tech",
+      "sources": [
+        "Yahoo Tech"
+      ],
+      "date": "2027-01-01T22:30:06.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
+      "image": "",
+      "snippet": "",
+      "category": "neuro",
+      "score": 13.84
+    },
+    {
+      "id": "1bx1v4b",
+      "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEY3cTJJRzFJWHA5VG9vQjBBUnJEQW84eHJnNjZqYUhjT0JMQXZZUlgyR3NGYjlqZ2FSdEpPWmFMdldKOUhBZElQM2dkSnFsYzk0cWNDQkFlTm94QkZmMlgwMVdXTk5zTGtockF5YzFiR2ZmWUtoOExTY2ZGS0h4U1k0bHloSERaMW5BcWhtS0YxMEZhRFpmOWdYV205X1NTR0ZQVjdaYw?oc=5",
+      "source": "Yahoo Finance",
+      "sources": [
+        "Yahoo Finance",
+        "TIKR.com"
+      ],
+      "date": "2027-01-01T20:16:32.000Z",
+      "firstSeen": "2027-01-02T02:56:40.022Z",
       "image": "",
       "snippet": "",
       "category": "space",
-      "score": 15.44
-    },
-    {
-      "id": "14ol0nh",
-      "title": "Tesla unveils Optimus Gen 3 robots playing football and moving a sofa, without teleoperation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFp4YldvRnBTRDdSYlNubmh5dVQ4WXVtb0FwdVlzWG8ySVp3cVM1Z3NEcjM4eEwxRFYzb1FwNExOdENlb01BUUdGRUx4WkhpU2dDZGtybzZjNEN6VEMtdmFpamNocEhoVXZGSmxBaWk0d0JQREpfREZ3ZHVkRVJjLVdPNUE4aDZVdUY1U2V1N1pJMHVBMk1PUGVKMnpwVjRLdG0ydXMyMUgzMXpvMGg2V04tUEdFRlY3cFE?oc=5",
-      "source": "Arageek",
-      "sources": [
-        "Arageek",
-        "DKNews.kz"
-      ],
-      "date": "2027-01-01T00:26:44.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
-      "image": "",
-      "snippet": "",
-      "category": "robotics",
-      "score": 15.24
-    },
-    {
-      "id": "7c4usj",
-      "title": "Tesla Unveils Optimus Gen 3 in Video, Says Robots Are Fully Autonomous",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU42TzFfRzZtYkhpcXJXWkxHemdOc1BMQjd0UF9aMUNkd29IQ1BzYmRMempxd3dkRTZuTnIyTlU5WmJiVlhJSWdzMklSaUFhN25WV2MxTXdOWFdZd0I3d0ZyYzBFb2J6dnduMVFKODBjWUNtTFNKVmZ5OUtXR25ZZTdDb1h0ZVA5bWpxSUYyTHlFV2FQc08zZHl5ekhHTzgzMER5YWsxX2o?oc=5",
-      "source": "eletric-vehicles.com",
-      "sources": [
-        "eletric-vehicles.com",
-        "BigGo Finance",
-        "Drive Tesla Canada"
-      ],
-      "date": "2026-12-31T14:58:48.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
-      "image": "",
-      "snippet": "",
-      "category": "robotics",
-      "score": 15.1
-    },
-    {
-      "id": "1qgxugb",
-      "title": "Tesla unveils Optimus Gen 3 humanoid robot playing football with no human control",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXpLMFZ2clhobWEzQURkLWFwbTBvNHNCMUtHSDZ2bDQ5RVg0d29PWGVKbGpzSlFwY3I0eUk3SUtiWmNsNHZBX3dsRUptbHJjZnBoallfM0VQbHZxSTZWaEIxa1lJbzVqekVYeWRiOGJ4eThmdnh2VGVHVThWcUtjRnFkWUs1Yl9iS0hZWGhLODBaSkhWRFhoLXJGclRuam14blJheTlZN090eUJh?oc=5",
-      "source": "Arageek",
-      "sources": [
-        "Arageek",
-        "GuruFocus"
-      ],
-      "date": "2026-12-31T21:29:35.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
-      "image": "",
-      "snippet": "",
-      "category": "robotics",
-      "score": 14.51
-    },
-    {
-      "id": "1579reu",
-      "title": "Elon Musk Says SpaceX’s Starship Could Outlaunch the Entire World in Just One Day by 2030",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFB3WmJpVGQyTnNDRG5mamRZOVBZTkhaRXlKU2NyU1pOa2w3U2FLUjhzNDFPZ3BlcmRiVTF4WnJKWmZKRzJNWkc1Nkg5ZENXSVZsVlBtS3g3N0ktQ1lWVnRmS0tNVmJrTTNwN2haTXgydUZRSEQwR1dOaVp5ZjZmeGNSVEE5Nk1LMDh5Wm14NXI5Y2xwUGc?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-31T19:00:04.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
-      "image": "",
-      "snippet": "",
-      "category": "space",
-      "score": 14.44
-    },
-    {
-      "id": "bn00m3",
-      "title": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWFLWFRsM2NselJKbDVWRnBYUUhLOElIVi1MSUxZN3pzcGlDenNrNERJc2FZZW5YVTU1LU1PZ3RJVGJfOC1TbHNjR2h2bldkSXFlU1pQMHVlZ19EV0NyQUhaT25FeDVra1gtWDdxTm93cmtMQUVDTDFDNTZDclRvY2s5Ti0wQWxRdkZIMHVobXQzYjRvMVE?oc=5",
-      "source": "Yahoo Finance",
-      "sources": [
-        "Yahoo Finance"
-      ],
-      "date": "2027-01-01T01:38:13.000Z",
-      "firstSeen": "2027-01-01T03:17:31.111Z",
-      "image": "",
-      "snippet": "",
-      "category": "connectivity",
-      "score": 14.05
+      "score": 13.81
     }
   ],
   "trending": [
     "Tesla",
-    "Optimus",
-    "SpaceX",
     "Robotics",
-    "Grok",
-    "Starlink"
+    "SpaceX",
+    "Optimus",
+    "Cybercab",
+    "Grok"
   ],
   "spark": [
-    {
-      "date": "2026-12-19",
-      "total": 142
-    },
     {
       "date": "2026-12-20",
       "total": 140
@@ -187,9 +184,13 @@
     },
     {
       "date": "2027-01-01",
-      "total": 29
+      "total": 144
+    },
+    {
+      "date": "2027-01-02",
+      "total": 6
     }
   ],
-  "summary": "150 stories (last 24h). Most active frontier: Optimus. Top story: Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO].",
+  "summary": "150 stories (last 24h). Most active frontier: Tesla. Top story: Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027.",
   "editor": null
 }
